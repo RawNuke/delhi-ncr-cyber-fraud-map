@@ -2,7 +2,7 @@
 
 Author: RawNuke. Copyright (c) 2026 RawNuke. All rights reserved.
 
-This folder holds an interactive map of 274 cyber fraud incidents in Delhi NCR that were reported in the news or in police and government statements between April 2021 and December 2026. Open `index.html` in a browser to use it. The map draws its own district outlines, and the "Street map" switch adds a street background when the page has internet access.
+This folder holds an interactive map of 274 cyber fraud incidents in Delhi NCR that were reported in the news or in police and government statements between April 2021 and December 2026. The live map is at https://rawnuke.github.io/delhi-ncr-cyber-fraud-map/ and the same page opens from `index.html` in a browser. The map draws its own district outlines, and the "Street map" switch adds a street background when the page has internet access.
 
 ## Where the Data Comes From
 
