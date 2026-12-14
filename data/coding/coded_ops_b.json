@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "i124",
+    "setting": "office",
+    "staff_count": 6,
+    "victim_reach": "ncr",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Jamshedpur, Jharkhand",
+      "Bijnaur, Uttar Pradesh",
+      "Hazaribagh, Jharkhand",
+      "Saharsa, Bihar"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cash withdrawal"
+    ],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i125",
+    "setting": "rented flat or house",
+    "staff_count": 8,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Fatehabad",
+      "Bharat Nagar, Sirsa",
+      "Hisar",
+      "Jind",
+      "Jammu"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [
+      "Sri Lanka"
+    ],
+    "impersonated": [
+      "investment scheme beneficiaries"
+    ],
+    "pay_to_staff": "salaries plus 2% commission on the defrauded amount",
+    "source_read": true
+  },
+  {
+    "id": "i126",
+    "setting": "other",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Bharatpur, Rajasthan",
+      "Madhya Pradesh"
+    ],
+    "sim_source": [
+      "West Bengal",
+      "Madhya Pradesh"
+    ],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i132",
+    "setting": "office",
+    "staff_count": 36,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Mayapuri, Delhi",
+      "Rohini, Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "Bank of America"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i133",
+    "setting": "office",
+    "staff_count": null,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "technical support for prominent companies"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i138",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 28000,
+    "states_reached": 35,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i139",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Akbarpur, Nuh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "women"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i140",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": 8,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "women",
+      "police"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i141",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Reethat village",
+      "Jaivant village"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i142",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 12,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Badoji, Nuh",
+      "Alawalpur, Nuh",
+      "Bichhor, Nuh",
+      "Punhana, Nuh",
+      "Ghida, Nuh",
+      "Badha, Nuh",
+      "Bajlaka, Nuh",
+      "Salahedi, Nuh",
+      "Raiwasan, Nuh",
+      "Tundlaka, Nuh",
+      "Maroda, Nuh",
+      "Navali, Nuh",
+      "Lalpur, Kama, Rajasthan"
+    ],
+    "sim_source": [
+      "Assam",
+      "Bihar"
+    ],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Natraj pencil company"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i143",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": 3,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Tirwada, Nuh",
+      "Ferozepur Dhahar, Nuh",
+      "Faridabad",
+      "Govindpuri Kalkaji, New Delhi",
+      "Kalindi Kunj, New Delhi"
+    ],
+    "sim_source": [
+      "Faridabad",
+      "Govindpuri Kalkaji, New Delhi",
+      "Kalindi Kunj, New Delhi"
+    ],
+    "accounts_source": [
+      "Faridabad",
+      "Govindpuri Kalkaji, New Delhi",
+      "Kalindi Kunj, New Delhi"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Nataraj Pencil Company"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i144",
+    "setting": "unknown",
+    "staff_count": 4,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Akhnaka, Firozpur Jhirka, Nuh",
+      "Barabanki, Uttar Pradesh",
+      "Deeg, Rajasthan",
+      "Dausa, Rajasthan"
+    ],
+    "sim_source": [],
+    "accounts_source": [
+      "Bihar",
+      "Jammu and Kashmir",
+      "Uttarakhand",
+      "Telangana",
+      "Maharashtra"
+    ],
+    "money_destination": [
+      "cash withdrawal",
+      "other bank accounts named in WhatsApp instructions"
+    ],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": "Rs 30,000 a month plus commission; Rs 5,000 to Rs 20,000 commission to people who opened accounts",
+    "source_read": true
+  },
+  {
+    "id": "i145",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 3,
+    "states_reached": 3,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Burak village",
+      "Luhinga Khurd",
+      "Ghulti village"
+    ],
+    "sim_source": [
+      "Luhinga Khurd"
+    ],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i146",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": 3,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Banarsi village, Pinangwan, Nuh",
+      "Charoda village, Tauru, Nuh",
+      "Shekhpur village, Ferozepur Jhirka, Nuh"
+    ],
+    "sim_source": [
+      "Charoda village, Tauru, Nuh"
+    ],
+    "accounts_source": [
+      "Shekhpur village, Ferozepur Jhirka, Nuh"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "army officer"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i147",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Jaiwant village",
+      "Nai village",
+      "Bharatpur Pahadi, Rajasthan"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "bank officials"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i148",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": 1,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Dharamshala village, Kama, Rajasthan",
+      "Jherakheda village, Nuh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "YouTube officials"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i149",
+    "setting": "rented flat or house",
+    "staff_count": 2,
+    "victim_reach": "unknown",
+    "complaints_linked": 6,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Jhansi, Uttar Pradesh",
+      "Pinangana"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cash withdrawal",
+      "other gang members"
+    ],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i152",
+    "setting": "office",
+    "staff_count": 3,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Omaxe City, Sonipat",
+      "Nangloi, Delhi",
+      "Burari, Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "international payment gateways"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "technical support executives",
+      "bank officials"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i155",
+    "setting": "rented flat or house",
+    "staff_count": 3,
+    "victim_reach": "india",
+    "complaints_linked": 12,
+    "states_reached": 5,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [
+      "Ghaziabad",
+      "Omaxe City, Bahadurgarh"
+    ],
+    "money_destination": [
+      "Dubai",
+      "shell companies"
+    ],
+    "foreign_links": [
+      "Dubai"
+    ],
+    "impersonated": [
+      "reputed companies"
+    ],
+    "pay_to_staff": "Rs 15,000 to Rs 20,000 a month for staff; Rs 60,000 for handing over a firm account; about 5% commission per transaction",
+    "source_read": true
+  },
+  {
+    "id": "i157",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 5,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Gamadi village, Bharatpur, Rajasthan",
+      "Mathura, Uttar Pradesh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "army",
+      "CRPF",
+      "navy",
+      "air force",
+      "CISF"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i158",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 60,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Army personnel"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i160",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "police officers"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i161",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "fake bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "police officers"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i162",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i163",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": 6,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "luxury car purchases"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "women"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i164",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Rithori, Agra, Uttar Pradesh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "fake bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "army officers",
+      "police officers"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i165",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Gadhaner, Pahari, Deeg",
+      "Dhaulet, Pahari, Deeg",
+      "Dhimri, Pahari, Deeg"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i166",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Samdhara, Jurhara",
+      "Nagla Dubokar, Jurhara",
+      "Sahsan, Jurhara",
+      "Kanchanner, Jurhara"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "motorcycle purchase"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "women"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i167",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Devseras, Govardhan, Mathura"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i168",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "bank officials",
+      "government agents"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i169",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": 4000,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Udaipur",
+      "Jind",
+      "Hisar"
+    ],
+    "sim_source": [],
+    "accounts_source": [
+      "Udaipur",
+      "Jind",
+      "Hisar"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i170",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i171",
+    "setting": "village or open field",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i223",
+    "setting": "office",
+    "staff_count": 72,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Gujarat"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "customer care executives of a prominent company",
+      "loan providers"
+    ],
+    "pay_to_staff": "Rs 20,000 to Rs 25,000",
+    "source_read": true
+  },
+  {
+    "id": "i224",
+    "setting": "office",
+    "staff_count": 19,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cryptocurrency accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "Federal Reserve"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i225",
+    "setting": "office",
+    "staff_count": 8,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Vijay Nagar, Ghaziabad",
+      "Hapur",
+      "Sector 39, Noida",
+      "Meerut",
+      "Panna, Madhya Pradesh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards",
+      "Indian currency through a gift-card encashment website"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "investigating agency officials"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i226",
+    "setting": "office",
+    "staff_count": 3,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US",
+      "Canada"
+    ],
+    "accused_origins": [
+      "Sector 137, Noida",
+      "Kolkata",
+      "Haridwar, Uttarakhand",
+      "Uttam Nagar, Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards",
+      "bitcoin"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "technical support staff"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i227",
+    "setting": "office",
+    "staff_count": 73,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Manipur",
+      "Nagaland",
+      "Meghalaya"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards",
+      "Apple coupons",
+      "cryptocurrency",
+      "gang's Indian bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "US Marshals"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i228",
+    "setting": "office",
+    "staff_count": 15,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Mumbai, Maharashtra",
+      "Thane, Maharashtra",
+      "Dimapur, Nagaland",
+      "Tamogo, Manipur"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "bitcoin",
+      "Apple, Walmart and Flipkart payment mechanisms",
+      "converted into cash"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "Microsoft"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i229",
+    "setting": "office",
+    "staff_count": 16,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Delhi-NCR"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cryptocurrency wallets"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "customer care representatives of MNCs"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i230",
+    "setting": "rented flat or house",
+    "staff_count": 18,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Delhi",
+      "Haryana",
+      "Rajasthan",
+      "Uttarakhand",
+      "Punjab",
+      "Uttar Pradesh"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "Zelle",
+      "cryptocurrency wallets"
+    ],
+    "foreign_links": [
+      "US"
+    ],
+    "impersonated": [
+      "Microsoft"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i231",
+    "setting": "office",
+    "staff_count": 11,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Mumbai",
+      "Delhi",
+      "Darjeeling",
+      "Ahmedabad",
+      "Manipur",
+      "Madhubani, Bihar",
+      "Nagaland"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "gift cards"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "loan providers"
+    ],
+    "pay_to_staff": "Rs 15,000 to Rs 40,000 salary",
+    "source_read": true
+  },
+  {
+    "id": "i232",
+    "setting": "office",
+    "staff_count": 6,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Sector 8, Noida",
+      "Sector 113, Noida",
+      "Sector 20, Noida",
+      "New Ashok Nagar"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i233",
+    "setting": "office",
+    "staff_count": 6,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cryptocurrency wallets",
+      "overseas bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "DEA",
+      "FBI",
+      "Social Security Administration"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i234",
+    "setting": "office",
+    "staff_count": null,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "UK",
+      "Australia"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "technical support",
+      "banking support"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i235",
+    "setting": "office",
+    "staff_count": 12,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Ghaziabad",
+      "Noida"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i236",
+    "setting": "office",
+    "staff_count": 164,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "Indonesia",
+      "Malaysia"
+    ],
+    "accused_origins": [
+      "Malaysia",
+      "India"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [
+      "Malaysia",
+      "Indonesia"
+    ],
+    "impersonated": [],
+    "pay_to_staff": "without any pay",
+    "source_read": true
+  },
+  {
+    "id": "i237",
+    "setting": "office",
+    "staff_count": 2,
+    "victim_reach": "india",
+    "complaints_linked": 25,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Ghaziabad",
+      "Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i238",
+    "setting": "rented flat or house",
+    "staff_count": 5,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Bhangel"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "insurance companies",
+      "banks",
+      "investment advisors"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i239",
+    "setting": "office",
+    "staff_count": 32,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US",
+      "Germany",
+      "New Zealand"
+    ],
+    "accused_origins": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "fake bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "cyber-security support"
+    ],
+    "pay_to_staff": "Rs 25,000 to Rs 30,000 a month",
+    "source_read": true
+  },
+  {
+    "id": "i240",
+    "setting": "rented flat or house",
+    "staff_count": 6,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Assam",
+      "Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Social Security officials",
+      "cybersecurity experts"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i241",
+    "setting": "office",
+    "staff_count": 8,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i242",
+    "setting": "office",
+    "staff_count": 4,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "loan company"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i243",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "China",
+      "Nepal",
+      "Greater Noida"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [
+      "Cambodia",
+      "China"
+    ],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i244",
+    "setting": "office",
+    "staff_count": 24,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Ghaziabad",
+      "Hapur",
+      "Meerut",
+      "Kolkata",
+      "Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "cryptocurrency wallets",
+      "angadia cash couriers"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "mobile banking and insurance support"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i245",
+    "setting": "other",
+    "staff_count": 6,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Vijayapur, Karnataka",
+      "Bijapur, Karnataka"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "PMEGP government scheme officials"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i246",
+    "setting": "office",
+    "staff_count": null,
+    "victim_reach": "india_and_abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US",
+      "India",
+      "Nepal"
+    ],
+    "accused_origins": [
+      "Nepal",
+      "Agra",
+      "Bihar"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [
+      "Nepal"
+    ],
+    "impersonated": [
+      "Americans"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i256",
+    "setting": "office",
+    "staff_count": 11,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Odisha"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "US health care firms",
+      "US citizens"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i257",
+    "setting": "rented flat or house",
+    "staff_count": 6,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": 5,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Flipkart customer support"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i258",
+    "setting": "rented flat or house",
+    "staff_count": 14,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "payment gateway"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "technical support"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i259",
+    "setting": "office",
+    "staff_count": 15,
+    "victim_reach": "abroad",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "US"
+    ],
+    "accused_origins": [
+      "Bhopatpur, Etah",
+      "Shalimar Garden",
+      "Govindpuram",
+      "Aligarh",
+      "Greater Noida",
+      "Noida",
+      "Indirapuram",
+      "Delhi",
+      "Jaitpur, Delhi",
+      "Faridabad",
+      "New Lyallpur Colony, Delhi",
+      "Khichripur",
+      "Aurangabad",
+      "Noida West"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "helpline support"
+    ],
+    "pay_to_staff": "Rs 40,000 to Rs 50,000 salary per employee, plus luxury cars",
+    "source_read": true
+  },
+  {
+    "id": "i260",
+    "setting": "vehicle",
+    "staff_count": 3,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Trivandrum, Kerala",
+      "Tila Mod",
+      "Loni Border"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i261",
+    "setting": "rented flat or house",
+    "staff_count": 20,
+    "victim_reach": "india",
+    "complaints_linked": 24,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "software engineers",
+      "recruitment consultants"
+    ],
+    "pay_to_staff": "Rs 15,000 to Rs 30,000 a month",
+    "source_read": true
+  },
+  {
+    "id": "i262",
+    "setting": "rented flat or house",
+    "staff_count": 6,
+    "victim_reach": "unknown",
+    "complaints_linked": 25,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [
+      "Bihar"
+    ],
+    "money_destination": [
+      "mule bank accounts"
+    ],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i263",
+    "setting": "other",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": 4,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [
+      "rural areas (villagers' names)"
+    ],
+    "accounts_source": [
+      "rural areas (villagers' names)"
+    ],
+    "money_destination": [
+      "ATM cash withdrawals"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "transport companies"
+    ],
+    "pay_to_staff": "about Rs 4,000 per bank account opened",
+    "source_read": true
+  },
+  {
+    "id": "i264",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india_and_abroad",
+    "complaints_linked": 40,
+    "states_reached": null,
+    "countries_targeted": [
+      "India",
+      "Canada"
+    ],
+    "accused_origins": [
+      "Mewat, Haryana",
+      "Sarwat, Muzaffarnagar"
+    ],
+    "sim_source": [
+      "British Columbia, Canada (virtual number)"
+    ],
+    "accounts_source": [
+      "RDC, Ghaziabad"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "women"
+    ],
+    "pay_to_staff": "about Rs 10,000 to Rs 20,000 per account",
+    "source_read": true
+  },
+  {
+    "id": "i265",
+    "setting": "rented flat or house",
+    "staff_count": 30,
+    "victim_reach": "india",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [],
+    "sim_source": [],
+    "accounts_source": [
+      "Ghaziabad"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [
+      "Delhi Police",
+      "Delhi Police Special Cell"
+    ],
+    "pay_to_staff": "Rs 25,000 a month for video chats; Rs 15,000 a month for sexting",
+    "source_read": true
+  },
+  {
+    "id": "i266",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "unknown",
+    "complaints_linked": null,
+    "states_reached": null,
+    "countries_targeted": [],
+    "accused_origins": [
+      "Surajkund, Gorakhpur",
+      "Naraina, Delhi",
+      "Sadar Bazar, Delhi",
+      "Amrapali Labour Park, Noida Extension",
+      "Shahdara"
+    ],
+    "sim_source": [
+      "Surajkund, Gorakhpur",
+      "Naraina, Delhi",
+      "Sadar Bazar, Delhi",
+      "Amrapali Labour Park, Noida Extension"
+    ],
+    "accounts_source": [
+      "Surajkund, Gorakhpur",
+      "Naraina, Delhi",
+      "Sadar Bazar, Delhi",
+      "Amrapali Labour Park, Noida Extension"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i267",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 94,
+    "states_reached": 16,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Bihar",
+      "Jharkhand"
+    ],
+    "sim_source": [],
+    "accounts_source": [],
+    "money_destination": [
+      "ATM cash withdrawals",
+      "shared among gang members"
+    ],
+    "foreign_links": [],
+    "impersonated": [
+      "RTO e-Challan",
+      "BHIM",
+      "Paytm",
+      "Indian Overseas Bank",
+      "Tata Neo",
+      "M Parivahan"
+    ],
+    "pay_to_staff": null,
+    "source_read": true
+  },
+  {
+    "id": "i268",
+    "setting": "unknown",
+    "staff_count": null,
+    "victim_reach": "india",
+    "complaints_linked": 40,
+    "states_reached": 14,
+    "countries_targeted": [
+      "India"
+    ],
+    "accused_origins": [
+      "Shakarpur, Delhi"
+    ],
+    "sim_source": [],
+    "accounts_source": [
+      "Shakarpur, Delhi"
+    ],
+    "money_destination": [],
+    "foreign_links": [],
+    "impersonated": [],
+    "pay_to_staff": "20% commission",
+    "source_read": true
+  }
+]

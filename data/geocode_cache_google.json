@@ -1,0 +1,4243 @@
+{
+ "Sector 63, Noida": {
+  "lat": 28.6209681,
+  "lon": 77.3811702,
+  "name": "Sector 63, Noida, Uttar Pradesh 201309, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 62, Noida": {
+  "lat": 28.6239687,
+  "lon": 77.3647168,
+  "name": "Sector 62, Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Vasant Kunj, Delhi": {
+  "lat": 28.5247418,
+  "lon": 77.1554539,
+  "name": "Vasant Kunj, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mohan Garden, Uttam Nagar, Delhi": {
+  "lat": 28.6225691,
+  "lon": 77.0560866,
+  "name": "Mohan Garden, Nawada, Delhi, 110059, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Udyog Vihar Phase 4, Gurugram": {
+  "lat": 28.4941463,
+  "lon": 77.0809093,
+  "name": "Phase IV, Udyog Vihar, Sector 18, Gurugram, Haryana 122015, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Laxmi Nagar, Delhi": {
+  "lat": 28.6275609,
+  "lon": 77.2784081,
+  "name": "Laxmi Nagar, Block S1, Nanakpura, Shakarpur, Delhi, 110092, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Preet Vihar, Delhi": {
+  "lat": 28.63642,
+  "lon": 77.2927538,
+  "name": "Preet Vihar, Delhi, 110092, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Okhla Vihar, Jamia Nagar, Delhi": {
+  "lat": 28.5549874,
+  "lon": 77.2900787,
+  "name": "Okhla Vihar, Okhla Vihar, Block D, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Okhla, Delhi": {
+  "lat": 28.5682138,
+  "lon": 77.2861119,
+  "name": "Okhla, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shakarpur, Delhi": {
+  "lat": 28.6279488,
+  "lon": 77.2786205,
+  "name": "Shakarpur, Delhi, 110092, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Burari, Delhi": {
+  "lat": 28.7583391,
+  "lon": 77.1945173,
+  "name": "Burari, Delhi, 110084, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Majnu Ka Tila, Delhi": {
+  "lat": 28.702181,
+  "lon": 77.2271329,
+  "name": "Majnu-ka-tilla, New Aruna Nagar, Delhi, 110054, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Pandav Nagar, Delhi": {
+  "lat": 28.6172657,
+  "lon": 77.2852317,
+  "name": "Pandav Nagar, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "East Delhi, locality not named, Delhi": {
+  "lat": 28.6273231,
+  "lon": 77.3007143,
+  "name": "East Delhi, Delhi, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_3",
+   "political"
+  ]
+ },
+ "East Delhi, Delhi": {
+  "lat": 28.6273231,
+  "lon": 77.3007143,
+  "name": "East Delhi, Delhi, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_3",
+   "political"
+  ]
+ },
+ "East Delhi": {
+  "lat": 28.6273231,
+  "lon": 77.3007143,
+  "name": "East Delhi, Delhi, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_3",
+   "political"
+  ]
+ },
+ "locality not named, Delhi": {
+  "lat": 28.7040592,
+  "lon": 77.10249019999999,
+  "name": "Delhi, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_1",
+   "political"
+  ]
+ },
+ "locality not named": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Delhi": {
+  "lat": 28.7040592,
+  "lon": 77.10249019999999,
+  "name": "Delhi, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_1",
+   "political"
+  ]
+ },
+ "Hauz Khas, Delhi": {
+  "lat": 28.5478897,
+  "lon": 77.2031247,
+  "name": "Hauz Khas, New Delhi, Delhi 110016, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shahdara, Delhi": {
+  "lat": 28.6893144,
+  "lon": 77.2919663,
+  "name": "Shahdara, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mohan Cooperative Industrial Estate, Badarpur, Delhi": {
+  "lat": 28.4894237,
+  "lon": 77.30228679999999,
+  "name": "Mohan Cooperative Industrial Estate, Badarpur, New Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "New Ashok Nagar, Delhi": {
+  "lat": 28.5931486,
+  "lon": 77.3047414,
+  "name": "New Ashok Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Yamuna Vihar, Delhi": {
+  "lat": 28.7009814,
+  "lon": 77.27213689999999,
+  "name": "Yamuna Vihar, Shahdara, Delhi, 110053, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Lado Sarai, Saket, Delhi": {
+  "lat": 28.5259604,
+  "lon": 77.19701350000001,
+  "name": "Lado Sarai, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Greater Kailash, Delhi": {
+  "lat": 28.5482109,
+  "lon": 77.23797139999999,
+  "name": "Greater Kailash, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mayur Vihar Phase 1, Delhi": {
+  "lat": 28.6083697,
+  "lon": 77.293112,
+  "name": "Mayur Vihar, Delhi, 110091, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Maujpur, Delhi": {
+  "lat": 28.690646,
+  "lon": 77.2748543,
+  "name": "Maujpur, Shahdara, Delhi, 110053, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Paharganj, Delhi": {
+  "lat": 28.6458541,
+  "lon": 77.2097221,
+  "name": "Paharganj, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Lahori Gate, Delhi": {
+  "lat": 28.6561791,
+  "lon": 77.2384108,
+  "name": "Lahori Gate, 5181-A, Old Delhi, Naya Bazar, New Delhi, Delhi, 110006, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Chhatarpur, Delhi": {
+  "lat": 28.4958562,
+  "lon": 77.1848254,
+  "name": "Chhatarpur, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Seelampur, Delhi": {
+  "lat": 28.6640177,
+  "lon": 77.2711667,
+  "name": "Seelampur, Shahdara, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Connaught Place, Delhi": {
+  "lat": 28.6304203,
+  "lon": 77.21772159999999,
+  "name": "Connaught Place, New Delhi, Delhi 110001, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Kotla Mubarakpur, Delhi": {
+  "lat": 28.5754899,
+  "lon": 77.22736909999999,
+  "name": "Kotla Mubarakpur, New Delhi, Delhi 110003, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Gulmohar Park, Delhi": {
+  "lat": 28.5572098,
+  "lon": 77.2127891,
+  "name": "Gulmohar Park, New Delhi, Delhi 110049, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Karol Bagh, Delhi": {
+  "lat": 28.6550458,
+  "lon": 77.1888201,
+  "name": "Karol Bagh, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mayur Vihar, Delhi": {
+  "lat": 28.6146243,
+  "lon": 77.3121575,
+  "name": "Mayur Vihar Phase I, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Shaheen Bagh, Delhi": {
+  "lat": 28.5498897,
+  "lon": 77.2999682,
+  "name": "Shaheen Bagh, Block A, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Sangam Vihar, Delhi": {
+  "lat": 28.4991256,
+  "lon": 77.2382204,
+  "name": "Sangam Vihar, New Delhi, Delhi 110080, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Greater Kailash II, Delhi": {
+  "lat": 28.53536,
+  "lon": 77.2419522,
+  "name": "Greater Kailash II, Greater Kailash, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Barakhamba Road, Connaught Place, Delhi": {
+  "lat": 28.6312664,
+  "lon": 77.2224466,
+  "name": "Barakhamba Rd, Connaught Place, New Delhi, Delhi 110001, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Greater Kailash I, Delhi": {
+  "lat": 28.5555328,
+  "lon": 77.233732,
+  "name": "Greater Kailash I, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Chandni Chowk, Paharganj, Delhi": {
+  "lat": 28.6458541,
+  "lon": 77.2097221,
+  "name": "Paharganj, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Brijpuri, Delhi": {
+  "lat": 28.70510689999999,
+  "lon": 77.272548,
+  "name": "Brijpuri, New Mustafabad, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Sadar Bazar, Delhi": {
+  "lat": 28.6585105,
+  "lon": 77.21273049999999,
+  "name": "Sadar Bazar, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Govindpuri, Delhi": {
+  "lat": 28.5332552,
+  "lon": 77.2640784,
+  "name": "Govindpuri, Kalkaji, New Delhi, Delhi 110019, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "GTB Enclave, Delhi": {
+  "lat": 28.6896464,
+  "lon": 77.3119837,
+  "name": "GTB Enclave, Dilshad Garden, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Subhash Park, Shahdara, Delhi": {
+  "lat": 28.6803287,
+  "lon": 77.2774123,
+  "name": "Subhash Park, Shahdara, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Geeta Colony, Delhi": {
+  "lat": 28.6539087,
+  "lon": 77.2712102,
+  "name": "Geeta Colony, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Dilshad Garden, Delhi": {
+  "lat": 28.6828082,
+  "lon": 77.3121354,
+  "name": "Dilshad Garden, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Karawal Nagar, Delhi": {
+  "lat": 28.7300999,
+  "lon": 77.2722702,
+  "name": "Karawal Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Malviya Nagar, Delhi": {
+  "lat": 28.5342332,
+  "lon": 77.2094473,
+  "name": "Malviya Nagar, New Delhi, Delhi 110017, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Jharoda Majra, Sangam Vihar, Wazirabad, Delhi": {
+  "lat": 28.72477319999999,
+  "lon": 77.2136682,
+  "name": "P6F7+WF3 Jharoda Majra Metro Station, Jharoda Majra, Jharoda, Jharoda Majra Burari, Delhi, 110084, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "subway_station",
+   "transit_station"
+  ]
+ },
+ "Jharoda Majra, Delhi": {
+  "lat": 28.7308009,
+  "lon": 77.20749390000002,
+  "name": "Jharoda, Jharoda Majra Burari, Delhi, 110084, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Vikaspuri, Delhi": {
+  "lat": 28.6386438,
+  "lon": 77.07206,
+  "name": "Vikaspuri, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Kakrola and Uttam Nagar, Delhi": {
+  "lat": 28.6072682,
+  "lon": 77.0187799,
+  "name": "Kakrola, Dwarka, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Janakpuri West, Delhi": {
+  "lat": 28.6304003,
+  "lon": 77.0797833,
+  "name": "Janakpuri West, Janakpuri District Center, Janakpuri, Delhi, 110058, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Ganesh Nagar, Tilak Nagar, Delhi": {
+  "lat": 28.6361186,
+  "lon": 77.0888228,
+  "name": "Ganesh Nagar, Tilak Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Vipin Garden, Uttam Nagar, Delhi": {
+  "lat": 28.6201802,
+  "lon": 77.0258801,
+  "name": "Vipin Garden Rd, Vipin Garden, Nawada, Delhi, 110059, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Uttam Nagar, Delhi": {
+  "lat": 28.6195574,
+  "lon": 77.0549901,
+  "name": "Uttam Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shivaji Market, Pitampura Village, Delhi": {
+  "lat": 28.6989869,
+  "lon": 77.12883149999999,
+  "name": "Shivaji Market, Pitampura Village, Harsh Vihar, Pitampura, Delhi, 110034, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Ramesh Nagar Metro station, Delhi": {
+  "lat": 28.65274999999999,
+  "lon": 77.13163999999999,
+  "name": "Ramesh Nagar, Ramesh Nagar, C Block, Ramesh Nagar, Old Market, Block B, Ramesh Nagar, New Delhi, Delhi, 110015, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "subway_station",
+   "transit_station"
+  ]
+ },
+ "Ramesh Nagar Metro station": {
+  "lat": 28.65274999999999,
+  "lon": 77.13163999999999,
+  "name": "Ramesh Nagar, Ramesh Nagar, C Block, Ramesh Nagar, Old Market, Block B, Ramesh Nagar, New Delhi, Delhi, 110015, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "subway_station",
+   "transit_station"
+  ]
+ },
+ "Rohini Sector 17, Delhi": {
+  "lat": 28.7408388,
+  "lon": 77.1125599,
+  "name": "Sector 17, Rohini, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Pitampura and Rohini, Delhi": {
+  "lat": 28.7003144,
+  "lon": 77.1405882,
+  "name": "Pitampura, Delhi, 110034, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Dwarka, Delhi": {
+  "lat": 28.5822999,
+  "lon": 77.0499762,
+  "name": "Dwarka, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Pitampura, Delhi": {
+  "lat": 28.7003144,
+  "lon": 77.1405882,
+  "name": "Pitampura, Delhi, 110034, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mahavir Enclave, Delhi": {
+  "lat": 28.5993858,
+  "lon": 77.08174939999999,
+  "name": "Mahavir Enclave, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rohini Sector 10, Delhi": {
+  "lat": 28.7210643,
+  "lon": 77.1154368,
+  "name": "Swarn Jayanti Park, Sector 10, Rohini, Delhi, 110085, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Janakpuri, Delhi": {
+  "lat": 28.621899,
+  "lon": 77.08783849999999,
+  "name": "Janakpuri, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Paschim Vihar, Delhi": {
+  "lat": 28.6687474,
+  "lon": 77.09895589999999,
+  "name": "Paschim Vihar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Narela, Delhi": {
+  "lat": 28.8548818,
+  "lon": 77.08921509999999,
+  "name": "Narela, New Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Bawana, bank branch, Delhi": {
+  "lat": 28.7934058,
+  "lon": 77.04869080000002,
+  "name": "Bawana, Delhi, 110039, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Bawana, Delhi": {
+  "lat": 28.7934058,
+  "lon": 77.04869080000002,
+  "name": "Bawana, Delhi, 110039, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rama Vihar, Shiv Vihar and Tatesar village, Delhi": {
+  "lat": 28.755685,
+  "lon": 76.968687,
+  "name": "Tatesar Village, Chatesar, Delhi, 110081, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "transit_station"
+  ]
+ },
+ "Rama Vihar, Delhi": {
+  "lat": 28.722423,
+  "lon": 77.04061469999999,
+  "name": "Rama Vihar, Sector 39, Rohini, Delhi, 110081, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Delhi Technological University, Shahbad Daulatpur, Delhi": {
+  "lat": 28.7499867,
+  "lon": 77.1183137,
+  "name": "Delhi Technological University, Shahbad Daulatpur Village, Rohini, Delhi, 110042, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Bhalswa Dairy, Delhi": {
+  "lat": 28.746604,
+  "lon": 77.1603475,
+  "name": "Bhalswa Dairy, Bhalswa, Delhi, 110042, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Rohini and Netaji Subhash Place, Delhi": {
+  "lat": 28.6922224,
+  "lon": 77.1506734,
+  "name": "Netaji Subhash Place, Shakurpur, Delhi, 110034, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Shalimar Bagh, Delhi": {
+  "lat": 28.7162534,
+  "lon": 77.1562594,
+  "name": "Shalimar Bagh, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Nilothi, Delhi": {
+  "lat": 28.6532063,
+  "lon": 77.0631348,
+  "name": "Nilothi, Delhi, 110041, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Najafgarh, Delhi": {
+  "lat": 28.6090299,
+  "lon": 76.985358,
+  "name": "Najafgarh, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Ramphal Chowk, Dwarka Sector 7, Delhi": {
+  "lat": 28.5860794,
+  "lon": 77.0713811,
+  "name": "Ramphal Chowk Rd, Sector 7 Dwarka, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Sagarpur and Najafgarh, Delhi": {
+  "lat": 28.6006643,
+  "lon": 77.1031181,
+  "name": "Sagar Pur, New Delhi, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Dwarka, hotel, Delhi": {
+  "lat": 28.5822999,
+  "lon": 77.0499762,
+  "name": "Dwarka, Delhi, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Palam Extension, Dwarka Sector 7, Delhi": {
+  "lat": 28.5869641,
+  "lon": 77.0714521,
+  "name": "Palam Extension, Sector 7 Dwarka, Palam, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Patel Garden, Dwarka Mor, Delhi": {
+  "lat": 28.6176653,
+  "lon": 77.03045660000001,
+  "name": "Patel Garden, Sector 15 Dwarka, Dwarka, Delhi, 110059, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Patel Garden, Delhi": {
+  "lat": 28.6176653,
+  "lon": 77.03045660000001,
+  "name": "Patel Garden, Sector 15 Dwarka, Dwarka, Delhi, 110059, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Dwarka Sector 19, Delhi": {
+  "lat": 28.5819386,
+  "lon": 77.05042619999999,
+  "name": "Sector 19, Pocket 3, Sector 10 Dwarka, Dwarka, Delhi, 110075, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Bal Udyan Road, Uttam Nagar, Delhi": {
+  "lat": 28.619661,
+  "lon": 77.0579515,
+  "name": "Bal Udhyan Rd, Uttam Nagar, Delhi, 110059, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Nangloi, Delhi": {
+  "lat": 28.6747644,
+  "lon": 77.0611586,
+  "name": "Nangloi, Delhi, 110041, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mundka, Delhi": {
+  "lat": 28.6823144,
+  "lon": 77.034937,
+  "name": "Mundka, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mangolpuri, Delhi": {
+  "lat": 28.6923809,
+  "lon": 77.09168989999999,
+  "name": "Mangolpuri, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Krishan Vihar, Sultanpuri, Delhi": {
+  "lat": 28.7062515,
+  "lon": 77.0808833,
+  "name": "Krishan Vihar, Delhi, 110086, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shahbad Dairy, Delhi": {
+  "lat": 28.7420847,
+  "lon": 77.10320949999999,
+  "name": "Shahbad Dairy, Prahladpur, Rohini, Delhi, 110042, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Tilak Nagar, Delhi": {
+  "lat": 28.6389315,
+  "lon": 77.08668109999999,
+  "name": "Tilak Nagar, Delhi, 110018, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Punjabi Bagh, Delhi": {
+  "lat": 28.6706933,
+  "lon": 77.12847649999999,
+  "name": "Punjabi Bagh, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Meenakshi Garden, Ajay Enclave and Kirti Nagar, Delhi": {
+  "lat": 28.6493776,
+  "lon": 77.1436998,
+  "name": "Kirti Nagar, Delhi, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Meenakshi Garden, Delhi": {
+  "lat": 28.6390766,
+  "lon": 77.10464809999999,
+  "name": "Meenakshi Garden, Ashok Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Rajouri Garden, hotel, Delhi": {
+  "lat": 28.6417002,
+  "lon": 77.12245290000001,
+  "name": "Rajouri Garden, Delhi, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rajouri Garden, Delhi": {
+  "lat": 28.6417002,
+  "lon": 77.12245290000001,
+  "name": "Rajouri Garden, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rohini Sector 6, Delhi": {
+  "lat": 28.7144537,
+  "lon": 77.11218910000001,
+  "name": "Sector 6, Rohini, Delhi, 110085, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Rohini Sectors 7 and 15, bank branches, Delhi": {
+  "lat": 28.73826769999999,
+  "lon": 77.0822151,
+  "name": "Rohini, Delhi, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rohini Sectors 7 and 15, Delhi": {
+  "lat": 28.73826769999999,
+  "lon": 77.0822151,
+  "name": "Rohini, Delhi, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Rohini Sectors 7 and 15": {
+  "lat": 28.7080569,
+  "lon": 77.11795409999999,
+  "name": "Sector 7, Rohini, Delhi, 110085, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Rohini, Delhi": {
+  "lat": 28.73826769999999,
+  "lon": 77.0822151,
+  "name": "Rohini, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Plot 270, Udyog Vihar Phase 2, Gurugram": {
+  "lat": 28.503143,
+  "lon": 77.065289,
+  "name": "phase 2, 22A/270, Udyog Vihar, Sector 22, Gurugram, Haryana 122015, India",
+  "type": "fine",
+  "gtypes": [
+   "street_address",
+   "subpremise"
+  ]
+ },
+ "Udyog Vihar Phase 5, Gurugram": {
+  "lat": 28.504655,
+  "lon": 77.08481789999999,
+  "name": "Phase V, Udyog Vihar, Sector 19, Gurugram, Haryana 122016, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Digital Greens building, Sector 61, Golf Course Extension Road, Gurugram": {
+  "lat": 28.4146101,
+  "lon": 77.0937673,
+  "name": "Emaar Digital Greens, 1, Golf Course Ext Rd, Baharampur Naya, Sector 61, Gurugram, Haryana 122098, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Sushant Lok Phase 3, Gurugram": {
+  "lat": 28.4183505,
+  "lon": 77.0758733,
+  "name": "Sushant Lok III Extension, Sector 57, Gurugram, Haryana 122011, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Palam Vihar, Gurugram": {
+  "lat": 28.5076861,
+  "lon": 77.03059259999999,
+  "name": "Palam Vihar, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "DLF Cyber City, Gurugram": {
+  "lat": 28.4949762,
+  "lon": 77.0895421,
+  "name": "DLF Cyber City, DLF Phase 2, Sector 24, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Sector 18, Gurugram": {
+  "lat": 28.4908258,
+  "lon": 77.0690091,
+  "name": "Sector 18, Gurugram, Haryana 122015, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Koel Vihar, Sector 52, Gurugram": {
+  "lat": 28.4379091,
+  "lon": 77.07854789999999,
+  "name": "Sector 52, Gurugram, Haryana, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Koel Vihar, Gurugram": {
+  "lat": 28.4594965,
+  "lon": 77.0266383,
+  "name": "Gurugram, Haryana, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Koel Vihar": {
+  "lat": 25.3196146,
+  "lon": 84.47239,
+  "name": "Koel, Bihar, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Sector 52, Gurugram": {
+  "lat": 28.4379091,
+  "lon": 77.07854789999999,
+  "name": "Sector 52, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mall parking, Sector 49, Gurugram": {
+  "lat": 28.4105574,
+  "lon": 77.0511231,
+  "name": "Block S, Uppal Southend, Sector 49, Gurugram, Haryana 122018, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "parking",
+   "point_of_interest"
+  ]
+ },
+ "Mall parking, Gurugram": {
+  "lat": 28.4594965,
+  "lon": 77.0266383,
+  "name": "Gurugram, Haryana, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Mall parking": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Sector 49, Gurugram": {
+  "lat": 28.4121197,
+  "lon": 77.048024,
+  "name": "Sector 49, Gurugram, Haryana 122018, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "M3M Merlin, Sector 67, Gurugram": {
+  "lat": 28.3897016,
+  "lon": 77.05909000000001,
+  "name": "M3M MERLIN, Sector 67, Gurugram, Haryana 122101, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Malibu Town, Gurugram": {
+  "lat": 28.4233707,
+  "lon": 77.0463098,
+  "name": "Malibu Towne, Sector 47, Gurugram, Haryana 122018, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Sector 45, Gurugram": {
+  "lat": 28.446591,
+  "lon": 77.06595279999999,
+  "name": "Sector 45, Gurugram, Haryana 122003, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Gurugram": {
+  "lat": 28.4594965,
+  "lon": 77.0266383,
+  "name": "Gurugram, Haryana, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Sector 25, Gurugram": {
+  "lat": 28.4844116,
+  "lon": 77.0859978,
+  "name": "Sector 25, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Veer Plaza, Spring Field Colony market, Sector 31, Faridabad": {
+  "lat": 28.4525407,
+  "lon": 77.31449359999999,
+  "name": "Spring Field Colony, Sector 32, Faridabad, Haryana 121003, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Veer Plaza, Faridabad": {
+  "lat": 28.4822249,
+  "lon": 77.3189562,
+  "name": "Veer Savarkar Marg, Saraswati Colony, Sehatpur, Faridabad, Haryana 121013, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Sector 86, Faridabad": {
+  "lat": 28.4038421,
+  "lon": 77.3467199,
+  "name": "Sector 86, Faridabad, Haryana 121007, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 7D, Faridabad, Ballabgarh": {
+  "lat": 28.3571392,
+  "lon": 77.3269941,
+  "name": "Sector 7D, Block C, NCB Colony, Sector 7, Faridabad, Haryana 121006, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Sector 7D, Ballabgarh": {
+  "lat": 28.3392693,
+  "lon": 77.32087229999999,
+  "name": "Ballabhgarh, Faridabad, Haryana, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 7D": {
+  "lat": 28.3571392,
+  "lon": 77.3269941,
+  "name": "Sector 7D, Block C, NCB Colony, Sector 7, Faridabad, Haryana 121006, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Ballabgarh, Faridabad": {
+  "lat": 28.3392693,
+  "lon": 77.32087229999999,
+  "name": "Ballabhgarh, Faridabad, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 21C, Faridabad": {
+  "lat": 28.4318699,
+  "lon": 77.2971115,
+  "name": "Sector 21C, Faridabad, Haryana 121012, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 46, Faridabad": {
+  "lat": 28.4367092,
+  "lon": 77.2991006,
+  "name": "Sector 46, Faridabad, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "14 villages in Punhana, Pinangwan, Ferozepur Jhirka and Bichhor areas, Nai, Luhinga Kalan, Luhinga Khurd, Jaimat, Jakhopur, Khedla, Tirwara, Aminabad, Gokalpur, Godhola, Mahu, Gulalta, Mamlika, Papda, Punhana": {
+  "lat": 27.8347247,
+  "lon": 77.2505733,
+  "name": "Tirwara, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "14 villages in Punhana, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "14 villages in Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Pinangwan, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Jhirka and Bichhor areas, Punhana": {
+  "lat": 27.7873427,
+  "lon": 76.94646329999999,
+  "name": "Firozpur Jhirka, Haryana 122104, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Jhirka and Bichhor areas": {
+  "lat": 27.7873427,
+  "lon": 76.94646329999999,
+  "name": "Firozpur Jhirka, Haryana 122104, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nai, Punhana": {
+  "lat": 27.8324154,
+  "lon": 77.2721234,
+  "name": "Nai, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nai": {
+  "lat": 27.8324154,
+  "lon": 77.2721234,
+  "name": "Nai, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Kalan, Punhana": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Kalan": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Khurd, Punhana": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Khurd": {
+  "lat": 28.9733514,
+  "lon": 76.1957618,
+  "name": "Mundhal Khurd, Haryana 127041, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jaimat, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jaimat": {
+  "lat": 27.8084258,
+  "lon": 77.1812254,
+  "name": "Jaimat, Rajasthan 321023, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jakhopur, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jakhopur": {
+  "lat": 28.0629024,
+  "lon": 76.8519159,
+  "name": "Jakhopur, Rajasthan 301707, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Khedla, Punhana": {
+  "lat": 27.8133661,
+  "lon": 77.1916497,
+  "name": "Kherla Punahana, Haryana, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Khedla": {
+  "lat": 26.7043124,
+  "lon": 76.8173138,
+  "name": "Khedla, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tirwara, Punhana": {
+  "lat": 27.8347247,
+  "lon": 77.2505733,
+  "name": "Tirwara, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tirwara": {
+  "lat": 27.8347247,
+  "lon": 77.2505733,
+  "name": "Tirwara, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Aminabad, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Aminabad": {
+  "lat": 28.560952,
+  "lon": 77.4451306,
+  "name": "Aimnabad, Greater Noida, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Gokalpur, Punhana": {
+  "lat": 27.8844454,
+  "lon": 77.2022734,
+  "name": "Moh yusuf kiryana store Gopalpur 12km from, Tehsil, Punhana, Mubarikpur, Haryana 122508, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "food",
+   "point_of_interest"
+  ]
+ },
+ "Akbarpur village, arrested at Jogipur Mod, Nuh": {
+  "lat": 28.0859528,
+  "lon": 77.0231553,
+  "name": "Jogipur, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Akbarpur village, Nuh": {
+  "lat": 27.8565837,
+  "lon": 77.1154368,
+  "name": "Akbarpur, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Akbarpur village": {
+  "lat": 26.4269869,
+  "lon": 82.5331119,
+  "name": "Akbarpur, Uttar Pradesh 224122, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "arrested at Jogipur Mod, Nuh": {
+  "lat": 28.0859528,
+  "lon": 77.0231553,
+  "name": "Jogipur, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "arrested at Jogipur Mod": {
+  "lat": 30.3363604,
+  "lon": 76.50907889999999,
+  "name": "Jogipur, Punjab 147021, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "Nuh, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Malab, Tauru valley barrier, Jaisinghpur, Tai village bridge, Nizampur, Nuh district, Tauru": {
+  "lat": 28.0376932,
+  "lon": 77.13629240000002,
+  "name": "Jaisinghpur, Haryana 121103, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Malab, Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Malab": {
+  "lat": 28.0382015,
+  "lon": 77.0132643,
+  "name": "Malab, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tauru valley barrier, Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tauru valley barrier": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jaisinghpur, Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jaisinghpur": {
+  "lat": 31.8996435,
+  "lon": 76.5979445,
+  "name": "Jaisinghpur, Himachal Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tai village bridge, Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tai village bridge": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Nizampur, Tauru": {
+  "lat": 28.2080548,
+  "lon": 76.9268541,
+  "name": "Nijampur Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nizampur": {
+  "lat": 31.6527614,
+  "lon": 74.9917416,
+  "name": "Nizampur, Punjab 143501, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nuh district, Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nuh district": {
+  "lat": 28.0106916,
+  "lon": 77.0564464,
+  "name": "Nuh, Haryana, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_3",
+   "political"
+  ]
+ },
+ "Tauru": {
+  "lat": 28.2119674,
+  "lon": 76.9512041,
+  "name": "Tauru, Haryana 122105, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Namak and Hussainpur village, accused from Reethat and Jaivant villages, Nuh": {
+  "lat": 28.1271988,
+  "lon": 77.0420541,
+  "name": "Ferozepur Namak, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Namak and Hussainpur village, Nuh": {
+  "lat": 28.1271988,
+  "lon": 77.0420541,
+  "name": "Ferozepur Namak, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Namak and Hussainpur village": {
+  "lat": 28.1271988,
+  "lon": 77.0420541,
+  "name": "Ferozepur Namak, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "accused from Reethat and Jaivant villages, Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "Nuh, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "accused from Reethat and Jaivant villages": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Villages across Nuh, Badoji, Alawalpur, Bichhor, Punhana, Ghida, Salahedi, Raiwasan, Tundlaka, Maroda, Navali, Nuh": {
+  "lat": 27.8471488,
+  "lon": 77.30659519999999,
+  "name": "Bichhor, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Villages across Nuh, Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "Nuh, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Villages across Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "Nuh, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Badoji, Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "4X2V+X65, Nuh, Nalhar, Haryana 122107, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Tirwada village and Ferozepur Dhahar village, Nuh": {
+  "lat": 27.8347247,
+  "lon": 77.2505733,
+  "name": "Tirwara, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tirwada village and Ferozepur Dhahar village": {
+  "lat": 30.9331348,
+  "lon": 74.6224755,
+  "name": "Firozpur, Punjab, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nuh, Punhana": {
+  "lat": 27.8619041,
+  "lon": 77.20549919999999,
+  "name": "Punhana, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Burak village, Luhinga Khurd and Ghulti village, Nuh": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Burak village, Nuh": {
+  "lat": 28.1023894,
+  "lon": 76.99310740000001,
+  "name": "Nuh, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Burak village": {
+  "lat": 29.0796904,
+  "lon": 75.42136219999999,
+  "name": "Budak, Haryana 125004, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Khurd and Ghulti village, Nuh": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Luhinga Khurd and Ghulti village": {
+  "lat": 27.8333586,
+  "lon": 77.13629240000002,
+  "name": "Luhinga kalan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Banarsi village, Charoda village, Tauru, Shekhpur village, Ferozepur Jhirka, Nuh, Pinangwan": {
+  "lat": 27.8577006,
+  "lon": 77.03233829999999,
+  "name": "Shekhpur, Haryana 122108, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Banarsi village, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Banarsi village": {
+  "lat": 21.3350692,
+  "lon": 82.0053365,
+  "name": "Banarsi-1, Chhattisgarh 493225, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Charoda village, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Charoda village": {
+  "lat": 21.2093023,
+  "lon": 81.43681529999999,
+  "name": "Charoda, Chhattisgarh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Tauru, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shekhpur village, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shekhpur village": {
+  "lat": 28.6428547,
+  "lon": 77.8910321,
+  "name": "Shekhpur, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Jhirka, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ferozepur Jhirka": {
+  "lat": 27.7873427,
+  "lon": 76.94646329999999,
+  "name": "Firozpur Jhirka, Haryana 122104, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nuh, Pinangwan": {
+  "lat": 27.8947659,
+  "lon": 77.10824439999999,
+  "name": "Pinangwan, Haryana 122508, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nalhar medical college, accused from Jaiwant and Nai villages and Pahari, Nuh": {
+  "lat": 28.0986857,
+  "lon": 76.9844677,
+  "name": "Nalhar, Haryana 122107, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Nalhar medical college, Nuh": {
+  "lat": 28.092728,
+  "lon": 76.9915908,
+  "name": "Medical College Rd, Nalhar, Haryana 122107, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "KMP bridge, Agra side, and Punhana Road, Hodal, Palwal": {
+  "lat": 27.8858527,
+  "lon": 77.3506646,
+  "name": "Hodal - Punhana Rd, Hodal, Haryana, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "KMP bridge, Palwal": {
+  "lat": 28.4731584,
+  "lon": 76.8555937,
+  "name": "Western Peripheral Expy, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "KMP bridge": {
+  "lat": 28.4731584,
+  "lon": 76.8555937,
+  "name": "Western Peripheral Expy, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Agra side, Palwal": {
+  "lat": 28.1356897,
+  "lon": 77.3292587,
+  "name": "Agra Chowk, Moti Colony, Palwal, Haryana 121102, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "transit_station"
+  ]
+ },
+ "Agra side": {
+  "lat": 27.1766701,
+  "lon": 78.00807449999999,
+  "name": "Agra, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "and Punhana Road, Palwal": {
+  "lat": 27.8840258,
+  "lon": 77.3406957,
+  "name": "Hodal - Punhana Rd, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "KMP bridge, Hathin Road, Palwal": {
+  "lat": 28.4731584,
+  "lon": 76.8555937,
+  "name": "Western Peripheral Expy, Haryana, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Hathin Road, Palwal": {
+  "lat": 28.1472852,
+  "lon": 77.3259878,
+  "name": "Palwal, Haryana 121102, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hathin Road": {
+  "lat": 27.9917781,
+  "lon": 77.1908653,
+  "name": "Hathin Rd, Haryana 121103, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Adarsh Colony, Palwal, Hodal": {
+  "lat": 27.8857525,
+  "lon": 77.3733555,
+  "name": "Adarsh Colony, Hodal, Haryana 121106, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Hotel near Mama Bhanja Chowk, Sonipat": {
+  "lat": 28.9947939,
+  "lon": 77.0244621,
+  "name": "Mama Banja Chowk, Balmiki Basti, Sonipat, Haryana 131001",
+  "type": "fine_partial",
+  "gtypes": [
+   "intersection"
+  ]
+ },
+ "Hotel near Mama Bhanja Chowk": {
+  "lat": 28.9947939,
+  "lon": 77.0244621,
+  "name": "Mama Banja Chowk, Balmiki Basti, Sonipat, Haryana 131001",
+  "type": "fine_partial",
+  "gtypes": [
+   "intersection"
+  ]
+ },
+ "Bahalgarh, Sonipat": {
+  "lat": 28.9611609,
+  "lon": 77.0932643,
+  "name": "Bahalgarh, Sonipat, Haryana 131021, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Jati Kalan village, Sonipat": {
+  "lat": 28.8616631,
+  "lon": 77.1628959,
+  "name": "Janti Kalan, Sonipat, Haryana 131028, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 6, Rewari, Dharuhera": {
+  "lat": 28.2142461,
+  "lon": 76.7985669,
+  "name": "Sector 6, Dharuhera, Haryana 123110, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Omaxe City, Bahadurgarh": {
+  "lat": 28.7052318,
+  "lon": 76.893714,
+  "name": "Omaxe City, Bahadurgarh, Haryana 124508, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 9, Bahadurgarh": {
+  "lat": 28.6842532,
+  "lon": 76.9427006,
+  "name": "Sector 9, Bahadurgarh, Haryana 124507, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Gamadi village, Bharatpur": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Gamadi village": {
+  "lat": 23.590802,
+  "lon": 73.0445862,
+  "name": "Gamadi, Gujarat 383002, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Bharatpur": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "follow-up raids in Nuh and Deeg, Bharatpur": {
+  "lat": 27.4725477,
+  "lon": 77.3267927,
+  "name": "Deeg, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "follow-up raids in Nuh and Deeg": {
+  "lat": 27.4725477,
+  "lon": 77.3267927,
+  "name": "Deeg, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kotwali police station area, Bharatpur city, Bharatpur": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kotwali police station area, Bharatpur": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kotwali police station area": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Bharatpur city, Bharatpur": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Bharatpur city": {
+  "lat": 27.2162601,
+  "lon": 77.4961373,
+  "name": "Bharatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kanwara hill area, Deeg, Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kanwara hill area, Kaman": {
+  "lat": 27.6280909,
+  "lon": 77.30659519999999,
+  "name": "Kanwara, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kanwara hill area": {
+  "lat": 19.1929097,
+  "lon": 73.0139616,
+  "name": "Hill Area, Kalwa, Thane, Maharashtra 400605, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Deeg, Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Deeg": {
+  "lat": 27.4725477,
+  "lon": 77.3267927,
+  "name": "Deeg, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Bilang, Hazariwas and Garh Ajan villages, Deeg": {
+  "lat": 27.6819015,
+  "lon": 77.20314929999999,
+  "name": "Garh Ajan, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Bilang, Deeg": {
+  "lat": 27.6712105,
+  "lon": 77.2275823,
+  "name": "Bilang, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Bilang": {
+  "lat": 27.6712105,
+  "lon": 77.2275823,
+  "name": "Bilang, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hazariwas and Garh Ajan villages, Deeg": {
+  "lat": 27.6819015,
+  "lon": 77.20314929999999,
+  "name": "Garh Ajan, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hazariwas and Garh Ajan villages": {
+  "lat": 27.6819015,
+  "lon": 77.20314929999999,
+  "name": "Garh Ajan, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kaithwara, Jiraheda, Jurhara, Hayatpur-Bhaudaki road, Khoh, Naktpur, Gopalgarh, Kharkhari road, Sikri, Deeg": {
+  "lat": 27.5762939,
+  "lon": 77.1061086,
+  "name": "gopal garh, mitthupura, Alamshah, Seekri Chak No. 2, Rajasthan 321024, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Kaithwara, Deeg": {
+  "lat": 27.5984164,
+  "lon": 77.142764,
+  "name": "Kaithwara, Rajasthan 321024, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Kaithwara": {
+  "lat": 27.5984164,
+  "lon": 77.142764,
+  "name": "Kaithwara, Rajasthan 321024, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jiraheda, Deeg": {
+  "lat": 27.4725477,
+  "lon": 77.3267927,
+  "name": "Deeg, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Jiraheda": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Jurhara, Deeg": {
+  "lat": 27.7642751,
+  "lon": 77.25201009999999,
+  "name": "Jurhara, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_4",
+   "political"
+  ]
+ },
+ "Jurhara": {
+  "lat": 27.7642751,
+  "lon": 77.25201009999999,
+  "name": "Jurhara, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_4",
+   "political"
+  ]
+ },
+ "Hayatpur-Bhaudaki road, Deeg": {
+  "lat": 27.5005211,
+  "lon": 77.2218338,
+  "name": "Hayatpur, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hayatpur-Bhaudaki road": {
+  "lat": 28.4151214,
+  "lon": 76.93416730000001,
+  "name": "Hayatpur, Sector 93, Gurugram, Haryana 122505, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Khoh, Deeg": {
+  "lat": 27.5284999,
+  "lon": 77.2512917,
+  "name": "Khoh, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Khoh": {
+  "lat": 27.5284999,
+  "lon": 77.2512917,
+  "name": "Khoh, Rajasthan 321203, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Naktpur, Deeg": {
+  "lat": 27.6235831,
+  "lon": 77.0578855,
+  "name": "Nakatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Naktpur": {
+  "lat": 27.6235831,
+  "lon": 77.0578855,
+  "name": "Nakatpur, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Gopalgarh, Deeg": {
+  "lat": 27.6540608,
+  "lon": 77.0612606,
+  "name": "Gopal Garh, Rajasthan 321204, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Gopalgarh": {
+  "lat": 27.2198483,
+  "lon": 77.5003091,
+  "name": "Gopalgarh, Bharatpur, Rajasthan 321001, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Hevatka and Navda villages, Deeg, Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hevatka and Navda villages, Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Hevatka and Navda villages": {
+  "lat": 21.4831639,
+  "lon": 70.2689786,
+  "name": "Meghpur, Gujarat 362610, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "KP canal turn, Kaman-Barsana road, Deeg, Kaman": {
+  "lat": 27.5986364,
+  "lon": 77.4097857,
+  "name": "Barsana Rd, Uttar Pradesh, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "KP canal turn, Kaman": {
+  "lat": 27.6567614,
+  "lon": 77.2690022,
+  "name": "Kaman, Rajasthan 321022, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "KP canal turn": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Kaman-Barsana road, Kaman": {
+  "lat": 27.5986364,
+  "lon": 77.4097857,
+  "name": "Barsana Rd, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Kaman-Barsana road": {
+  "lat": 27.5986364,
+  "lon": 77.4097857,
+  "name": "Barsana Rd, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Gadhaner, Dhaulet and Dhimri villages, Deeg, Pahari": {
+  "lat": 27.7730593,
+  "lon": 77.03917539999999,
+  "name": "Dhaulet, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Gadhaner, Pahari": {
+  "lat": 27.7915483,
+  "lon": 77.0823482,
+  "name": "Gadhaner, Rajasthan 321204, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Gadhaner": {
+  "lat": 27.7915483,
+  "lon": 77.0823482,
+  "name": "Gadhaner, Rajasthan 321204, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Dhaulet and Dhimri villages, Pahari": {
+  "lat": 27.7730593,
+  "lon": 77.03917539999999,
+  "name": "Dhaulet, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Dhaulet and Dhimri villages": {
+  "lat": 27.7730593,
+  "lon": 77.03917539999999,
+  "name": "Dhaulet, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Deeg, Pahari": {
+  "lat": 27.7099392,
+  "lon": 77.0818027,
+  "name": "Pahari, Rajasthan 321204, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Pahari": {
+  "lat": 27.7099392,
+  "lon": 77.0818027,
+  "name": "Pahari, Rajasthan 321204, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Forest on Kanchanner to Khedli Nanu road, Deeg, Jurhara": {
+  "lat": 27.4099262,
+  "lon": 77.0144153,
+  "name": "Kherli, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Forest on Kanchanner to Khedli Nanu road, Jurhara": {
+  "lat": 23.8791821,
+  "lon": 77.3317246,
+  "name": "Khedli, Madhya Pradesh 464111, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Forest on Kanchanner to Khedli Nanu road": {
+  "lat": 23.8791821,
+  "lon": 77.3317246,
+  "name": "Khedli, Madhya Pradesh 464111, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Deeg, Jurhara": {
+  "lat": 27.7642751,
+  "lon": 77.25201009999999,
+  "name": "Jurhara, Rajasthan, India",
+  "type": "coarse",
+  "gtypes": [
+   "administrative_area_level_4",
+   "political"
+  ]
+ },
+ "Devseras, Mudseras, Daulatpur and Nagla Akatiya villages, Mathura, Govardhan": {
+  "lat": 27.4940756,
+  "lon": 77.4650284,
+  "name": "Govardhan, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Devseras, Govardhan": {
+  "lat": 27.5410844,
+  "lon": 77.39560039999999,
+  "name": "Devseras, Uttar Pradesh 281502, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Devseras": {
+  "lat": 27.5410844,
+  "lon": 77.39560039999999,
+  "name": "Devseras, Uttar Pradesh 281502, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Mudseras, Govardhan": {
+  "lat": 27.5463153,
+  "lon": 77.358284,
+  "name": "Mudseras, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Mudseras": {
+  "lat": 27.5463153,
+  "lon": 77.358284,
+  "name": "Mudseras, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Daulatpur and Nagla Akatiya villages, Govardhan": {
+  "lat": 27.4940756,
+  "lon": 77.4650284,
+  "name": "Govardhan, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Daulatpur and Nagla Akatiya villages": {
+  "lat": 28.72787199999999,
+  "lon": 77.4049277,
+  "name": "Nagla, Uttar Pradesh 201003, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Mathura, Govardhan": {
+  "lat": 27.4940756,
+  "lon": 77.4650284,
+  "name": "Govardhan, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Mathura": {
+  "lat": 27.4924134,
+  "lon": 77.673673,
+  "name": "Mathura, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Govardhan": {
+  "lat": 27.4940756,
+  "lon": 77.4650284,
+  "name": "Govardhan, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shergarh area, Mathura, Shergarh": {
+  "lat": 27.7872843,
+  "lon": 77.6120835,
+  "name": "Shergarh, Uttar Pradesh 281404, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shergarh area, Shergarh": {
+  "lat": 28.6561574,
+  "lon": 79.37471409999999,
+  "name": "Shergarh, Uttar Pradesh 243505, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shergarh area": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Mathura, Shergarh": {
+  "lat": 27.4924134,
+  "lon": 77.673673,
+  "name": "Mathura, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Shergarh": {
+  "lat": 28.6561574,
+  "lon": 79.37471409999999,
+  "name": "Shergarh, Uttar Pradesh 243505, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Alwar Cyber Crime Police Station, Alwar": {
+  "lat": 27.5403996,
+  "lon": 76.6090974,
+  "name": "Near, bhawani top, Sonava Dungri, Aravali Vihar, Alwar, Rajasthan 301001, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Syalki ka Bas village, Alwar, Laxmangarh": {
+  "lat": 27.5529907,
+  "lon": 76.6345735,
+  "name": "Alwar, Rajasthan 301001, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Syalki ka Bas village, Laxmangarh": {
+  "lat": 27.8214683,
+  "lon": 75.0268822,
+  "name": "Laxmangarh, Rajasthan 332311, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Syalki ka Bas village": {
+  "lat": 20.593684,
+  "lon": 78.96288,
+  "name": "India",
+  "type": "coarse",
+  "gtypes": [
+   "country",
+   "political"
+  ]
+ },
+ "Alwar, Laxmangarh": {
+  "lat": 27.3647573,
+  "lon": 76.8603211,
+  "name": "Laxmangarh, Rajasthan 321607, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Alwar": {
+  "lat": 27.5529907,
+  "lon": 76.6345735,
+  "name": "Alwar, Rajasthan 301001, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Laxmangarh": {
+  "lat": 27.8214683,
+  "lon": 75.0268822,
+  "name": "Laxmangarh, Rajasthan 332311, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Samay Singh ka Bas village, Alwar, Govindgarh": {
+  "lat": 27.5529907,
+  "lon": 76.6345735,
+  "name": "Alwar, Rajasthan 301001, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Samay Singh ka Bas village, Govindgarh": {
+  "lat": 27.5078384,
+  "lon": 77.0075055,
+  "name": "Govind Garh, Rajasthan 301604, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Samay Singh ka Bas village": {
+  "lat": 19.459678,
+  "lon": 73.1522936,
+  "name": "Base, Maharashtra 421302, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Alwar, Govindgarh": {
+  "lat": 27.5078384,
+  "lon": 77.0075055,
+  "name": "Govind Garh, Rajasthan 301604, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Govindgarh": {
+  "lat": 24.3782023,
+  "lon": 81.30418,
+  "name": "Govindgarh, Madhya Pradesh 486550, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Vasundhara Enclave, Delhi": {
+  "lat": 28.6001813,
+  "lon": 77.3165886,
+  "name": "Vasundhara Enclave, New Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Maha Laxmi Enclave, Karawal Nagar, Delhi": {
+  "lat": 28.7183528,
+  "lon": 77.27536979999999,
+  "name": "Mahalaxmi Enclave, New Mustafabad, Delhi, 110090, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Samaypur village, Delhi": {
+  "lat": 28.7484487,
+  "lon": 77.1438812,
+  "name": "Samaypur, Delhi, 110042, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shastri Nagar, Delhi": {
+  "lat": 28.6754664,
+  "lon": 77.18047179999999,
+  "name": "Shastri Nagar, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Khichripur, Delhi": {
+  "lat": 28.6205422,
+  "lon": 77.31592959999999,
+  "name": "Khichripur, Kalyan Puri, Delhi, 110091, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Karampura, Delhi": {
+  "lat": 28.6648493,
+  "lon": 77.1475715,
+  "name": "Karam Pura, Delhi, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 43, Gurugram": {
+  "lat": 28.4600364,
+  "lon": 77.07980040000001,
+  "name": "Sector 43, Gurugram, Haryana 122009, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 40, Gurugram": {
+  "lat": 28.4498494,
+  "lon": 77.0566887,
+  "name": "Sector 40, Gurugram, Haryana 122003, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Raisina Residency, Sector 59, Gurugram": {
+  "lat": 28.4017202,
+  "lon": 77.1050788,
+  "name": "Raisina Residency, Golf Course Extension Road, Alahawas, Sector 59, Gurugram, Haryana 122098, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Sector 83, Gurugram": {
+  "lat": 28.3985667,
+  "lon": 76.9646908,
+  "name": "Sector 83, Gurugram, Haryana 122012, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 69, Gurugram": {
+  "lat": 28.3965979,
+  "lon": 77.034108,
+  "name": "Sector 69, Gurugram, Haryana 122101, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 48, Gurugram": {
+  "lat": 28.4176955,
+  "lon": 77.0359426,
+  "name": "Sector 48, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "DLF Phase-5, Gurugram": {
+  "lat": 28.4441998,
+  "lon": 77.1013505,
+  "name": "DLF Phase 5, Sector 43, Gurugram, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Basai Enclave, Sector 10, Gurugram": {
+  "lat": 28.4556479,
+  "lon": 76.9866277,
+  "name": "Basai Enclave, Vikas Nagar, Sector 10, Gurugram, Haryana 122006, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Amaatra Homes, Sector 10, Greater Noida West, Greater Noida": {
+  "lat": 28.5693723,
+  "lon": 77.4761571,
+  "name": "HF9F+MC8 Pradeep Dharm Kaata, Greater Noida West Link Rd, Vaidpura, Greater Noida, Uttar Pradesh 201306, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Sector 40, Noida": {
+  "lat": 28.563999,
+  "lon": 77.35569919999999,
+  "name": "Sector 40, Noida, Uttar Pradesh 201303, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 53, Noida": {
+  "lat": 28.590718,
+  "lon": 77.3604032,
+  "name": "Sector 53, Noida, Uttar Pradesh 201307, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 76, TOI reports Sector 113, Noida": {
+  "lat": 28.5620244,
+  "lon": 77.4027753,
+  "name": "Sector 113, Noida, Uttar Pradesh, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 76, Noida": {
+  "lat": 28.5682139,
+  "lon": 77.3834998,
+  "name": "Sector 76, Noida, Uttar Pradesh 201316, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 47, Noida": {
+  "lat": 28.550449,
+  "lon": 77.37120259999999,
+  "name": "Sector 47, Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Gaur City, Greater Noida West, Greater Noida": {
+  "lat": 28.5672226,
+  "lon": 77.4507019,
+  "name": "Greater Noida W Rd, Greater Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Sector 16B, West, Greater Noida": {
+  "lat": 28.5796403,
+  "lon": 77.4451663,
+  "name": "Ugf 16, Nirala Greenshire Rd, Sector 2, Patwari, Greater Noida, Uttar Pradesh 201318, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "finance",
+   "point_of_interest"
+  ]
+ },
+ "Sector 16B, Greater Noida": {
+  "lat": 28.6094736,
+  "lon": 77.4450708,
+  "name": "Panchsheel Greens, Eco Village 2, Ghaziabad, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Surajpur, Greater Noida": {
+  "lat": 28.5126976,
+  "lon": 77.48418579999999,
+  "name": "Surajpur, Greater Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Mahagun Mezzaria, Sector 76, Noida": {
+  "lat": 28.5606144,
+  "lon": 77.3840619,
+  "name": "Mahagun Mezzaria Rd, Sector 76, Noida, Uttar Pradesh 201305, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Lotus Boulevard, Sector 100, Noida": {
+  "lat": 28.5448319,
+  "lon": 77.3686907,
+  "name": "Lotus Boulevard, Sector 100, Noida, Uttar Pradesh 201304, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Vaishali, Ghaziabad": {
+  "lat": 28.6429341,
+  "lon": 77.3401896,
+  "name": "Vaishali, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Gulmohar Garden, Raj Nagar Extension, Ghaziabad": {
+  "lat": 28.7038528,
+  "lon": 77.4334428,
+  "name": "GULMOHAR GARDEN, Raj Nagar Extension, Ghaziabad, Uttar Pradesh 201003",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Windsor Park, Vaibhav Khand, Indirapuram, Ghaziabad": {
+  "lat": 28.6375834,
+  "lon": 77.3639306,
+  "name": "Windsor Park, GH 53, 5, near Vaibhav Park Roundabout, Vaibhav Khand, Indirapuram, Ghaziabad, Uttar Pradesh 201014, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Shalimar Garden, Sahibabad, Ghaziabad": {
+  "lat": 28.6872308,
+  "lon": 77.3412724,
+  "name": "Shalimar Garden, Sahibabad, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Shalimar Garden Extension-1, Ghaziabad": {
+  "lat": 28.6902392,
+  "lon": 77.3403391,
+  "name": "Shalimar Garden Extension I, Shalimar Garden, Sahibabad, Ghaziabad, Uttar Pradesh 201006, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Sector 18, Vasundhara, Ghaziabad": {
+  "lat": 28.6537239,
+  "lon": 77.352183,
+  "name": "Sector 18, Vasundhara, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Indirapuram, Ghaziabad": {
+  "lat": 28.6460176,
+  "lon": 77.3695166,
+  "name": "Indirapuram, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Parsvnath Majestic Floors, Vaibhav Khand, Indirapuram, Ghaziabad": {
+  "lat": 28.6372065,
+  "lon": 77.3689397,
+  "name": "Vaibhav Khand, Indirapuram, Ghaziabad, Uttar Pradesh 201014, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Parsvnath Majestic Floors, Ghaziabad": {
+  "lat": 28.6518138,
+  "lon": 77.3554588,
+  "name": "Green View 1 Block-B4, Green View 1, 7/2, Sector 17A, Pocket B, Sector 17, Vasundhara, Ghaziabad, Uttar Pradesh 201012, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Siddharth Vihar, Vijay Nagar, Ghaziabad": {
+  "lat": 28.6393239,
+  "lon": 77.4124606,
+  "name": "Siddhartha Vihar, Krishna Vihar, Vijay Nagar, Noida, Ghaziabad, Uttar Pradesh 201009, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Crossing Republik, Ghaziabad": {
+  "lat": 28.6299672,
+  "lon": 77.43507699999999,
+  "name": "Crossings Republik, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Officer City-2, Raj Nagar Extension, Ghaziabad": {
+  "lat": 28.7038718,
+  "lon": 77.4226595,
+  "name": "Officer city 2, 307, Raj Nagar Extension Rd, near Ajnara Integrity, Raj Nagar Extension, Ghaziabad, Uttar Pradesh 201003, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "C Block, Govindpuram, Ghaziabad": {
+  "lat": 28.6876551,
+  "lon": 77.4920649,
+  "name": "C-Block, Block I, Govindpuram, Ghaziabad, Uttar Pradesh 201013, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Sector 55, Faridabad": {
+  "lat": 28.3450903,
+  "lon": 77.2946328,
+  "name": "Sector 55, Faridabad, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Green Field Colony, Sector 43, Faridabad": {
+  "lat": 28.458023,
+  "lon": 77.29641,
+  "name": "Green Fields Colony, Sector 43, Faridabad, Haryana 121010, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "J Block, NIT-2, Faridabad": {
+  "lat": 28.385171,
+  "lon": 77.2890015,
+  "name": "Block J, New Industrial Twp 2, New Industrial Township, Faridabad, Haryana 121001, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Omaxe Heights, Sector 86, Greater Faridabad, Faridabad": {
+  "lat": 28.4075529,
+  "lon": 77.3386206,
+  "name": "Omaxe Heights Millennium Tower, OMAXE HEIGHTS, Omaxe Heights Rd, Sector 86, Faridabad, Haryana 121007, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Sector 30, Faridabad": {
+  "lat": 28.4425186,
+  "lon": 77.3223915,
+  "name": "Sector 30, Faridabad, Haryana, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 10, Faridabad": {
+  "lat": 28.379242,
+  "lon": 77.32556989999999,
+  "name": "Sector 10 DLF, Faridabad, Haryana 121006, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Block A, Sector 63, Noida": {
+  "lat": 28.6209681,
+  "lon": 77.3811702,
+  "name": "Sector 63, Noida, Uttar Pradesh 201309, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Block A, Noida": {
+  "lat": 28.5118066,
+  "lon": 77.3779878,
+  "name": "Block B, Sector 132, Noida, Uttar Pradesh 201304, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "B-87, H Block, Sector 63, Noida": {
+  "lat": 28.6298124,
+  "lon": 77.3796782,
+  "name": "H Block, Sector 63, Noida, Uttar Pradesh 201309, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "B-87, Noida": {
+  "lat": 28.5168137,
+  "lon": 77.5286101,
+  "name": "B87, Paramount Group, UPSIDC Site C, Surajpur, Greater Noida, Uttar Pradesh 201311, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Aitham Tower, Sector 62, Noida": {
+  "lat": 28.6207641,
+  "lon": 77.3639292,
+  "name": "Plot no 132, Block B, Industrial Area, Sector 62, Noida, Uttar Pradesh 201309, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Aitham Tower, Noida": {
+  "lat": 28.5738955,
+  "lon": 77.3844108,
+  "name": "Tower, PANCHSHEEL PRATISHTHA, Plot No 16, T1-201, Gardenia Gateway, Sector 75, Noida, Uttar Pradesh 201316, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Aitham Tower": {
+  "lat": 32.7446052,
+  "lon": 74.9778875,
+  "name": "Aitham, Jammu and Kashmir 180017",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Sarfabad village, Sector 73, Noida": {
+  "lat": 28.5859129,
+  "lon": 77.38662649999999,
+  "name": "Sarfabad, Sector 73, Noida, Uttar Pradesh 201316, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Bhutani Alphathum, Sector 90, Noida": {
+  "lat": 28.5132235,
+  "lon": 77.4107801,
+  "name": "Sector 90, Noida, Uttar Pradesh 201304, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Bhutani Alphathum, Noida": {
+  "lat": 28.5132235,
+  "lon": 77.4107801,
+  "name": "Sector 90, Noida, Uttar Pradesh 201304, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Bhutani Alphathum": {
+  "lat": 28.5132235,
+  "lon": 77.4107801,
+  "name": "Sector 90, Noida, Uttar Pradesh 201304, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Sector 59, Noida": {
+  "lat": 28.6075627,
+  "lon": 77.3683319,
+  "name": "Sector 59, Noida, Uttar Pradesh 201309, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 16, Noida": {
+  "lat": 28.5773799,
+  "lon": 77.31449359999999,
+  "name": "Sector 16, Noida, Uttar Pradesh 201301, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 65, Noida": {
+  "lat": 28.6125822,
+  "lon": 77.38480469999999,
+  "name": "Sector 65, Noida, Uttar Pradesh 201309, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "JP Cosmos, Sector 134, Noida": {
+  "lat": 28.5032125,
+  "lon": 77.381609,
+  "name": "Ground Floor, Shop 65, Paras One33, Sector 133, Noida, Uttar Pradesh 201304, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Sector 2, Noida": {
+  "lat": 28.5846875,
+  "lon": 77.31592959999999,
+  "name": "Sector 2, Noida, Uttar Pradesh 201301, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Noida": {
+  "lat": 28.5355161,
+  "lon": 77.3910265,
+  "name": "Noida, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Noida Special Economic Zone, NSEZ, Phase 2, Noida": {
+  "lat": 28.5413965,
+  "lon": 77.3970354,
+  "name": "Noida Special Economic Zone, Block A, Phase-2, Noida, Uttar Pradesh 201305, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_3"
+  ]
+ },
+ "Sector 136, Noida": {
+  "lat": 28.5046197,
+  "lon": 77.4027753,
+  "name": "Sector 136, Noida, Uttar Pradesh 201304, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 6, Noida": {
+  "lat": 28.593565,
+  "lon": 77.3188016,
+  "name": "Sector 6, Noida, Uttar Pradesh 201301, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "D-16, Sector 6, Noida": {
+  "lat": 28.5925275,
+  "lon": 77.3204579,
+  "name": "d, Block F, F-16, F Block, Sector 6, Noida, Uttar Pradesh 201301, India",
+  "type": "fine",
+  "gtypes": [
+   "street_address",
+   "subpremise"
+  ]
+ },
+ "Bisrakh, Greater Noida West, Greater Noida": {
+  "lat": 28.5741875,
+  "lon": 77.4353125,
+  "name": "HCFP+M4, Sector 1, Bisrakh Jalalpur, Greater Noida, Bisrakh Jalalpur, Uttar Pradesh 201318, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "store"
+  ]
+ },
+ "Bisrakh, Greater Noida": {
+  "lat": 28.568093,
+  "lon": 77.4344775,
+  "name": "Bisrakh Jalalpur, Greater Noida, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Cherry County, Bisrakh, Greater Noida West, Greater Noida": {
+  "lat": 28.5741875,
+  "lon": 77.4353125,
+  "name": "HCFP+M4, Sector 1, Bisrakh Jalalpur, Greater Noida, Bisrakh Jalalpur, Uttar Pradesh 201318, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "store"
+  ]
+ },
+ "Cherry County, Greater Noida": {
+  "lat": 28.6006491,
+  "lon": 77.4469901,
+  "name": "Cherry County St, Tech Zone IV, Amrapali Dream Valley, Ithaira, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Gaur City Centre, Greater Noida West, Greater Noida": {
+  "lat": 28.605595,
+  "lon": 77.4279075,
+  "name": "Sector 4, Greater Noida W Rd, Gaur City 1, Sector 4, Greater Noida, Ghaziabad, Uttar Pradesh 201318, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "shopping_mall"
+  ]
+ },
+ "Gaur City Centre, Greater Noida": {
+  "lat": 28.605595,
+  "lon": 77.4279075,
+  "name": "Sector 4, Greater Noida W Rd, Gaur City 1, Sector 4, Greater Noida, Ghaziabad, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "shopping_mall"
+  ]
+ },
+ "Greater Noida West, Greater Noida": {
+  "lat": 28.6028549,
+  "lon": 77.44979409999999,
+  "name": "Greater Noida West, Panchsheel Greens 2, Ithaira, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Krishna County, Sector 1, Greater Noida West, Greater Noida": {
+  "lat": 28.5571448,
+  "lon": 77.4425579,
+  "name": "Sector 1, Aimnabad, Greater Noida, Bisrakh Jalalpur, Uttar Pradesh 201318, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest"
+  ]
+ },
+ "Krishna County, Greater Noida": {
+  "lat": 28.5577272,
+  "lon": 77.4431835,
+  "name": "Krishna County D Block Rd, Sector 1, Aimnabad, Bisrakh Jalalpur, Uttar Pradesh 201318, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Shahberi, Greater Noida West, Greater Noida": {
+  "lat": 28.5842667,
+  "lon": 77.4407092,
+  "name": "Greater Noida W Rd, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "route"
+  ]
+ },
+ "Sector 41, Noida": {
+  "lat": 28.5639862,
+  "lon": 77.3625903,
+  "name": "Sector 41, Noida, Uttar Pradesh 201303, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 49, Noida": {
+  "lat": 28.5636272,
+  "lon": 77.3725608,
+  "name": "Sector 49, Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 29, Noida": {
+  "lat": 28.5681286,
+  "lon": 77.33393099999999,
+  "name": "Sector 29, Noida, Uttar Pradesh 201303, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 100, Noida": {
+  "lat": 28.5452415,
+  "lon": 77.36794789999999,
+  "name": "Sector 100, Noida, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 77, Noida": {
+  "lat": 28.5688192,
+  "lon": 77.3909312,
+  "name": "Sector 77, Noida, Uttar Pradesh 201316, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Crossings Republik, Ghaziabad": {
+  "lat": 28.6299672,
+  "lon": 77.43507699999999,
+  "name": "Crossings Republik, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Shakti Khand, Indirapuram, Ghaziabad": {
+  "lat": 28.6468613,
+  "lon": 77.37072979999999,
+  "name": "Shakti Khand 2, Indirapuram, Ghaziabad, Uttar Pradesh 201014, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Gyan Khand II, Indirapuram, Ghaziabad": {
+  "lat": 28.6437542,
+  "lon": 77.3529008,
+  "name": "Gyan Khand II, Indirapuram, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Pacific Mall, Kaushambi, Ghaziabad": {
+  "lat": 28.6465644,
+  "lon": 77.3200581,
+  "name": "Pacific Mall, Plot Alpha, Sahibabad Industrial Area Site 4, Sahibabad, Ghaziabad, Uttar Pradesh 201010, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Gaur Green City, Indirapuram, Ghaziabad": {
+  "lat": 28.6338523,
+  "lon": 77.36384629999999,
+  "name": "GAUR GREEN CITY, Vaibhav Khand, Indirapuram, Ghaziabad, Uttar Pradesh 201014, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Rajendra Nagar, Sahibabad, Ghaziabad": {
+  "lat": 28.6866522,
+  "lon": 77.3701146,
+  "name": "Rajendra Nagar, Sahibabad, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Gaur Siddhartham, Siddharth Vihar, Ghaziabad": {
+  "lat": 28.6599168,
+  "lon": 77.4060429,
+  "name": "Gaur Siddhartham, D-2236, Siddharth Vihar, Indirapuram, Ghaziabad, Uttar Pradesh 201009, India",
+  "type": "fine",
+  "gtypes": [
+   "premise",
+   "street_address"
+  ]
+ },
+ "Muradnagar, Ghaziabad": {
+  "lat": 28.7718326,
+  "lon": 77.5074593,
+  "name": "Muradnagar, Uttar Pradesh 201206, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Muradnagar": {
+  "lat": 28.7718326,
+  "lon": 77.5074593,
+  "name": "Muradnagar, Uttar Pradesh 201206, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Ghaziabad": {
+  "lat": 28.6691565,
+  "lon": 77.45375779999999,
+  "name": "Ghaziabad, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Raj Nagar Extension, Ghaziabad": {
+  "lat": 28.7030425,
+  "lon": 77.430373,
+  "name": "Raj Nagar Extension, Ghaziabad, Uttar Pradesh 201003, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Nandgram, Ghaziabad": {
+  "lat": 28.6881515,
+  "lon": 77.4087929,
+  "name": "Nandgram, Ghukna, Ghaziabad, Uttar Pradesh 201003, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Vijay Nagar, Ghaziabad": {
+  "lat": 28.6461553,
+  "lon": 77.4241923,
+  "name": "Vijay Nagar, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ },
+ "Sector 13, Vasundhara, Ghaziabad": {
+  "lat": 28.6546477,
+  "lon": 77.3637954,
+  "name": "Sector 13, Vasundhara, Ghaziabad, Uttar Pradesh, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_2"
+  ]
+ },
+ "Saleh Nagar Colony, Loni, Ghaziabad": {
+  "lat": 28.7499518,
+  "lon": 77.2783453,
+  "name": "P7XH+X8Q, salah nagar, Loni, Ghaziabad, Uttar Pradesh 201102, India",
+  "type": "fine_partial",
+  "gtypes": [
+   "establishment",
+   "point_of_interest",
+   "primary_school",
+   "school"
+  ]
+ },
+ "Saleh Nagar Colony, Ghaziabad": {
+  "lat": 28.8976287,
+  "lon": 77.5418791,
+  "name": "Saleh Nagar, Uttar Pradesh, India",
+  "type": "coarse",
+  "gtypes": [
+   "locality",
+   "political"
+  ]
+ },
+ "Saleh Nagar Colony": {
+  "lat": 26.7859013,
+  "lon": 80.9269949,
+  "name": "Saleh Nagar, Ruchi Khand 1, LDA Colony, Lucknow, Uttar Pradesh 226012, India",
+  "type": "fine",
+  "gtypes": [
+   "neighborhood",
+   "political"
+  ]
+ },
+ "Loni, Ghaziabad": {
+  "lat": 28.7333526,
+  "lon": 77.2986264,
+  "name": "Loni, Ghaziabad, Uttar Pradesh 201102, India",
+  "type": "fine",
+  "gtypes": [
+   "political",
+   "sublocality",
+   "sublocality_level_1"
+  ]
+ }
+}

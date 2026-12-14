@@ -1,0 +1,1373 @@
+[
+ {
+  "id": "i159",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Jaipur, Rajasthan",
+   "Haryana"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i172",
+  "age": 50,
+  "gender": "female",
+  "profile": "journalist (copy editor)",
+  "elderly": false,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "CBI"
+  ],
+  "duration_days": 7,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "abroad (country not named)"
+  ],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i173",
+  "age": 32,
+  "gender": "male",
+  "profile": null,
+  "elderly": false,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "Anti-Terrorism Squad (ATS)"
+  ],
+  "duration_days": null,
+  "transactions": 2,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i174",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Kapashera, Delhi",
+   "Bihar",
+   "Madhya Pradesh"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i175",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Lucknow, Uttar Pradesh",
+   "Agra, Uttar Pradesh",
+   "Shivpuri, Madhya Pradesh",
+   "Rajgarh, Madhya Pradesh",
+   "Bhopal, Madhya Pradesh"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i176",
+  "age": null,
+  "gender": "male",
+  "profile": "doctor",
+  "elderly": null,
+  "contact_channel": [
+   "other"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i177",
+  "age": null,
+  "gender": "female",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Meerut, Uttar Pradesh",
+   "Muzaffarnagar, Uttar Pradesh",
+   "Russia"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i178",
+  "age": 75,
+  "gender": "male",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [
+   "Delhi Police Commissioner (Rakesh Asthana)",
+   "police ACP"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i179",
+  "age": 71,
+  "gender": "male",
+  "profile": "Ayurvedic doctor",
+  "elderly": true,
+  "contact_channel": [
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [
+   "Delhi Police"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i180",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "SMS link",
+   "phone call"
+  ],
+  "impersonated": [
+   "electricity company"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i181",
+  "age": 29,
+  "gender": "female",
+  "profile": "librarian",
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp"
+  ],
+  "impersonated": [
+   "traffic challan authority"
+  ],
+  "duration_days": 4,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i182",
+  "age": null,
+  "gender": "female",
+  "profile": "university professor",
+  "elderly": null,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "airline customer care"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i183",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "other"
+  ],
+  "impersonated": [
+   "e-commerce customer care"
+  ],
+  "duration_days": null,
+  "transactions": 2,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Jhansi, Uttar Pradesh",
+   "Jharkhand"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i184",
+  "age": null,
+  "gender": "male",
+  "profile": "businessman",
+  "elderly": null,
+  "contact_channel": [
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i185",
+  "age": 29,
+  "gender": "male",
+  "profile": "private firm employee",
+  "elderly": false,
+  "contact_channel": [
+   "phone call",
+   "WhatsApp"
+  ],
+  "impersonated": [
+   "courier company",
+   "Mumbai Crime Branch"
+  ],
+  "duration_days": 1,
+  "transactions": 1,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i186",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "courier company",
+   "police"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i187",
+  "age": null,
+  "gender": "male",
+  "profile": "retired IAS officer",
+  "elderly": true,
+  "contact_channel": [],
+  "impersonated": [
+   "Mumbai Police DSP"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Vadodara, Gujarat"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i188",
+  "age": 70,
+  "gender": "male",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Jasdan Mandi, Fatehgarh Sahib, Punjab",
+   "Nohra, Patiala, Punjab",
+   "Maharashtra"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i189",
+  "age": 28,
+  "gender": "female",
+  "profile": "HR executive (private company)",
+  "elderly": false,
+  "contact_channel": [
+   "phone call",
+   "other"
+  ],
+  "impersonated": [
+   "TRAI",
+   "Mumbai Police (Govandi police station)"
+  ],
+  "duration_days": 1,
+  "transactions": 1,
+  "amount_recovered_or_frozen_inr": 98000,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i190",
+  "age": 69,
+  "gender": "male",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "electricity company (DHBVN)"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i191",
+  "age": null,
+  "gender": "female",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "SMS link"
+  ],
+  "impersonated": [
+   "HDFC Bank"
+  ],
+  "duration_days": 1,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i192",
+  "age": 45,
+  "gender": "male",
+  "profile": "civil contractor",
+  "elderly": false,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "e-commerce customer care"
+  ],
+  "duration_days": null,
+  "transactions": 3,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i193",
+  "age": 32,
+  "gender": "female",
+  "profile": null,
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [
+   "stock adviser"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i194",
+  "age": null,
+  "gender": "male",
+  "profile": "businessman",
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp"
+  ],
+  "impersonated": [],
+  "duration_days": 30,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": 16200000,
+  "traced_to": [
+   "Chennai, Tamil Nadu",
+   "Assam",
+   "Bhubaneswar, Odisha",
+   "Haryana",
+   "Rajasthan"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i195",
+  "age": 37,
+  "gender": "male",
+  "profile": null,
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [],
+  "duration_days": 62,
+  "transactions": 24,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i196",
+  "age": 63,
+  "gender": "male",
+  "profile": "retired government official",
+  "elderly": true,
+  "contact_channel": [
+   "Facebook",
+   "WhatsApp"
+  ],
+  "impersonated": [
+   "financial adviser",
+   "brokerage firms (names not given)"
+  ],
+  "duration_days": 37,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i197",
+  "age": 50,
+  "gender": "male",
+  "profile": "engineering consultant",
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [],
+  "duration_days": 40,
+  "transactions": 9,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i198",
+  "age": 49,
+  "gender": "male",
+  "profile": "software engineer",
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp",
+   "other"
+  ],
+  "impersonated": [
+   "stock adviser"
+  ],
+  "duration_days": 31,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i199",
+  "age": null,
+  "gender": "male",
+  "profile": "private company employee",
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": 5,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i200",
+  "age": 33,
+  "gender": "male",
+  "profile": "ITBP officer",
+  "elderly": false,
+  "contact_channel": [
+   "WhatsApp",
+   "Telegram",
+   "website or app"
+  ],
+  "impersonated": [],
+  "duration_days": 73,
+  "transactions": 70,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i201",
+  "age": null,
+  "gender": "male",
+  "profile": "shop owner (automobile accessories)",
+  "elderly": null,
+  "contact_channel": [
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i202",
+  "age": null,
+  "gender": "male",
+  "profile": "retired IAS officer",
+  "elderly": true,
+  "contact_channel": [
+   "SMS link",
+   "phone call"
+  ],
+  "impersonated": [
+   "electricity company"
+  ],
+  "duration_days": 1,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i203",
+  "age": null,
+  "gender": "male",
+  "profile": "chartered accountant",
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [
+   "HDFC Securities"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i204",
+  "age": 55,
+  "gender": "female",
+  "profile": "retired teacher",
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "WhatsApp",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "CBI"
+  ],
+  "duration_days": 28,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "India"
+  ],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i205",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "other",
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [],
+  "duration_days": 21,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": 5200000,
+  "traced_to": [
+   "Dehradun, Uttarakhand",
+   "Dubai",
+   "Mathura, Uttar Pradesh",
+   "Aligarh, Uttar Pradesh"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i206",
+  "age": 82,
+  "gender": "female",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "Telegram"
+  ],
+  "impersonated": [
+   "Mumbai Police"
+  ],
+  "duration_days": 3,
+  "transactions": 1,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i207",
+  "age": 57,
+  "gender": null,
+  "profile": null,
+  "elderly": false,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "police",
+   "court officials"
+  ],
+  "duration_days": 9,
+  "transactions": 1,
+  "amount_recovered_or_frozen_inr": 1000000,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i208",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Telegram"
+  ],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i209",
+  "age": null,
+  "gender": "female",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "cyber crime officer"
+  ],
+  "duration_days": 1,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i210",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Facebook",
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [
+   "popular investment platform (not named)"
+  ],
+  "duration_days": null,
+  "transactions": 22,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Rajasthan"
+  ],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i211",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "FedEx",
+   "Mumbai Cyber Crime Cell",
+   "Mumbai Crime Branch",
+   "CBI",
+   "RBI"
+  ],
+  "duration_days": 2,
+  "transactions": 1,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i212",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [
+   "YouTube centre officer",
+   "Delhi Crime Branch"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i213",
+  "age": null,
+  "gender": "male",
+  "profile": "school manager",
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [
+   "CBI",
+   "YouTube employee"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i214",
+  "age": null,
+  "gender": "male",
+  "profile": "returned NRI",
+  "elderly": null,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "Paytm customer care"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i215",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "e-commerce customer care"
+  ],
+  "duration_days": 1,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i216",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Facebook",
+   "website or app"
+  ],
+  "impersonated": [
+   "woman IT professional"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i217",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp"
+  ],
+  "impersonated": [
+   "Mew Wealth Private Limited"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Deoria, Uttar Pradesh"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i218",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "Mumbai Crime Branch CID inspector"
+  ],
+  "duration_days": 3,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i219",
+  "age": null,
+  "gender": "male",
+  "profile": "mechanical engineer",
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "courier company",
+   "cyber cell",
+   "Delhi Police"
+  ],
+  "duration_days": 6,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i220",
+  "age": null,
+  "gender": "male",
+  "profile": "company employee",
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "video call"
+  ],
+  "impersonated": [
+   "Mumbai Crime Branch"
+  ],
+  "duration_days": 3,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i221",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "WhatsApp",
+   "video call",
+   "phone call"
+  ],
+  "impersonated": [
+   "CBI"
+  ],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Ferozepur Jhirka, Nuh, Haryana"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i222",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": 2825000,
+  "traced_to": [],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i247",
+  "age": 72,
+  "gender": "female",
+  "profile": "retired advocate",
+  "elderly": true,
+  "contact_channel": [
+   "phone call"
+  ],
+  "impersonated": [
+   "police"
+  ],
+  "duration_days": 9,
+  "transactions": 5,
+  "amount_recovered_or_frozen_inr": 1700000,
+  "traced_to": [],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i248",
+  "age": 76,
+  "gender": "female",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "Airtel",
+   "Mumbai Crime Branch"
+  ],
+  "duration_days": 23,
+  "transactions": 8,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Cambodia"
+  ],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i249",
+  "age": 73,
+  "gender": "female",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "FedEx",
+   "NCB Mumbai",
+   "investigating officers"
+  ],
+  "duration_days": 5,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i250",
+  "age": null,
+  "gender": "female",
+  "profile": "wife of retired Army colonel",
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "WhatsApp",
+   "video call"
+  ],
+  "impersonated": [
+   "Mumbai Crime Branch",
+   "police"
+  ],
+  "duration_days": 7,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i251",
+  "age": 72,
+  "gender": "male",
+  "profile": null,
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "CBI",
+   "judge",
+   "police"
+  ],
+  "duration_days": 21,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i252",
+  "age": null,
+  "gender": "female",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "police",
+   "ED"
+  ],
+  "duration_days": 7,
+  "transactions": 2,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i253",
+  "age": null,
+  "gender": null,
+  "profile": "retired professional",
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "WhatsApp",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "Mumbai Cyber Crime Branch",
+   "CBI",
+   "PMLA court judge"
+  ],
+  "duration_days": 38,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i254",
+  "age": 40,
+  "gender": "female",
+  "profile": "doctor",
+  "elderly": false,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "Mumbai Police (Tilak Nagar police station)"
+  ],
+  "duration_days": 2,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i255",
+  "age": null,
+  "gender": "male",
+  "profile": "businessman (son) and his father",
+  "elderly": true,
+  "contact_channel": [
+   "WhatsApp"
+  ],
+  "impersonated": [
+   "brokerage firm (name not given)"
+  ],
+  "duration_days": 52,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": 12000000,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i269",
+  "age": 55,
+  "gender": "female",
+  "profile": "retired school teacher",
+  "elderly": true,
+  "contact_channel": [
+   "phone call",
+   "video call"
+  ],
+  "impersonated": [
+   "TRAI",
+   "police",
+   "CBI"
+  ],
+  "duration_days": 28,
+  "transactions": 3,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": false,
+  "source_read": true
+ },
+ {
+  "id": "i270",
+  "age": 65,
+  "gender": "male",
+  "profile": "retired government official (Food Corporation of India)",
+  "elderly": true,
+  "contact_channel": [
+   "WhatsApp",
+   "video call"
+  ],
+  "impersonated": [
+   "Delhi Police"
+  ],
+  "duration_days": 6,
+  "transactions": 3,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i271",
+  "age": null,
+  "gender": "female",
+  "profile": "government officer",
+  "elderly": null,
+  "contact_channel": [
+   "phone call",
+   "other"
+  ],
+  "impersonated": [
+   "FedEx",
+   "Mumbai Narcotics Cell",
+   "police DCP"
+  ],
+  "duration_days": 3,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i272",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "other",
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [],
+  "duration_days": 18,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": 2957000,
+  "traced_to": [
+   "Dasna, Ghaziabad, Uttar Pradesh",
+   "Dehradun, Uttarakhand",
+   "Dubai",
+   "Cambodia"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ },
+ {
+  "id": "i273",
+  "age": null,
+  "gender": null,
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [
+   "Facebook",
+   "WhatsApp",
+   "website or app"
+  ],
+  "impersonated": [
+   "popular investment platform (not named)"
+  ],
+  "duration_days": null,
+  "transactions": 22,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Rajasthan"
+  ],
+  "arrests_made": null,
+  "source_read": true
+ },
+ {
+  "id": "i274",
+  "age": null,
+  "gender": "male",
+  "profile": null,
+  "elderly": null,
+  "contact_channel": [],
+  "impersonated": [],
+  "duration_days": null,
+  "transactions": null,
+  "amount_recovered_or_frozen_inr": null,
+  "traced_to": [
+   "Upper Kot, Loni, Ghaziabad, Uttar Pradesh",
+   "Koyal Enclave, Ghaziabad, Uttar Pradesh"
+  ],
+  "arrests_made": true,
+  "source_read": true
+ }
+]

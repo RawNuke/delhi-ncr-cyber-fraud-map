@@ -1,0 +1,2032 @@
+[
+ {
+  "metric": "Cyber financial fraud cases reported",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 4003,
+  "unit": "cases",
+  "note": "Delhi Police figures given to Lok Sabha, Starred Q.337, 11 Aug 2026",
+  "source_name": "Lok Sabha (MHA reply)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS337_x3tuGy.pdf"
+ },
+ {
+  "metric": "Persons arrested for cyber financial fraud",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 3544,
+  "unit": "persons",
+  "note": "Delhi Police figures given to Lok Sabha, Starred Q.337, 11 Aug 2026",
+  "source_name": "Lok Sabha (MHA reply)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS337_x3tuGy.pdf"
+ },
+ {
+  "metric": "Amount reported lost to cyber financial fraud",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 849.8,
+  "unit": "INR crore",
+  "note": "Delhi Police figures given to Lok Sabha, Starred Q.337, 11 Aug 2026",
+  "source_name": "Lok Sabha (MHA reply)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS337_x3tuGy.pdf"
+ },
+ {
+  "metric": "Amount recovered in cyber financial fraud",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 112.76,
+  "unit": "INR crore",
+  "note": "Delhi Police figures given to Lok Sabha, Starred Q.337, 11 Aug 2026",
+  "source_name": "Lok Sabha (MHA reply)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS337_x3tuGy.pdf"
+ },
+ {
+  "metric": "Registered cases of digital payment fraud and online cheating",
+  "area": "Delhi",
+  "year": "2023",
+  "value": 1475,
+  "unit": "cases",
+  "note": "Rajya Sabha Unstarred Q.4221, 1 Apr 2026, citing Delhi Police. Reply PDF mirror: https://scamstats.org/sources/IN/rs-au4221-delhi-efir-threshold-2026.pdf",
+  "source_name": "The Times of India (Rajya Sabha reply)",
+  "source_url": "https://timesofindia.indiatimes.com/india/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government/articleshow/129954976.cms"
+ },
+ {
+  "metric": "Registered cases of digital payment fraud and online cheating",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 1707,
+  "unit": "cases",
+  "note": "Rajya Sabha Unstarred Q.4221, 1 Apr 2026, citing Delhi Police. Reply PDF mirror: https://scamstats.org/sources/IN/rs-au4221-delhi-efir-threshold-2026.pdf",
+  "source_name": "The Times of India (Rajya Sabha reply)",
+  "source_url": "https://timesofindia.indiatimes.com/india/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government/articleshow/129954976.cms"
+ },
+ {
+  "metric": "Registered cases of digital payment fraud and online cheating",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 3800,
+  "unit": "cases",
+  "note": "Rajya Sabha Unstarred Q.4221, 1 Apr 2026, citing Delhi Police. Reply PDF mirror: https://scamstats.org/sources/IN/rs-au4221-delhi-efir-threshold-2026.pdf",
+  "source_name": "The Times of India (Rajya Sabha reply)",
+  "source_url": "https://timesofindia.indiatimes.com/india/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government/articleshow/129954976.cms"
+ },
+ {
+  "metric": "Total amount defrauded in digital payment fraud and online cheating cases",
+  "area": "Delhi",
+  "year": "2023-2025",
+  "value": 1716.64,
+  "unit": "INR crore",
+  "note": "Rajya Sabha Unstarred Q.4221, 1 Apr 2026, citing Delhi Police. Reply PDF mirror: https://scamstats.org/sources/IN/rs-au4221-delhi-efir-threshold-2026.pdf",
+  "source_name": "The Times of India (Rajya Sabha reply)",
+  "source_url": "https://timesofindia.indiatimes.com/india/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government/articleshow/129954976.cms"
+ },
+ {
+  "metric": "Amount recovered from those cases so far",
+  "area": "Delhi",
+  "year": "2023-2025",
+  "value": 174.84,
+  "unit": "INR crore",
+  "note": "Rajya Sabha Unstarred Q.4221, 1 Apr 2026, citing Delhi Police. Reply PDF mirror: https://scamstats.org/sources/IN/rs-au4221-delhi-efir-threshold-2026.pdf. About 10% of amount defrauded.",
+  "source_name": "The Times of India (Rajya Sabha reply)",
+  "source_url": "https://timesofindia.indiatimes.com/india/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government/articleshow/129954976.cms"
+ },
+ {
+  "metric": "Cyber police stations and cyber cells functioning",
+  "area": "Delhi",
+  "year": "2026",
+  "value": "15 cyber police stations, 2 cyber cells",
+  "unit": "count",
+  "note": "Working strength: 40 inspectors, 115 SIs, 64 ASIs, 371 head constables, 323 constables (same Rajya Sabha reply)",
+  "source_name": "7Globe (TOI syndication)",
+  "source_url": "https://www.7globe.in/rs-1717-crore-lost-to-digital-fraud-in-delhi-since-2023-only-10-recovered-government-india-news/"
+ },
+ {
+  "metric": "Amount stolen by cyber fraudsters",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 1100,
+  "unit": "INR crore (approx.)",
+  "note": "Senior Delhi Police officer quoted by PTI; differs from Parliament figure",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/the-new-age-dacoity-cyber-fraudsters-rob-delhi-of-rs-1250-crore-in-one-year/2825032"
+ },
+ {
+  "metric": "Amount stolen by cyber fraudsters",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 1250,
+  "unit": "INR crore (approx.)",
+  "note": "Senior Delhi Police officer quoted by PTI; differs from Parliament figure of Rs 849.80 crore",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/the-new-age-dacoity-cyber-fraudsters-rob-delhi-of-rs-1250-crore-in-one-year/2825032"
+ },
+ {
+  "metric": "Recovery rate of defrauded amount",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 10,
+  "unit": "percent",
+  "note": "Delhi Police via PTI",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/the-new-age-dacoity-cyber-fraudsters-rob-delhi-of-rs-1250-crore-in-one-year/2825032"
+ },
+ {
+  "metric": "Recovery rate of defrauded amount",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 24,
+  "unit": "percent",
+  "note": "Delhi Police via PTI",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/the-new-age-dacoity-cyber-fraudsters-rob-delhi-of-rs-1250-crore-in-one-year/2825032"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2015",
+  "value": 712,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2015",
+  "value": 6.3,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2019",
+  "value": 795,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2019",
+  "value": 26,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2020",
+  "value": 1687,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2020",
+  "value": 35,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2021",
+  "value": 1630,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2021",
+  "value": 91,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2022",
+  "value": 1545,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2022",
+  "value": 120,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2023",
+  "value": 1347,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2023",
+  "value": 400,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 1591,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 1145,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber fraud cases lodged (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 1600,
+  "unit": "cases",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure is 'around 1,600'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Amount cheated in cyber fraud cases (Delhi Police Cyber Cell data)",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 1271,
+  "unit": "INR crore",
+  "note": "Delhi Police Cyber Cell data reported by HT; 2025 figure 'exceeding Rs 1,271 crore'",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Share of cheated amount blocked/frozen",
+  "area": "Delhi",
+  "year": "2025",
+  "value": 25,
+  "unit": "percent (approx.)",
+  "note": "Senior IFSO officer quoted; earlier years 10-15%",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/cybercrime-losses-in-delhi-soar-190-fold-in-a-decade-101767034254360.html"
+ },
+ {
+  "metric": "Cyber complaints filed",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 140000,
+  "unit": "complaints (approx.)",
+  "note": "'1.4 lakh complaints' in 2024",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/delhi/delhi-hardlook-we-get-25-50-complaints-a-day-at-each-station-delhis-cyber-police-battle-staff-shortage-tech-savvy-criminals-10026899/"
+ },
+ {
+  "metric": "Amount lost to cyber cheats",
+  "area": "Delhi",
+  "year": "2024",
+  "value": 700,
+  "unit": "INR crore (over)",
+  "note": "'over Rs 700 crore' in 2024",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/delhi/delhi-hardlook-we-get-25-50-complaints-a-day-at-each-station-delhis-cyber-police-battle-staff-shortage-tech-savvy-criminals-10026899/"
+ },
+ {
+  "metric": "Amount lost to cyber cheats",
+  "area": "Delhi",
+  "year": "2025 (to 21 May)",
+  "value": 450,
+  "unit": "INR crore (approx.)",
+  "note": "Year to 21 May 2025",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/delhi/delhi-hardlook-we-get-25-50-complaints-a-day-at-each-station-delhis-cyber-police-battle-staff-shortage-tech-savvy-criminals-10026899/"
+ },
+ {
+  "metric": "Complaints at Dwarka district cyber police station",
+  "area": "Delhi - Dwarka district",
+  "year": "2024",
+  "value": 19000,
+  "unit": "complaints (approx.)",
+  "note": "Highest of the 15 cyber police stations; 6,000 by April 2025",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/delhi/delhi-hardlook-we-get-25-50-complaints-a-day-at-each-station-delhis-cyber-police-battle-staff-shortage-tech-savvy-criminals-10026899/"
+ },
+ {
+  "metric": "Amount siphoned in online cyber scams",
+  "area": "Delhi",
+  "year": "2024 (Jan-Jun)",
+  "value": 452,
+  "unit": "INR crore",
+  "note": "Delhi Police data",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/delhi/you-miss-they-hit-rs-452-crore-lost-to-cyber-cons-in-delhi-in-6-months/articleshow/115920912.cms"
+ },
+ {
+  "metric": "Amount siphoned in online cyber scams",
+  "area": "Delhi",
+  "year": "2023 (Jan-Jun)",
+  "value": 175,
+  "unit": "INR crore",
+  "note": "Delhi Police data",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/delhi/you-miss-they-hit-rs-452-crore-lost-to-cyber-cons-in-delhi-in-6-months/articleshow/115920912.cms"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Delhi",
+  "year": "2024 (Jan-Jun)",
+  "value": 61525,
+  "unit": "complaints",
+  "note": "Delhi Police data",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/delhi/you-miss-they-hit-rs-452-crore-lost-to-cyber-cons-in-delhi-in-6-months/articleshow/115920912.cms"
+ },
+ {
+  "metric": "Cyber complaints on national portal",
+  "area": "Delhi",
+  "year": "2023 (Jan-Jun)",
+  "value": 55267,
+  "unit": "complaints",
+  "note": "Delhi Police data",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/delhi/you-miss-they-hit-rs-452-crore-lost-to-cyber-cons-in-delhi-in-6-months/articleshow/115920912.cms"
+ },
+ {
+  "metric": "Share of defrauded funds put on hold",
+  "area": "Delhi",
+  "year": "2025 (to mid-Oct)",
+  "value": 20,
+  "unit": "percent (nearly)",
+  "note": "DCP IFSO Vinit Kumar; 2024 about 10%; losses nearly Rs 1,000 crore so far in 2025",
+  "source_name": "Financial Express (PTI)",
+  "source_url": "https://www.financialexpress.com/india-news/delhiites-lost-rs-1000-crore-to-cyber-frauds-innbsp2025-sonbspfarnbsppolice/4014043/"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Central district",
+  "year": "2024 (Jan-Jun)",
+  "value": 33,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Central district",
+  "year": "2023",
+  "value": 44,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Central district",
+  "year": "2022",
+  "value": 68,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Dwarka district",
+  "year": "2024 (Jan-Jun)",
+  "value": 59,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Dwarka district",
+  "year": "2023",
+  "value": 161,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Dwarka district",
+  "year": "2022",
+  "value": 137,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - East district",
+  "year": "2024 (Jan-Jun)",
+  "value": 18,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - East district",
+  "year": "2023",
+  "value": 82,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - East district",
+  "year": "2022",
+  "value": 61,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - New Delhi district",
+  "year": "2024 (Jan-Jun)",
+  "value": 20,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - New Delhi district",
+  "year": "2023",
+  "value": 45,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - New Delhi district",
+  "year": "2022",
+  "value": 48,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North district",
+  "year": "2024 (Jan-Jun)",
+  "value": 32,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North district",
+  "year": "2023",
+  "value": 125,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North district",
+  "year": "2022",
+  "value": 136,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North East district",
+  "year": "2024 (Jan-Jun)",
+  "value": 40,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North East district",
+  "year": "2023",
+  "value": 53,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North East district",
+  "year": "2022",
+  "value": 42,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North West district",
+  "year": "2024 (Jan-Jun)",
+  "value": 47,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North West district",
+  "year": "2023",
+  "value": 73,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - North West district",
+  "year": "2022",
+  "value": 66,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer district",
+  "year": "2024 (Jan-Jun)",
+  "value": 54,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer district",
+  "year": "2023",
+  "value": 105,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer district",
+  "year": "2022",
+  "value": 84,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer North district",
+  "year": "2024 (Jan-Jun)",
+  "value": 20,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer North district",
+  "year": "2023",
+  "value": 64,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Outer North district",
+  "year": "2022",
+  "value": 59,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Rohini district",
+  "year": "2024 (Jan-Jun)",
+  "value": 45,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Rohini district",
+  "year": "2023",
+  "value": 61,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Rohini district",
+  "year": "2022",
+  "value": 117,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Shahdara district",
+  "year": "2024 (Jan-Jun)",
+  "value": 12,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Shahdara district",
+  "year": "2023",
+  "value": 137,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - Shahdara district",
+  "year": "2022",
+  "value": 159,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South district",
+  "year": "2024 (Jan-Jun)",
+  "value": 63,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South district",
+  "year": "2023",
+  "value": 129,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South district",
+  "year": "2022",
+  "value": 123,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South West district",
+  "year": "2024 (Jan-Jun)",
+  "value": 100,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South West district",
+  "year": "2023",
+  "value": 75,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South West district",
+  "year": "2022",
+  "value": 3,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South East district",
+  "year": "2024 (Jan-Jun)",
+  "value": 48,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South East district",
+  "year": "2023",
+  "value": 101,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - South East district",
+  "year": "2022",
+  "value": 165,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - West district",
+  "year": "2024 (Jan-Jun)",
+  "value": 36,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - West district",
+  "year": "2023",
+  "value": 84,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district)",
+  "area": "Delhi - West district",
+  "year": "2022",
+  "value": 139,
+  "unit": "FIRs",
+  "note": "Table compiled by Dainik Jagran from Delhi Police website; 2024 covers January-June. South West 2022 value of 3 as printed.",
+  "source_name": "Dainik Jagran",
+  "source_url": "https://www.jagran.com/delhi/new-delhi-city-ncr-most-crime-happens-not-across-yamuna-but-in-this-district-of-delhi-cyber-crime-here-is-five-times-more-than-shahdara-23754724.html"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, top four)",
+  "area": "Delhi - Dwarka district",
+  "year": "2023",
+  "value": 159,
+  "unit": "FIRs",
+  "note": "Delhi Police data per The Hindu; differs slightly from Jagran table (Dwarka 161, Shahdara 137)",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/cybercrime-cases-in-delhi-drop-by-7/article67714204.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, top four)",
+  "area": "Delhi - Shahdara district",
+  "year": "2023",
+  "value": 143,
+  "unit": "FIRs",
+  "note": "Delhi Police data per The Hindu; differs slightly from Jagran table (Dwarka 161, Shahdara 137)",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/cybercrime-cases-in-delhi-drop-by-7/article67714204.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, top four)",
+  "area": "Delhi - South district",
+  "year": "2023",
+  "value": 129,
+  "unit": "FIRs",
+  "note": "Delhi Police data per The Hindu; differs slightly from Jagran table (Dwarka 161, Shahdara 137)",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/cybercrime-cases-in-delhi-drop-by-7/article67714204.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, top four)",
+  "area": "Delhi - North district",
+  "year": "2023",
+  "value": 125,
+  "unit": "FIRs",
+  "note": "Delhi Police data per The Hindu; differs slightly from Jagran table (Dwarka 161, Shahdara 137)",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/cybercrime-cases-in-delhi-drop-by-7/article67714204.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered at 15 district cyber police stations (first year)",
+  "area": "Delhi",
+  "year": "Dec 2021-Dec 2022",
+  "value": 1477,
+  "unit": "FIRs",
+  "note": "548 solved; 1,516 arrested",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/over-1500-arrests-548-cases-solved-busy-first-year-at-delhis-cyber-police-stations/article66379165.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, first year of cyber police stations)",
+  "area": "Delhi - South East district",
+  "year": "Dec 2021-Dec 2022",
+  "value": 165,
+  "unit": "FIRs",
+  "note": "Delhi Police data",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/over-1500-arrests-548-cases-solved-busy-first-year-at-delhis-cyber-police-stations/article66379165.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, first year of cyber police stations)",
+  "area": "Delhi - Shahdara district",
+  "year": "Dec 2021-Dec 2022",
+  "value": 160,
+  "unit": "FIRs",
+  "note": "Delhi Police data",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/over-1500-arrests-548-cases-solved-busy-first-year-at-delhis-cyber-police-stations/article66379165.ece"
+ },
+ {
+  "metric": "Cyber crime FIRs registered (district, first year of cyber police stations)",
+  "area": "Delhi - West district",
+  "year": "Dec 2021-Dec 2022",
+  "value": 139,
+  "unit": "FIRs",
+  "note": "Delhi Police data",
+  "source_name": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/over-1500-arrests-548-cases-solved-busy-first-year-at-delhis-cyber-police-stations/article66379165.ece"
+ },
+ {
+  "metric": "Cyber cases registered (South West district cyber police)",
+  "area": "Delhi - South West district",
+  "year": "2023",
+  "value": 100,
+  "unit": "cases",
+  "note": "Covers Vasant Kunj, RK Puram, Safdarjung Enclave, Delhi Cantt, Sarojini Nagar, Vasant Vihar",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount lost (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2023",
+  "value": 9.05,
+  "unit": "INR crore",
+  "note": "2025 exact figure Rs 5,07,68,452",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount recovered (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2023",
+  "value": 0.36,
+  "unit": "INR crore",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Arrests (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2023",
+  "value": 105,
+  "unit": "persons",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Cyber cases registered (South West district cyber police)",
+  "area": "Delhi - South West district",
+  "year": "2024",
+  "value": 112,
+  "unit": "cases",
+  "note": "Covers Vasant Kunj, RK Puram, Safdarjung Enclave, Delhi Cantt, Sarojini Nagar, Vasant Vihar",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount lost (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2024",
+  "value": 15.8,
+  "unit": "INR crore",
+  "note": "2025 exact figure Rs 5,07,68,452",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount recovered (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2024",
+  "value": 4.83,
+  "unit": "INR crore",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Arrests (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2024",
+  "value": 185,
+  "unit": "persons",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Cyber cases registered (South West district cyber police)",
+  "area": "Delhi - South West district",
+  "year": "2025 (to 4 Sep)",
+  "value": 90,
+  "unit": "cases",
+  "note": "Covers Vasant Kunj, RK Puram, Safdarjung Enclave, Delhi Cantt, Sarojini Nagar, Vasant Vihar",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount lost (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2025 (to 4 Sep)",
+  "value": 5.08,
+  "unit": "INR crore",
+  "note": "2025 exact figure Rs 5,07,68,452",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Amount recovered (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2025 (to 4 Sep)",
+  "value": 2.27,
+  "unit": "INR crore",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "Arrests (South West district cyber cases)",
+  "area": "Delhi - South West district",
+  "year": "2025 (to 4 Sep)",
+  "value": 147,
+  "unit": "persons",
+  "note": "",
+  "source_name": "ThePrint (PTI)",
+  "source_url": "https://theprint.in/india/from-mewat-to-jamtara-cybercrime-trail-drains-rs-30-cr-in-2-5-years-in-southwest-delhi/2741179"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Delhi (UT)",
+  "year": "2020",
+  "value": 168,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Delhi (UT)",
+  "year": "2021",
+  "value": 356,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Delhi (UT)",
+  "year": "2022",
+  "value": 685,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Delhi (UT)",
+  "year": "2023",
+  "value": 407,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Delhi (UT)",
+  "year": "2024",
+  "value": 404,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Haryana",
+  "year": "2020",
+  "value": 656,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Haryana",
+  "year": "2021",
+  "value": 622,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Haryana",
+  "year": "2022",
+  "value": 681,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Haryana",
+  "year": "2023",
+  "value": 751,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Haryana",
+  "year": "2024",
+  "value": 1815,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Uttar Pradesh",
+  "year": "2020",
+  "value": 11097,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Uttar Pradesh",
+  "year": "2021",
+  "value": 8829,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Uttar Pradesh",
+  "year": "2022",
+  "value": 10117,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Uttar Pradesh",
+  "year": "2023",
+  "value": 10794,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime cases registered (state/UT)",
+  "area": "Uttar Pradesh",
+  "year": "2024",
+  "value": 11073,
+  "unit": "cases",
+  "note": "NCRB Crime in India via Lok Sabha Unstarred Q.251, 21 Jul 2026, Annexure-I",
+  "source_name": "Lok Sabha (MHA reply, NCRB data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU251_hTDkTd.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Delhi City",
+  "year": "2021",
+  "value": 345,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Delhi City",
+  "year": "2022",
+  "value": 685,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Delhi City",
+  "year": "2023",
+  "value": 407,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Ghaziabad",
+  "year": "2021",
+  "value": 451,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Ghaziabad",
+  "year": "2022",
+  "value": 626,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city",
+  "area": "Ghaziabad",
+  "year": "2023",
+  "value": 880,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime rate (per lakh, 2011 population)",
+  "area": "Delhi City",
+  "year": "2023",
+  "value": 2.5,
+  "unit": "per lakh",
+  "note": "Table 9B.1; chargesheeting rate 49.0%",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crime rate (per lakh, 2011 population)",
+  "area": "Ghaziabad",
+  "year": "2023",
+  "value": 37.3,
+  "unit": "per lakh",
+  "note": "Table 9B.1; chargesheeting rate 13.5%",
+  "source_name": "NCRB Crime in India 2023",
+  "source_url": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city (34 cities table)",
+  "area": "Faridabad",
+  "year": "2021",
+  "value": 47,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1 for 34 cities of 1-2 million; 2023 rate 3.5 per lakh, chargesheeting 60.5%",
+  "source_name": "NCRB via OpenCity",
+  "source_url": "https://data.opencity.in/dataset/40449a25-7fb3-4e38-91b9-f834af6078e2/resource/a08751e9-c4fa-44e5-a9ed-05864d2fbb0e/download/d00a835d-d3e9-4ef1-955e-9cf3f5c8302d.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city (34 cities table)",
+  "area": "Faridabad",
+  "year": "2022",
+  "value": 47,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1 for 34 cities of 1-2 million; 2023 rate 3.5 per lakh, chargesheeting 60.5%",
+  "source_name": "NCRB via OpenCity",
+  "source_url": "https://data.opencity.in/dataset/40449a25-7fb3-4e38-91b9-f834af6078e2/resource/a08751e9-c4fa-44e5-a9ed-05864d2fbb0e/download/d00a835d-d3e9-4ef1-955e-9cf3f5c8302d.pdf"
+ },
+ {
+  "metric": "NCRB cyber crimes in metropolitan city (34 cities table)",
+  "area": "Faridabad",
+  "year": "2023",
+  "value": 49,
+  "unit": "cases",
+  "note": "NCRB Crime in India 2023, Table 9B.1 for 34 cities of 1-2 million; 2023 rate 3.5 per lakh, chargesheeting 60.5%",
+  "source_name": "NCRB via OpenCity",
+  "source_url": "https://data.opencity.in/dataset/40449a25-7fb3-4e38-91b9-f834af6078e2/resource/a08751e9-c4fa-44e5-a9ed-05864d2fbb0e/download/d00a835d-d3e9-4ef1-955e-9cf3f5c8302d.pdf"
+ },
+ {
+  "metric": "Amount defrauded from residents",
+  "area": "Gurugram",
+  "year": "2024",
+  "value": 387.96,
+  "unit": "INR crore",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Gurugram",
+  "year": "2024",
+  "value": 40051,
+  "unit": "complaints",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber FIRs registered",
+  "area": "Gurugram",
+  "year": "2024",
+  "value": 1358,
+  "unit": "FIRs",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber crime arrests",
+  "area": "Gurugram",
+  "year": "2024",
+  "value": 1868,
+  "unit": "persons",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Amount defrauded from residents",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 281.99,
+  "unit": "INR crore",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 41395,
+  "unit": "complaints",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber FIRs registered",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 1633,
+  "unit": "FIRs",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Cyber crime arrests",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 2649,
+  "unit": "persons",
+  "note": "Gurugram Police data",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Amount refunded directly to victims",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 32.39,
+  "unit": "INR crore",
+  "note": "Plus amounts on hold",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-lost-lesser-amount-to-cyber-frauds-in-2025-police-10443921/"
+ },
+ {
+  "metric": "Amount lost to cyber fraud (alternate figure)",
+  "area": "Gurugram",
+  "year": "2024",
+  "value": 346,
+  "unit": "INR crore",
+  "note": "HT figure differs from IE (387.96)",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-sees-dip-major-crimes-101766858775773.html"
+ },
+ {
+  "metric": "Amount lost to cyber fraud (alternate figure)",
+  "area": "Gurugram",
+  "year": "2025",
+  "value": 250,
+  "unit": "INR crore (around)",
+  "note": "HT figure differs from IE (281.99)",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-sees-dip-major-crimes-101766858775773.html"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Gurugram",
+  "year": "2021",
+  "value": 11282,
+  "unit": "complaints",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Amount defrauded",
+  "area": "Gurugram",
+  "year": "2021",
+  "value": 6,
+  "unit": "INR crore (over)",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Gurugram",
+  "year": "2022",
+  "value": 17913,
+  "unit": "complaints",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Amount defrauded",
+  "area": "Gurugram",
+  "year": "2022",
+  "value": 109,
+  "unit": "INR crore (over)",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Cyber complaints received",
+  "area": "Gurugram",
+  "year": "2023",
+  "value": 32755,
+  "unit": "complaints",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Amount defrauded",
+  "area": "Gurugram",
+  "year": "2023",
+  "value": 210,
+  "unit": "INR crore (over)",
+  "note": "Gurugram Police report",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Amount defrauded",
+  "area": "Gurugram",
+  "year": "2024 (Jan-early Jul)",
+  "value": 285,
+  "unit": "INR crore (around)",
+  "note": "19,725 complaints, 597 FIRs, 788 arrests in same period",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/"
+ },
+ {
+  "metric": "Cyber complaints / FIRs / arrests / recovered",
+  "area": "Gurugram",
+  "year": "2023",
+  "value": "33,776 complaints; 600 FIRs; 650 arrests; Rs 25 crore recovered",
+  "unit": "mixed",
+  "note": "Gurugram Police via PTI",
+  "source_name": "ETGovernment (PTI)",
+  "source_url": "https://government.economictimes.indiatimes.com/news/secure-india/2023-cyber-crime-33776-complaints-received-650-fraudsters-arrested-rs-25-cr-recovered-says-gurugram-police/106376106"
+ },
+ {
+  "metric": "Fake electricity bill fraud complaints / FIRs / loss",
+  "area": "Gurugram",
+  "year": "2023 (1 Jan-23 Mar)",
+  "value": "60 complaints; 17 FIRs; over Rs 2 crore lost",
+  "unit": "mixed",
+  "note": "35 similar cases registered in 2022",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/cities/gurugram-news/fraudsters-dupe-60-of-2-crore-in-guise-of-paying-power-bills-in-gurugram-101679596081702.html"
+ },
+ {
+  "metric": "Cyber crime incidents recorded",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2021",
+  "value": 699,
+  "unit": "incidents",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Amount returned to victims",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2021",
+  "value": 21070477,
+  "unit": "INR",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Cyber crime incidents recorded",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2022",
+  "value": 887,
+  "unit": "incidents",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Amount returned to victims",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2022",
+  "value": 51012569,
+  "unit": "INR",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Cyber crime incidents recorded",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2023",
+  "value": 875,
+  "unit": "incidents",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Amount returned to victims",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2023",
+  "value": 78462389,
+  "unit": "INR",
+  "note": "Commissionerate data",
+  "source_name": "The420.in",
+  "source_url": "https://the420.in/complaint-in-golden-hour-leads-to-return-of-7-84-crore-in-cyber-crime-case-first-hour-after-cyber-crime-crucial/"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2021",
+  "value": 32,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2022",
+  "value": 49,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2023",
+  "value": 183,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2024",
+  "value": 134,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2025",
+  "value": 135,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Cases registered at cybercrime police station",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "2026 (to 3 Oct)",
+  "value": 537,
+  "unit": "cases",
+  "note": "Only the dedicated cybercrime police station, not all police stations",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Amount frozen in fraudulent transactions",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "Dec 2022-May 2026",
+  "value": 141.7,
+  "unit": "INR crore (over)",
+  "note": "Over Rs 75 crore returned to victims",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/1-in-every-5-cyber-fraud-victims-in-noida-a-senior-citizen/articleshow/135126948.cms"
+ },
+ {
+  "metric": "Amount frozen / refunded / arrests",
+  "area": "Gautam Buddh Nagar (Noida)",
+  "year": "1 Jan 2023-27 Mar 2026",
+  "value": "Rs 139.5 crore frozen; Rs 68.3 crore refunded; 1,692 arrests",
+  "unit": "mixed",
+  "note": "Noida Cyber Crime Branch data",
+  "source_name": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/noida/around-1-7k-cybercriminals-arrested-since-23-over-68-crore-stolen-money-returned-to-victims-say-police/articleshow/129854414.cms"
+ },
+ {
+  "metric": "Cyber fraud cases at Ghaziabad cyber police station",
+  "area": "Ghaziabad",
+  "year": "1 Jan 2024-31 Oct 2026",
+  "value": 849,
+  "unit": "cases",
+  "note": "Of these, 390 share trading cases involving Rs 145.65 crore (about 46%)",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/share-trading-scheme-instagram-ad-ghaziabad-couple-savings-10979374/"
+ },
+ {
+  "metric": "Cyber cases / arrests / recovered / blocked",
+  "area": "Faridabad",
+  "year": "2023",
+  "value": "183 cases; 423 arrests; Rs 5.38 crore recovered; Rs 2.71 crore blocked",
+  "unit": "mixed",
+  "note": "Faridabad Police spokesperson and ACP Cyber",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/faridabad-sees-sharp-rise-in-number-of-cybercrimes-583699"
+ },
+ {
+  "metric": "Cyber complaints received at three cyber police stations",
+  "area": "Faridabad",
+  "year": "2023 (December)",
+  "value": 532,
+  "unit": "complaints",
+  "note": "Central, NIT and Ballabhgarh stations; 920 in first three weeks of Jan 2024",
+  "source_name": "The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/haryana/faridabad-sees-sharp-rise-in-number-of-cybercrimes-583699"
+ },
+ {
+  "metric": "Domestic cyber crime hotspots named by MHA data",
+  "area": "India (includes NCR)",
+  "year": "2024",
+  "value": "Deoghar; Deeg, Alwar, Jaipur, Jodhpur; Nuh; Mathura, Gautam Buddha Nagar; Kolkata; Surat; Nalanda, Nawada; Bengaluru Urban; Kozhikode",
+  "unit": "list",
+  "note": "Attributed to a source, with NCRP data for 2021-2024",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/india/cybercrime-sharp-rise-complaints-2024-govt-data-9816845/"
+ },
+ {
+  "metric": "Share of cyber crimes originating from district (MHA top-10 list)",
+  "area": "Bharatpur",
+  "year": "3 years to Mar 2023",
+  "value": 16,
+  "unit": "percent",
+  "note": "Home ministry data accessed by HT; Gurugram ranked 6th and Alwar 7th; Mewat/NCR belt = 54.1% of cyber crimes",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Share of cyber crimes originating from district (MHA top-10 list)",
+  "area": "Mathura",
+  "year": "3 years to Mar 2023",
+  "value": 14,
+  "unit": "percent",
+  "note": "Home ministry data accessed by HT; Gurugram ranked 6th and Alwar 7th; Mewat/NCR belt = 54.1% of cyber crimes",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Share of cyber crimes originating from district (MHA top-10 list)",
+  "area": "Nuh",
+  "year": "3 years to Mar 2023",
+  "value": 12,
+  "unit": "percent",
+  "note": "Home ministry data accessed by HT; Gurugram ranked 6th and Alwar 7th; Mewat/NCR belt = 54.1% of cyber crimes",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Share of cyber crimes originating from district (MHA top-10 list)",
+  "area": "Jamtara",
+  "year": "3 years to Mar 2023",
+  "value": 12,
+  "unit": "percent",
+  "note": "Home ministry data accessed by HT; Gurugram ranked 6th and Alwar 7th; Mewat/NCR belt = 54.1% of cyber crimes",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Share of cyber crimes originating from district (MHA top-10 list)",
+  "area": "Deoghar",
+  "year": "3 years to Mar 2023",
+  "value": 10,
+  "unit": "percent",
+  "note": "Home ministry data accessed by HT; Gurugram ranked 6th and Alwar 7th; Mewat/NCR belt = 54.1% of cyber crimes",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Rank in MHA list of cyber crime origin points",
+  "area": "Gurugram",
+  "year": "3 years to Mar 2023",
+  "value": 6,
+  "unit": "rank",
+  "note": "Alwar ranked 7",
+  "source_name": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bharatpur-district-in-rajasthan-tops-india-s-cybercrime-chart-followed-by-mathura-and-nuh-with-54-1-of-total-cybercrimes-from-the-ncr-region-101684694289352.html"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Bharatpur",
+  "year": "Jan 2020-Jun 2023",
+  "value": 18,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Mathura",
+  "year": "Jan 2020-Jun 2023",
+  "value": 12,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Nuh",
+  "year": "Jan 2020-Jun 2023",
+  "value": 11,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Deoghar",
+  "year": "Jan 2020-Jun 2023",
+  "value": 10,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Jamtara",
+  "year": "Jan 2020-Jun 2023",
+  "value": 9.6,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Gurugram",
+  "year": "Jan 2020-Jun 2023",
+  "value": 8.1,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Share of reported cyber crime (FCRF study, not official)",
+  "area": "Alwar",
+  "year": "Jan 2020-Jun 2023",
+  "value": 5.1,
+  "unit": "percent",
+  "note": "Future Crime Research Foundation (IIT Kanpur incubated) private study",
+  "source_name": "Sify",
+  "source_url": "https://www.sify.com/security/landscape-of-fraud-indias-cybercrime-heatmap-from-jamtara-to-bharatpur-via-surat/"
+ },
+ {
+  "metric": "Emerging cyber crime hotspots monitored by agencies (Delhi and Haryana)",
+  "area": "Delhi; Haryana",
+  "year": "2023",
+  "value": "Delhi: Ashok Nagar, Uttam Nagar, Shakarpur, Harkesh Nagar, Okhla, Azadpur. Haryana: Mewat, Bhiwani, Nuh, Palwal, Manota, Hasanpur, Hathan Gaon",
+  "unit": "list",
+  "note": "Unnamed official sources via PTI",
+  "source_name": "The Economic Times (PTI)",
+  "source_url": "https://m.economictimes.com/news/india/these-three-dozen-cities-villages-are-the-cybercrime-hotspots-in-nine-states/articleshow/99068807.cms"
+ },
+ {
+  "metric": "Share of reported fraud originating from Deeg (I4C)",
+  "area": "Deeg",
+  "year": "2024",
+  "value": 19,
+  "unit": "percent (Feb 2024)",
+  "note": "I4C; Deeg fraud calls fell from 6,530 (Feb) to 2,546 (Jun) and 1,501 (Aug 2024)",
+  "source_name": "India Today",
+  "source_url": "https://www.indiatoday.in/india-today-insight/story/how-rajasthan-busted-its-jamtara-of-cyber-fraud-2597227-2024-09-10"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Delhi",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 34156,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Alwar",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 28629,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Bharatpur",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 19160,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Mathura",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 11403,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Kaman",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 10496,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Gurgaon",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 8659,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Punahana",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 8447,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Agra",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 5103,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "I4C ATM hotspot: number of cash-withdrawal transactions",
+  "area": "Faridabad",
+  "year": "2024 (presentation dated 26 Jul 2024)",
+  "value": 4694,
+  "unit": "transactions",
+  "note": "I4C 'Trends in Cybercrimes & Banking abuse' slide 'Intelligence - ATM Hotspots'; period not stated on slide",
+  "source_name": "MHA-I4C presentation",
+  "source_url": "https://ciet.ncert.gov.in/storage/app/public/files/17/webinar01/August2024/08032024.pdf"
+ },
+ {
+  "metric": "Mule accounts identified (MHA hotspot list)",
+  "area": "Delhi",
+  "year": "2025 (to 30 Jun)",
+  "value": 19296,
+  "unit": "accounts",
+  "note": "MHA; national total 1,47,445 mule accounts as of 30 Jun 2025",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/india/mumbai-delhi-bengaluru-among-top-10-hotspots-for-mule-accounts-in-india-centre-10195337/"
+ },
+ {
+  "metric": "Mule accounts identified (MHA hotspot list)",
+  "area": "Gurgaon",
+  "year": "2025 (to 30 Jun)",
+  "value": 13513,
+  "unit": "accounts",
+  "note": "MHA; national total 1,47,445 mule accounts as of 30 Jun 2025",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/india/mumbai-delhi-bengaluru-among-top-10-hotspots-for-mule-accounts-in-india-centre-10195337/"
+ },
+ {
+  "metric": "Mule accounts identified (MHA hotspot list)",
+  "area": "New Delhi",
+  "year": "2025 (to 30 Jun)",
+  "value": 2334,
+  "unit": "accounts",
+  "note": "MHA; national total 1,47,445 mule accounts as of 30 Jun 2025",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/india/mumbai-delhi-bengaluru-among-top-10-hotspots-for-mule-accounts-in-india-centre-10195337/"
+ },
+ {
+  "metric": "Operation CyHawk: NCRP complaints linked to mule accounts",
+  "area": "Delhi",
+  "year": "Nov 2025",
+  "value": 3777,
+  "unit": "complaints",
+  "note": "Over Rs 1,000 crore of frauds nationwide traced to Delhi-based accounts; 877 arrested or bound down; 360 new FIRs",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/360-firs-arrests-in-160-cases-delhi-police-carries-out-month-long-intel-driven-offensive-under-operation-cyhawk-10379377/"
+ },
+ {
+  "metric": "Operation CyHawk 4.0: NCRP complaints linked to mule accounts",
+  "area": "Delhi",
+  "year": "Apr 2026",
+  "value": 3564,
+  "unit": "complaints",
+  "note": "Over Rs 519 crore traced; 1,429 arrested or bound down; 499 FIRs",
+  "source_name": "Hindustan Times (PTI)",
+  "source_url": "https://www.hindustantimes.com/cities/delhi-news/operation-cyhawk-4-0-over-600-held-8-000-rounded-up-in-delhi-101775659329674.html"
+ },
+ {
+  "metric": "Suspected mule accounts linked to one private bank branch",
+  "area": "Delhi - North East district",
+  "year": "2026",
+  "value": 96,
+  "unit": "accounts",
+  "note": "Found during Operation Cyber Hawk, April 2026",
+  "source_name": "The Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/delhi/96-mule-accounts-delhi-bank-branch-cybercrime-trail-10778456/"
+ },
+ {
+  "metric": "Complaints linked to one current account ('Dynamic Dreams')",
+  "area": "Delhi - South West district (Nilothi arrest)",
+  "year": "Nov 2025",
+  "value": 244,
+  "unit": "complaints",
+  "note": "Losses about Rs 186 crore; South West CyHawk drive: 42 arrests, 23 FIRs, 377 NCRP complaints, over Rs 254 crore",
+  "source_name": "The Hindu (PTI)",
+  "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-police-arrests-42-people-under-special-operation-against-cyber-crime/article70310752.ece"
+ },
+ {
+  "metric": "Bank frauds reported by banks (all categories, RBI)",
+  "area": "NCT of Delhi",
+  "year": "FY2023-24",
+  "value": "68691 frauds; Rs 2125.33 crore",
+  "unit": "mixed",
+  "note": "RBI data, all fraud categories including advances; not limited to cyber fraud",
+  "source_name": "Lok Sabha (Finance Ministry reply, RBI data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2460_33MVPU.pdf"
+ },
+ {
+  "metric": "Bank frauds reported by banks (all categories, RBI)",
+  "area": "NCT of Delhi",
+  "year": "FY2024-25",
+  "value": "15579 frauds; Rs 8855.91 crore",
+  "unit": "mixed",
+  "note": "RBI data, all fraud categories including advances; not limited to cyber fraud",
+  "source_name": "Lok Sabha (Finance Ministry reply, RBI data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2460_33MVPU.pdf"
+ },
+ {
+  "metric": "Bank frauds reported by banks (all categories, RBI)",
+  "area": "NCT of Delhi",
+  "year": "FY2025-26",
+  "value": "1175 frauds; Rs 5415.37 crore",
+  "unit": "mixed",
+  "note": "RBI data, all fraud categories including advances; not limited to cyber fraud",
+  "source_name": "Lok Sabha (Finance Ministry reply, RBI data)",
+  "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2460_33MVPU.pdf"
+ }
+]

@@ -1,0 +1,1669 @@
+{
+ "source": "Wikidata Query Service, stations with a connecting line (P81) and coordinates (P625) inside the NCR box, queried 2026-12-14",
+ "lines": {
+  "Yellow Line": {
+   "colour": "#f4c400",
+   "stations": [
+    [
+     28.64956,
+     77.22623
+    ],
+    [
+     28.64223,
+     77.22154
+    ],
+    [
+     28.63285,
+     77.21964
+    ],
+    [
+     28.62324,
+     77.21179
+    ],
+    [
+     28.61106,
+     77.21196
+    ],
+    [
+     28.61504,
+     77.21179
+    ],
+    [
+     28.59766,
+     77.21118
+    ],
+    [
+     28.71654,
+     77.17045
+    ],
+    [
+     28.72992,
+     77.14913
+    ],
+    [
+     28.73832,
+     77.13988
+    ],
+    [
+     28.74504,
+     77.13767
+    ],
+    [
+     28.72583,
+     77.16279
+    ],
+    [
+     28.68786,
+     77.22178
+    ],
+    [
+     28.69481,
+     77.2146
+    ],
+    [
+     28.70282,
+     77.19387
+    ],
+    [
+     28.70727,
+     77.17997
+    ],
+    [
+     28.69821,
+     77.20701
+    ],
+    [
+     28.67692,
+     77.225
+    ],
+    [
+     28.65784,
+     77.23017
+    ],
+    [
+     28.66749,
+     77.22804
+    ],
+    [
+     28.57522,
+     77.20731
+    ],
+    [
+     28.5669,
+     77.20804
+    ],
+    [
+     28.55804,
+     77.20703
+    ],
+    [
+     28.52869,
+     77.20329
+    ],
+    [
+     28.54344,
+     77.20634
+    ],
+    [
+     28.58608,
+     77.21204
+    ],
+    [
+     28.52049,
+     77.20154
+    ],
+    [
+     28.51295,
+     77.18632
+    ],
+    [
+     28.49919,
+     77.16139
+    ],
+    [
+     28.49378,
+     77.14915
+    ],
+    [
+     28.50655,
+     77.17493
+    ],
+    [
+     28.48083,
+     77.12583
+    ],
+    [
+     28.48139,
+     77.09306
+    ],
+    [
+     28.47956,
+     77.07995
+    ],
+    [
+     28.48194,
+     77.1025
+    ],
+    [
+     28.47209,
+     77.07255
+    ],
+    [
+     28.45927,
+     77.07242
+    ]
+   ],
+   "names": [
+    "Chawri Bazar metro station",
+    "New Delhi metro station",
+    "Rajiv Chowk metro station",
+    "Patel Chowk metro station",
+    "Seva Teerth metro station",
+    "Central Secretariat metro station",
+    "Lok Kalyan Marg metro station",
+    "Adarsh Nagar metro station",
+    "Haiderpur Badli Mor metro station",
+    "Rohini Sector 18, 19 metro station",
+    "Samaypur Badli metro station",
+    "Jahangirpuri metro station",
+    "Vidhan Sabha metro station",
+    "Vishwa Vidyalaya metro station",
+    "Model Town metro station",
+    "Azadpur metro station",
+    "GTB Nagar metro station",
+    "Civil Lines metro station (Delhi)",
+    "Chandni Chowk metro station",
+    "Kashmere Gate metro station",
+    "Dilli Haat - INA metro station",
+    "AIIMS metro station",
+    "Green Park metro station",
+    "Malviya Nagar metro station",
+    "Hauz Khas metro station",
+    "Jor Bagh metro station",
+    "Saket metro station",
+    "Qutab Minar metro station",
+    "Sultanpur metro station",
+    "Ghitorni metro station",
+    "Chhatarpur metro station",
+    "Arjan Garh metro station",
+    "Sikanderpur metro station, Gurugram",
+    "MG Road metro station",
+    "Guru Dronacharya metro station",
+    "IFFCO Chowk metro station Gurugram",
+    "Millennium City Centre metro station"
+   ]
+  },
+  "Blue Line": {
+   "colour": "#1e63c8",
+   "stations": [
+    [
+     28.59421,
+     77.29466
+    ],
+    [
+     28.60413,
+     77.28953
+    ],
+    [
+     28.6205,
+     77.24999
+    ],
+    [
+     28.62582,
+     77.23472
+    ],
+    [
+     28.63927,
+     77.2085
+    ],
+    [
+     28.63285,
+     77.21964
+    ],
+    [
+     28.6444,
+     77.19981
+    ],
+    [
+     28.62998,
+     77.22453
+    ],
+    [
+     28.64224,
+     77.17826
+    ],
+    [
+     28.64388,
+     77.18854
+    ],
+    [
+     28.65813,
+     77.14256
+    ],
+    [
+     28.6551,
+     77.15147
+    ],
+    [
+     28.64369,
+     77.11291
+    ],
+    [
+     28.65166,
+     77.15825
+    ],
+    [
+     28.649,
+     77.12263
+    ],
+    [
+     28.64505,
+     77.16925
+    ],
+    [
+     28.65297,
+     77.13151
+    ],
+    [
+     28.60649,
+     77.37273
+    ],
+    [
+     28.59763,
+     77.3723
+    ],
+    [
+     28.5802,
+     77.36344
+    ],
+    [
+     28.5867,
+     77.37284
+    ],
+    [
+     28.58516,
+     77.31158
+    ],
+    [
+     28.57081,
+     77.32612
+    ],
+    [
+     28.5784,
+     77.31763
+    ],
+    [
+     28.56718,
+     77.34603
+    ],
+    [
+     28.56421,
+     77.33478
+    ],
+    [
+     28.5747,
+     77.3561
+    ],
+    [
+     28.61699,
+     77.37361
+    ],
+    [
+     28.62794,
+     77.37493
+    ],
+    [
+     28.64995,
+     77.33971
+    ],
+    [
+     28.64552,
+     77.3243
+    ],
+    [
+     28.64689,
+     77.31588
+    ],
+    [
+     28.64147,
+     77.29514
+    ],
+    [
+     28.64854,
+     77.30556
+    ],
+    [
+     28.62328,
+     77.26793
+    ],
+    [
+     28.62349,
+     77.24252
+    ],
+    [
+     28.63653,
+     77.2868
+    ],
+    [
+     28.58916,
+     77.30207
+    ],
+    [
+     28.6306,
+     77.2776
+    ],
+    [
+     28.61791,
+     77.27942
+    ],
+    [
+     28.60226,
+     77.02595
+    ],
+    [
+     28.59712,
+     77.03337
+    ],
+    [
+     28.5923,
+     77.04068
+    ],
+    [
+     28.6193,
+     77.03344
+    ],
+    [
+     28.61497,
+     77.02281
+    ],
+    [
+     28.62173,
+     77.0557
+    ],
+    [
+     28.62022,
+     77.04509
+    ],
+    [
+     28.63665,
+     77.09636
+    ],
+    [
+     28.63301,
+     77.08659
+    ],
+    [
+     28.62479,
+     77.06521
+    ],
+    [
+     28.64043,
+     77.10491
+    ],
+    [
+     28.62954,
+     77.07824
+    ],
+    [
+     28.57431,
+     77.06525
+    ],
+    [
+     28.55235,
+     77.05807
+    ],
+    [
+     28.56562,
+     77.06703
+    ],
+    [
+     28.5865,
+     77.04943
+    ],
+    [
+     28.5811,
+     77.05742
+    ]
+   ],
+   "names": [
+    "Mayur Vihar Extension metro station",
+    "Mayur Vihar-I metro station",
+    "Indraprastha metro station",
+    "Mandi House metro station",
+    "Ramakrishna Ashram Marg metro station",
+    "Rajiv Chowk metro station",
+    "Jhandewalan metro station",
+    "Barakhamba Road metro station",
+    "Rajendra Place metro station",
+    "Karol Bagh metro station",
+    "Moti Nagar metro station",
+    "Kirti Nagar metro station",
+    "Tagore Garden metro station",
+    "Shadipur metro station",
+    "Rajouri Garden metro station",
+    "Patel Nagar metro station",
+    "Ramesh Nagar metro station",
+    "Noida Sector 59 metro station",
+    "Noida Sector 61 metro station",
+    "Noida Sector 34 metro station",
+    "Noida Sector 52 metro station",
+    "Noida Sector 15 metro station",
+    "Noida Sector 18 metro station",
+    "Noida Sector 16 metro station",
+    "Golf Course metro station",
+    "Botanical Garden metro station",
+    "Noida City Centre metro station",
+    "Noida Sector 62 metro station",
+    "Noida Electronic City metro station",
+    "Vaishali metro station",
+    "Kaushambi metro station",
+    "Anand Vihar metro station",
+    "Preet Vihar metro station",
+    "Karkarduma metro station",
+    "Yamuna Bank metro station",
+    "Supreme Court",
+    "Nirman Vihar metro station",
+    "New Ashok Nagar metro station",
+    "Laxmi Nagar metro station",
+    "Akshardham metro station",
+    "Dwarka Sector 14 metro station",
+    "Dwarka Sector 13 metro station",
+    "Dwarka Sector 12 metro station",
+    "Dwarka Mor metro station",
+    "Dwarka-Kakrola metro station",
+    "Uttam Nagar West metro station",
+    "Nawada metro station",
+    "Tilak Nagar metro station",
+    "Janakpuri East metro station",
+    "Uttam Nagar East metro station",
+    "Subhash Nagar metro station",
+    "Janakpuri West metro station",
+    "Dwarka Sector 9 metro station",
+    "Dwarka Sector 21 metro station",
+    "Dwarka Sector 8 metro station",
+    "Dwarka Sector 11 metro station",
+    "Dwarka Sector 10 metro station"
+   ]
+  },
+  "Red Line": {
+   "colour": "#d6262b",
+   "stations": [
+    [
+     28.70766,
+     77.1259
+    ],
+    [
+     28.69589,
+     77.15245
+    ],
+    [
+     28.68244,
+     77.16476
+    ],
+    [
+     28.71498,
+     77.11539
+    ],
+    [
+     28.70315,
+     77.1324
+    ],
+    [
+     28.698,
+     77.14083
+    ],
+    [
+     28.6889,
+     77.16178
+    ],
+    [
+     28.67345,
+     77.17034
+    ],
+    [
+     28.72088,
+     77.10703
+    ],
+    [
+     28.67062,
+     77.41545
+    ],
+    [
+     28.67341,
+     77.40637
+    ],
+    [
+     28.67693,
+     77.39177
+    ],
+    [
+     28.67848,
+     77.38393
+    ],
+    [
+     28.67823,
+     77.3709
+    ],
+    [
+     28.67763,
+     77.35827
+    ],
+    [
+     28.67703,
+     77.34658
+    ],
+    [
+     28.67663,
+     77.33376
+    ],
+    [
+     28.67566,
+     77.31249
+    ],
+    [
+     28.67589,
+     77.32149
+    ],
+    [
+     28.67348,
+     77.28992
+    ],
+    [
+     28.67205,
+     77.27793
+    ],
+    [
+     28.67541,
+     77.30155
+    ],
+    [
+     28.6682,
+     77.2501
+    ],
+    [
+     28.66982,
+     77.26674
+    ],
+    [
+     28.66749,
+     77.22804
+    ],
+    [
+     28.66722,
+     77.21652
+    ],
+    [
+     28.67013,
+     77.18179
+    ],
+    [
+     28.66625,
+     77.20698
+    ],
+    [
+     28.6667,
+     77.19884
+    ]
+   ],
+   "names": [
+    "Rohini metro station",
+    "Netaji Subhash Place metro station",
+    "Kanhaiya Nagar metro station",
+    "Dr. Baba Saheb Ambedkar Hospital metro station",
+    "Madhuban Chowk metro station",
+    "Kohat Enclave metro station",
+    "Keshav Puram metro station",
+    "Inderlok metro station",
+    "Rithala metro station",
+    "Shaheed Sthal metro station",
+    "Hindon River metro station",
+    "Arthala metro station",
+    "Mohan Nagar metro station",
+    "Shyam Park metro station",
+    "Major Mohit Sharma Rajendra Nagar metro station",
+    "Raj Bagh metro station",
+    "Shaheed Nagar metro station",
+    "Jhilmil metro station",
+    "Dilshad Garden metro station",
+    "Shahdara metro station",
+    "Welcome metro station",
+    "Mansarovar Park metro station",
+    "Shastri Park metro station",
+    "Seelampur metro station",
+    "Kashmere Gate metro station",
+    "Tis Hazari metro station",
+    "Shastri Nagar metro station",
+    "Pulbangash metro station",
+    "Pratap Nagar metro station"
+   ]
+  },
+  "Violet Line": {
+   "colour": "#8a4fb8",
+   "stations": [
+    [
+     28.65016,
+     77.23758
+    ],
+    [
+     28.62937,
+     77.24132
+    ],
+    [
+     28.64007,
+     77.24038
+    ],
+    [
+     28.62582,
+     77.23472
+    ],
+    [
+     28.62506,
+     77.21918
+    ],
+    [
+     28.60246,
+     77.22788
+    ],
+    [
+     28.59038,
+     77.23305
+    ],
+    [
+     28.61504,
+     77.21179
+    ],
+    [
+     28.3978,
+     77.3124
+    ],
+    [
+     28.41083,
+     77.31139
+    ],
+    [
+     28.42278,
+     77.31028
+    ],
+    [
+     28.3398,
+     77.31645
+    ],
+    [
+     28.35467,
+     77.31622
+    ],
+    [
+     28.37008,
+     77.31495
+    ],
+    [
+     28.38605,
+     77.31344
+    ],
+    [
+     28.65666,
+     77.23669
+    ],
+    [
+     28.66749,
+     77.22804
+    ],
+    [
+     28.55539,
+     77.24195
+    ],
+    [
+     28.56399,
+     77.23424
+    ],
+    [
+     28.57057,
+     77.23646
+    ],
+    [
+     28.47768,
+     77.305
+    ],
+    [
+     28.45766,
+     77.30742
+    ],
+    [
+     28.50257,
+     77.2994
+    ],
+    [
+     28.51962,
+     77.29463
+    ],
+    [
+     28.49358,
+     77.30306
+    ],
+    [
+     28.43832,
+     77.3091
+    ],
+    [
+     28.4485,
+     77.30813
+    ],
+    [
+     28.53813,
+     77.28326
+    ],
+    [
+     28.52859,
+     77.28839
+    ],
+    [
+     28.54292,
+     77.27514
+    ],
+    [
+     28.54461,
+     77.26429
+    ],
+    [
+     28.5514,
+     77.25177
+    ],
+    [
+     28.54921,
+     77.25904
+    ],
+    [
+     28.58331,
+     77.23966
+    ]
+   ],
+   "names": [
+    "Jama Masjid metro station",
+    "ITO metro station",
+    "Delhi Gate metro station",
+    "Mandi House metro station",
+    "Janpath metro station",
+    "Khan Market metro station",
+    "Jawaharlal Nehru Stadium metro station",
+    "Central Secretariat metro station",
+    "Neelam Chowk Ajronda metro station",
+    "Old Faridabad metro station",
+    "Badkal Mor metro station",
+    "Raja Nahar Singh metro station",
+    "Sant Surdas (Sihi) metro station",
+    "Escorts Mujesar metro station",
+    "Bata Chowk metro station",
+    "Lal Qila metro station",
+    "Kashmere Gate metro station",
+    "Kailash Colony metro station",
+    "Moolchand metro station",
+    "Lajpat Nagar metro station",
+    "Sarai metro station",
+    "NHPC Chowk metro station",
+    "Tughlakabad Station metro station",
+    "Mohan Estate metro station",
+    "Badarpur Border metro station",
+    "Sector 28 metro station",
+    "Mewla Maharajpur metro station",
+    "Jasola Apollo metro station",
+    "Sarita Vihar metro station",
+    "Harkesh Nagar Okhla metro station",
+    "Govind Puri metro station",
+    "Nehru Place metro station",
+    "Kalkaji Mandir metro station",
+    "Jangpura metro station"
+   ]
+  },
+  "Airport Express Line": {
+   "colour": "#f08c2e",
+   "stations": [
+    [
+     28.64223,
+     77.22154
+    ],
+    [
+     28.62877,
+     77.21141
+    ],
+    [
+     28.59185,
+     77.16169
+    ],
+    [
+     28.55212,
+     77.04347
+    ],
+    [
+     28.55235,
+     77.05807
+    ],
+    [
+     28.54905,
+     77.12079
+    ],
+    [
+     28.5571,
+     77.08674
+    ]
+   ],
+   "names": [
+    "New Delhi metro station",
+    "Shivaji Stadium metro station",
+    "Dhaula Kuan metro station",
+    "IICC - Dwarka Sector 25 metro station",
+    "Dwarka Sector 21 metro station",
+    "Delhi Aerocity metro station",
+    "IGI Airport metro station"
+   ]
+  },
+  "Green Line": {
+   "colour": "#2f9e44",
+   "stations": [
+    [
+     28.67283,
+     77.13926
+    ],
+    [
+     28.67733,
+     77.11244
+    ],
+    [
+     28.67494,
+     77.13035
+    ],
+    [
+     28.66205,
+     77.15764
+    ],
+    [
+     28.67293,
+     77.14606
+    ],
+    [
+     28.67636,
+     77.11956
+    ],
+    [
+     28.67345,
+     77.17034
+    ],
+    [
+     28.6716,
+     77.15501
+    ],
+    [
+     28.68099,
+     77.08078
+    ],
+    [
+     28.68179,
+     77.07395
+    ],
+    [
+     28.6797,
+     77.09255
+    ],
+    [
+     28.67859,
+     77.10211
+    ],
+    [
+     28.68211,
+     77.05608
+    ],
+    [
+     28.68236,
+     77.06467
+    ],
+    [
+     28.6551,
+     77.15147
+    ],
+    [
+     28.6822,
+     77.04384
+    ],
+    [
+     28.68803,
+     76.96405
+    ],
+    [
+     28.68685,
+     76.97734
+    ],
+    [
+     28.68529,
+     76.99577
+    ],
+    [
+     28.68341,
+     77.01736
+    ],
+    [
+     28.69734,
+     76.91924
+    ],
+    [
+     28.69072,
+     76.9351
+    ],
+    [
+     28.68924,
+     76.95146
+    ],
+    [
+     28.68244,
+     77.03022
+    ]
+   ],
+   "names": [
+    "Punjabi Bagh West metro station",
+    "Paschim Vihar East metro station",
+    "Shivaji Park metro station",
+    "Satguru Ram Singh Marg metro station",
+    "Punjabi Bagh",
+    "Madipur metro station",
+    "Inderlok metro station",
+    "Ashok Park Main metro station",
+    "Udyog Nagar metro station",
+    "Maharaja Surajmal Stadium metro station",
+    "Peeragarhi metro station",
+    "Paschim Vihar West metro station",
+    "Nangloi Railway station",
+    "Nangloi metro station",
+    "Kirti Nagar metro station",
+    "Rajdhani Park metro station",
+    "Tikri Border metro station",
+    "Tikri Kalan metro station",
+    "Ghevra metro station",
+    "Mundka Industrial Area metro station",
+    "Brigadier Hoshiyar Singh metro station",
+    "Bahadurgarh City metro station",
+    "Pandit Shree Ram Sharma metro station",
+    "Mundka metro station"
+   ]
+  },
+  "Rapid Metro Gurgaon": {
+   "colour": "#5f6b7a",
+   "stations": [
+    [
+     28.44638,
+     77.10043
+    ],
+    [
+     28.43288,
+     77.10498
+    ],
+    [
+     28.42338,
+     77.10525
+    ],
+    [
+     28.49803,
+     77.08925
+    ],
+    [
+     28.50082,
+     77.09459
+    ],
+    [
+     28.4918,
+     77.0882
+    ],
+    [
+     28.49366,
+     77.09352
+    ],
+    [
+     28.47149,
+     77.09399
+    ],
+    [
+     28.4876,
+     77.0928
+    ],
+    [
+     28.48139,
+     77.09306
+    ],
+    [
+     28.45751,
+     77.09699
+    ]
+   ],
+   "names": [
+    "Sector 53-54 metro station",
+    "Sector 54 Chowk metro station",
+    "Sector 55-56 metro station",
+    "Cyber City metro station",
+    "Moulsari Avenue metro station",
+    "Belvedere Towers metro station",
+    "Phase 3 metro station",
+    "Phase 1 metro station",
+    "Phase 2 metro station",
+    "Sikanderpur metro station, Gurugram",
+    "Sector 42-43 metro station"
+   ]
+  },
+  "Pink Line": {
+   "colour": "#e8669c",
+   "stations": [
+    [
+     28.58936,
+     77.25713
+    ],
+    [
+     28.60413,
+     77.28953
+    ],
+    [
+     28.70182,
+     77.16519
+    ],
+    [
+     28.69589,
+     77.15245
+    ],
+    [
+     28.67283,
+     77.13926
+    ],
+    [
+     28.68578,
+     77.14963
+    ],
+    [
+     28.65827,
+     77.12739
+    ],
+    [
+     28.62412,
+     77.13649
+    ],
+    [
+     28.6371,
+     77.12974
+    ],
+    [
+     28.649,
+     77.12263
+    ],
+    [
+     28.6319,
+     77.3109
+    ],
+    [
+     28.64689,
+     77.31588
+    ],
+    [
+     28.72497,
+     77.21372
+    ],
+    [
+     28.72996,
+     77.19955
+    ],
+    [
+     28.72417,
+     77.182
+    ],
+    [
+     28.71317,
+     77.29011
+    ],
+    [
+     28.72161,
+     77.28949
+    ],
+    [
+     28.70236,
+     77.27732
+    ],
+    [
+     28.7036,
+     77.26264
+    ],
+    [
+     28.70872,
+     77.24249
+    ],
+    [
+     28.70523,
+     77.25446
+    ],
+    [
+     28.65785,
+     77.29028
+    ],
+    [
+     28.69207,
+     77.27958
+    ],
+    [
+     28.66472,
+     77.285
+    ],
+    [
+     28.68276,
+     77.27475
+    ],
+    [
+     28.7025,
+     77.28611
+    ],
+    [
+     28.67205,
+     77.27793
+    ],
+    [
+     28.71022,
+     77.22746
+    ],
+    [
+     28.72113,
+     77.22401
+    ],
+    [
+     28.70727,
+     77.17997
+    ],
+    [
+     28.62498,
+     77.30458
+    ],
+    [
+     28.65368,
+     77.29579
+    ],
+    [
+     28.64854,
+     77.30556
+    ],
+    [
+     28.60579,
+     77.2987
+    ],
+    [
+     28.62004,
+     77.30527
+    ],
+    [
+     28.61368,
+     77.30885
+    ],
+    [
+     28.5785,
+     77.17573
+    ],
+    [
+     28.57581,
+     77.19857
+    ],
+    [
+     28.56861,
+     77.22027
+    ],
+    [
+     28.57522,
+     77.20731
+    ],
+    [
+     28.57057,
+     77.23646
+    ],
+    [
+     28.57021,
+     77.18789
+    ],
+    [
+     28.56594,
+     77.2505
+    ],
+    [
+     28.57221,
+     77.25847
+    ],
+    [
+     28.58944,
+     77.16948
+    ],
+    [
+     28.60871,
+     77.14042
+    ]
+   ],
+   "names": [
+    "Sarai Kale Khan - Nizamuddin",
+    "Mayur Vihar-I metro station",
+    "Shalimar Bagh metro station",
+    "Netaji Subhash Place metro station",
+    "Punjabi Bagh West metro station",
+    "Shakurpur metro station",
+    "ESI - Basaidarapur metro station",
+    "Naraina Vihar metro station",
+    "Mayapuri metro station",
+    "Rajouri Garden metro station",
+    "IP Extension metro station",
+    "Anand Vihar metro station",
+    "Jharoda Majra metro station",
+    "Burari metro station",
+    "Majlis Park metro station",
+    "Johri Enclave metro station",
+    "Shiv Vihar metro station",
+    "Yamuna Vihar metro station",
+    "Bhajanpura metro station",
+    "Nanaksar Sonia Vihar metro station",
+    "Khajuri Khas metro station",
+    "Krishna Nagar metro station (Delhi)",
+    "Maujpur - Babarpur metro station",
+    "East Azad Nagar metro station",
+    "Jaffrabad metro station",
+    "Gokulpuri metro station",
+    "Welcome metro station",
+    "Soorghat metro station",
+    "Jagatpur - Wazirabad metro station",
+    "Azadpur metro station",
+    "Vinod Nagar metro station",
+    "Karkarduma Court metro station",
+    "Karkarduma metro station",
+    "Shree Ram Mandir Mayur Vihar metro station",
+    "Vinod Nagar East metro station",
+    "Trilokpuri - Sanjay Lake metro station",
+    "Sir M. Vishweshwaraiah Moti Bagh metro station",
+    "Sarojini Nagar metro station",
+    "South Extension metro station",
+    "Dilli Haat - INA metro station",
+    "Lajpat Nagar metro station",
+    "Bhikaji Cama Place metro station",
+    "Vinobapuri metro station",
+    "Ashram metro station",
+    "Durgabai Deshmukh South Campus metro station",
+    "Delhi Cantonment metro station"
+   ]
+  },
+  "Magenta Line": {
+   "colour": "#b5246f",
+   "stations": [
+    [
+     28.71306,
+     77.13879
+    ],
+    [
+     28.69823,
+     77.11896
+    ],
+    [
+     28.70315,
+     77.1324
+    ],
+    [
+     28.56421,
+     77.33478
+    ],
+    [
+     28.55286,
+     77.32165
+    ],
+    [
+     28.54281,
+     77.31017
+    ],
+    [
+     28.72417,
+     77.182
+    ],
+    [
+     28.73697,
+     77.16808
+    ],
+    [
+     28.72503,
+     77.14226
+    ],
+    [
+     28.72992,
+     77.14913
+    ],
+    [
+     28.54118,
+     77.23122
+    ],
+    [
+     28.54234,
+     77.22051
+    ],
+    [
+     28.54183,
+     77.23825
+    ],
+    [
+     28.55049,
+     77.18494
+    ],
+    [
+     28.5472,
+     77.19382
+    ],
+    [
+     28.54344,
+     77.20634
+    ],
+    [
+     28.56128,
+     77.29191
+    ],
+    [
+     28.56288,
+     77.28623
+    ],
+    [
+     28.6015,
+     77.08244
+    ],
+    [
+     28.61591,
+     77.08526
+    ],
+    [
+     28.58891,
+     77.08308
+    ],
+    [
+     28.55977,
+     77.27513
+    ],
+    [
+     28.55456,
+     77.26473
+    ],
+    [
+     28.54589,
+     77.29664
+    ],
+    [
+     28.54585,
+     77.25117
+    ],
+    [
+     28.54921,
+     77.25904
+    ],
+    [
+     28.5579,
+     77.17398
+    ],
+    [
+     28.55783,
+     77.16099
+    ],
+    [
+     28.56078,
+     77.14049
+    ],
+    [
+     28.5653,
+     77.12238
+    ],
+    [
+     28.57713,
+     77.11119
+    ],
+    [
+     28.64777,
+     77.08439
+    ],
+    [
+     28.62954,
+     77.07824
+    ]
+   ],
+   "names": [
+    "Prashant Vihar metro station",
+    "Deepali Chowk metro station",
+    "Madhuban Chowk metro station",
+    "Botanical Garden metro station",
+    "Okhla Bird Sanctuary metro station",
+    "Kalindi Kunj metro station",
+    "Majlis Park metro station",
+    "Bhalaswa metro station",
+    "Haiderpur Village metro station",
+    "Haiderpur Badli Mor metro station",
+    "Chirag Delhi metro station",
+    "Panchsheel Park metro station",
+    "Greater Kailash metro station",
+    "R. K. Puram metro station",
+    "IIT Delhi metro station",
+    "Hauz Khas metro station",
+    "Okhla Vihar metro station",
+    "Jamia Millia Islamia metro station",
+    "Dashrath Puri metro station",
+    "Dabri Mor - Janakpuri South metro station",
+    "Palam metro station",
+    "Sukhdev Vihar metro station",
+    "Okhla NSIC metro station",
+    "Jasola Vihar Shaheen Bagh metro station",
+    "Nehru Enclave metro station",
+    "Kalkaji Mandir metro station",
+    "Munirka metro station",
+    "Vasant Vihar metro station",
+    "Shankar Vihar metro station",
+    "Terminal 1-IGI Airport metro station",
+    "Sadar Bazaar Cantonment metro station",
+    "Krishna Park Extension metro station",
+    "Janakpuri West metro station"
+   ]
+  },
+  "Delhi-Meerut Regional Rapid Transit System": {
+   "colour": "#c2410c",
+   "stations": [
+    [
+     28.58876,
+     77.25722
+    ],
+    [
+     28.94761,
+     77.67359
+    ],
+    [
+     28.90388,
+     77.63203
+    ],
+    [
+     28.84373,
+     77.58345
+    ],
+    [
+     28.81754,
+     77.5566
+    ],
+    [
+     28.77046,
+     77.51076
+    ],
+    [
+     28.72734,
+     77.47179
+    ],
+    [
+     28.74208,
+     77.46794
+    ],
+    [
+     28.69956,
+     77.44582
+    ],
+    [
+     28.67237,
+     77.41132
+    ],
+    [
+     28.66754,
+     77.36549
+    ],
+    [
+     28.64772,
+     77.31771
+    ],
+    [
+     28.58927,
+     77.30151
+    ]
+   ],
+   "names": [
+    "Sarai Kale Khan RRTS station",
+    "Shatabdi Nagar RRTS station",
+    "Meerut South RRTS station",
+    "Modinagar North RRTS station",
+    "Modinagar South RRTS station",
+    "Murad Nagar RRTS station",
+    "Duhai RRTS station",
+    "Duhai Depot RRTS station",
+    "Guldhar RRTS station",
+    "Ghaziabad RRTS station",
+    "Sahibabad RRTS station",
+    "Anand Vihar RRTS station",
+    "New Ashok Nagar RRTS station"
+   ]
+  },
+  "Aqua Line": {
+   "colour": "#20b2c8",
+   "stations": [
+    [
+     28.48466,
+     77.53648
+    ],
+    [
+     28.47094,
+     77.51268
+    ],
+    [
+     28.4888,
+     77.54394
+    ],
+    [
+     28.47833,
+     77.52568
+    ],
+    [
+     28.46333,
+     77.50831
+    ],
+    [
+     28.457,
+     77.50028
+    ],
+    [
+     28.46876,
+     77.45519
+    ],
+    [
+     28.45933,
+     77.46609
+    ],
+    [
+     28.5857,
+     77.37533
+    ],
+    [
+     28.53227,
+     77.39481
+    ],
+    [
+     28.57447,
+     77.37827
+    ],
+    [
+     28.52227,
+     77.39643
+    ],
+    [
+     28.55613,
+     77.38494
+    ],
+    [
+     28.54934,
+     77.39
+    ],
+    [
+     28.56533,
+     77.37966
+    ],
+    [
+     28.47901,
+     77.44244
+    ],
+    [
+     28.48633,
+     77.43302
+    ],
+    [
+     28.49426,
+     77.42242
+    ],
+    [
+     28.49895,
+     77.41286
+    ],
+    [
+     28.51076,
+     77.40367
+    ],
+    [
+     28.44801,
+     77.47666
+    ]
+   ],
+   "names": [
+    "GNIDA Office metro station",
+    "ALPHA 1 metro station",
+    "Depot metro station",
+    "DELTA 1 metro station",
+    "Pari Chowk metro station",
+    "Knowledge Park II metro station",
+    "Noida Sector 146 metro station",
+    "Noida Sector 147 metro station",
+    "Noida Sector 51 metro station",
+    "NSEZ metro station",
+    "Rainbow metro station",
+    "Noida Sector 83 metro station",
+    "Noida Sector 101 metro station",
+    "Noida Sector 81 metro station",
+    "Noida Sector 76 metro station",
+    "Noida Sector 145 metro station",
+    "Noida Sector 144 metro station",
+    "Noida Sector 143 metro station",
+    "Noida Sector 142 metro station",
+    "Noida Sector 137 metro station",
+    "Noida Sector 148 metro station"
+   ]
+  },
+  "Grey Line": {
+   "colour": "#9aa3ad",
+   "stations": [
+    [
+     28.61191,
+     76.97848
+    ],
+    [
+     28.61255,
+     76.98651
+    ],
+    [
+     28.61724,
+     77.0104
+    ],
+    [
+     28.61497,
+     77.02281
+    ]
+   ],
+   "names": [
+    "Dhansa Bus Stand metro station",
+    "Najafgarh metro station",
+    "Nangli metro station",
+    "Dwarka-Kakrola metro station"
+   ]
+  }
+ }
+}

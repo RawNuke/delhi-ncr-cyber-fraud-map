@@ -1,0 +1,3136 @@
+{
+ "operation": [
+  {
+   "id": "i1",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 2,
+   "nearest_m": 141,
+   "names": [
+    "Telenet Bpo Services",
+    "RADIUM OUTSOURCING INDIA PRIVATE LIMITED"
+   ]
+  },
+  {
+   "id": "i2",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i3",
+   "category": "fake_call_centre",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i4",
+   "category": "fake_call_centre",
+   "returned": 17,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i7",
+   "category": "fake_call_centre",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i11",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 1,
+   "nearest_m": 464,
+   "names": [
+    "Vi call center"
+   ]
+  },
+  {
+   "id": "i14",
+   "category": "fake_call_centre",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i15",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i20",
+   "category": "mule_accounts",
+   "returned": 11,
+   "call_centres": 1,
+   "nearest_m": 129,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i24",
+   "category": "digital_arrest",
+   "returned": 13,
+   "call_centres": 1,
+   "nearest_m": 124,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i27",
+   "category": "investment_trading",
+   "returned": 4,
+   "call_centres": 1,
+   "nearest_m": 388,
+   "names": [
+    "HEIGHTS BPO SERVICES"
+   ]
+  },
+  {
+   "id": "i30",
+   "category": "mule_accounts",
+   "returned": 9,
+   "call_centres": 1,
+   "nearest_m": 265,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i31",
+   "category": "other",
+   "returned": 16,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i32",
+   "category": "mule_accounts",
+   "returned": 17,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i35",
+   "category": "fake_call_centre",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i38",
+   "category": "mule_accounts",
+   "returned": 6,
+   "call_centres": 2,
+   "nearest_m": 152,
+   "names": [
+    "Rkpl Call Centre Private Limited",
+    "BPO Jobs in Delhi"
+   ]
+  },
+  {
+   "id": "i40",
+   "category": "mule_accounts",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i42",
+   "category": "digital_arrest",
+   "returned": 10,
+   "call_centres": 1,
+   "nearest_m": 70,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i45",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i47",
+   "category": "mule_accounts",
+   "returned": 17,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i49",
+   "category": "job_task",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i52",
+   "category": "mule_accounts",
+   "returned": 6,
+   "call_centres": 1,
+   "nearest_m": 288,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i55",
+   "category": "job_task",
+   "returned": 13,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i56",
+   "category": "job_task",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i57",
+   "category": "mule_accounts",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i58",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 1,
+   "nearest_m": 381,
+   "names": [
+    "Customer Care Brand Trends"
+   ]
+  },
+  {
+   "id": "i59",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i60",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 2,
+   "nearest_m": 140,
+   "names": [
+    "Call Touch BPO",
+    "BPO Call center hiring in Delhi/NCR"
+   ]
+  },
+  {
+   "id": "i61",
+   "category": "job_task",
+   "returned": 15,
+   "call_centres": 1,
+   "nearest_m": 553,
+   "names": [
+    "Call Touch BPO"
+   ]
+  },
+  {
+   "id": "i62",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 1,
+   "nearest_m": 168,
+   "names": [
+    "OPTIMAL BPO PRIVATE LIMITED"
+   ]
+  },
+  {
+   "id": "i63",
+   "category": "fake_call_centre",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i64",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i65",
+   "category": "fake_call_centre",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i66",
+   "category": "fake_call_centre",
+   "returned": 1,
+   "call_centres": 1,
+   "nearest_m": 486,
+   "names": [
+    "State Bank Of India Customer Service Point"
+   ]
+  },
+  {
+   "id": "i67",
+   "category": "loan_app",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i74",
+   "category": "mule_accounts",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i75",
+   "category": "mule_accounts",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i76",
+   "category": "kyc_otp_bank",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i79",
+   "category": "mule_accounts",
+   "returned": 19,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i82",
+   "category": "mule_accounts",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i84",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i85",
+   "category": "courier_parcel",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i86",
+   "category": "mule_accounts",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i87",
+   "category": "other",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i88",
+   "category": "job_task",
+   "returned": 3,
+   "call_centres": 1,
+   "nearest_m": 526,
+   "names": [
+    "Global Outsourcing Solutions"
+   ]
+  },
+  {
+   "id": "i89",
+   "category": "fake_call_centre",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i90",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i91",
+   "category": "sim_card_supply",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i92",
+   "category": "fake_call_centre",
+   "returned": 3,
+   "call_centres": 1,
+   "nearest_m": 291,
+   "names": [
+    "Customer Service Point Sbi"
+   ]
+  },
+  {
+   "id": "i93",
+   "category": "fake_call_centre",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i94",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i95",
+   "category": "mule_accounts",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i96",
+   "category": "job_task",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i98",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i99",
+   "category": "mule_accounts",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i100",
+   "category": "impersonation_other",
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i101",
+   "category": "courier_parcel",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i102",
+   "category": "fake_call_centre",
+   "returned": 11,
+   "call_centres": 1,
+   "nearest_m": 0,
+   "names": [
+    "Credenz Customer Service pvt ltd"
+   ]
+  },
+  {
+   "id": "i103",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i104",
+   "category": "fake_call_centre",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i105",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i109",
+   "category": "mule_accounts",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i112",
+   "category": "mule_accounts",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i117",
+   "category": "fake_call_centre",
+   "returned": 12,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i118",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 1,
+   "nearest_m": 149,
+   "names": [
+    "Auquall BPO"
+   ]
+  },
+  {
+   "id": "i119",
+   "category": "fake_call_centre",
+   "returned": 6,
+   "call_centres": 1,
+   "nearest_m": 50,
+   "names": [
+    "Auquall BPO"
+   ]
+  },
+  {
+   "id": "i120",
+   "category": "fake_call_centre",
+   "returned": 14,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i121",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i122",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i123",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i124",
+   "category": "kyc_otp_bank",
+   "returned": 5,
+   "call_centres": 1,
+   "nearest_m": 101,
+   "names": [
+    "Customer Service Point"
+   ]
+  },
+  {
+   "id": "i125",
+   "category": "investment_trading",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i126",
+   "category": "sim_card_supply",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i132",
+   "category": "fake_call_centre",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i133",
+   "category": "fake_call_centre",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i223",
+   "category": "fake_call_centre",
+   "returned": 16,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i224",
+   "category": "fake_call_centre",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i225",
+   "category": "fake_call_centre",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i226",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i227",
+   "category": "fake_call_centre",
+   "returned": 10,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i228",
+   "category": "fake_call_centre",
+   "returned": 15,
+   "call_centres": 3,
+   "nearest_m": 301,
+   "names": [
+    "ROUTE 2 SHINE - Contact Center, Digital Marketing, IT Development",
+    "NexSquad - Contact Center, BPO Services",
+    "vivo India Contact Center"
+   ]
+  },
+  {
+   "id": "i229",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i230",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 2,
+   "nearest_m": 310,
+   "names": [
+    "Radiate E Services Pvt Ltd - Call Center Outsourcing",
+    "STUNNING OUTSOURCE SERVICES PVT LTD"
+   ]
+  },
+  {
+   "id": "i231",
+   "category": "fake_call_centre",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i232",
+   "category": "fake_call_centre",
+   "returned": 20,
+   "call_centres": 3,
+   "nearest_m": 185,
+   "names": [
+    "Call Center",
+    "Zoetic BPO Services Pvt. Ltd.",
+    "SBI Customer Service Point"
+   ]
+  },
+  {
+   "id": "i234",
+   "category": "fake_call_centre",
+   "returned": 3,
+   "call_centres": 1,
+   "nearest_m": 372,
+   "names": [
+    "Go4Customer - Call Center in India"
+   ]
+  },
+  {
+   "id": "i235",
+   "category": "job_task",
+   "returned": 20,
+   "call_centres": 4,
+   "nearest_m": 447,
+   "names": [
+    "Call Centers India Inc.",
+    "Call2Customers Call Center Pvt Ltd",
+    "A1 Call Center",
+    "Vcare Call Center"
+   ]
+  },
+  {
+   "id": "i236",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i237",
+   "category": "impersonation_other",
+   "returned": 20,
+   "call_centres": 2,
+   "nearest_m": 395,
+   "names": [
+    "Konexions back office Services Pvt Ltd",
+    "V3 Outsourcing Sol Pvt. Ltd."
+   ]
+  },
+  {
+   "id": "i238",
+   "category": "impersonation_other",
+   "returned": 18,
+   "call_centres": 2,
+   "nearest_m": 206,
+   "names": [
+    "Konexions back office Services Pvt Ltd",
+    "V3 Outsourcing Sol Pvt. Ltd."
+   ]
+  },
+  {
+   "id": "i239",
+   "category": "fake_call_centre",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i240",
+   "category": "fake_call_centre",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i241",
+   "category": "other",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i242",
+   "category": "loan_app",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i243",
+   "category": "sim_card_supply",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i244",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i245",
+   "category": "impersonation_other",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i246",
+   "category": "other",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i256",
+   "category": "fake_call_centre",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i257",
+   "category": "customer_care_impersonation",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i258",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i259",
+   "category": "fake_call_centre",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i260",
+   "category": "kyc_otp_bank",
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i261",
+   "category": "job_task",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i262",
+   "category": "mule_accounts",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i265",
+   "category": "sextortion",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i266",
+   "category": "sim_card_supply",
+   "returned": 3,
+   "call_centres": 2,
+   "nearest_m": 83,
+   "names": [
+    "Sbi Customer Service Point",
+    "Customer service point"
+   ]
+  },
+  {
+   "id": "i267",
+   "category": "other",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i268",
+   "category": "mule_accounts",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  }
+ ],
+ "victim": [
+  {
+   "id": "i5",
+   "category": "other",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i6",
+   "category": "loan_app",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i9",
+   "category": "impersonation_other",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i10",
+   "category": "impersonation_other",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i12",
+   "category": "courier_parcel",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i13",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i16",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i17",
+   "category": "customer_care_impersonation",
+   "returned": 10,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i18",
+   "category": "investment_trading",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i19",
+   "category": "digital_arrest",
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i21",
+   "category": "digital_arrest",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i22",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i23",
+   "category": "other",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i25",
+   "category": "other",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i26",
+   "category": "impersonation_other",
+   "returned": 1,
+   "call_centres": 1,
+   "nearest_m": 568,
+   "names": [
+    "Rkpl Call Centre Private Limited"
+   ]
+  },
+  {
+   "id": "i28",
+   "category": "job_task",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i29",
+   "category": "digital_arrest",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i33",
+   "category": "investment_trading",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i34",
+   "category": "digital_arrest",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i36",
+   "category": "digital_arrest",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i37",
+   "category": "investment_trading",
+   "returned": 17,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i39",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 1,
+   "nearest_m": 358,
+   "names": [
+    "CSC Lovely Customer Service Centre"
+   ]
+  },
+  {
+   "id": "i41",
+   "category": "impersonation_other",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i43",
+   "category": "kyc_otp_bank",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i44",
+   "category": "other",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i46",
+   "category": "investment_trading",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i48",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i50",
+   "category": "investment_trading",
+   "returned": 13,
+   "call_centres": 1,
+   "nearest_m": 283,
+   "names": [
+    "Reliance Customer Service"
+   ]
+  },
+  {
+   "id": "i51",
+   "category": "other",
+   "returned": 3,
+   "call_centres": 1,
+   "nearest_m": 521,
+   "names": [
+    "Teleconnect BPO"
+   ]
+  },
+  {
+   "id": "i53",
+   "category": "kyc_otp_bank",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i54",
+   "category": "online_shopping",
+   "returned": 13,
+   "call_centres": 1,
+   "nearest_m": 159,
+   "names": [
+    "Complete Call Center IT Solutions"
+   ]
+  },
+  {
+   "id": "i68",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i69",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i70",
+   "category": "digital_arrest",
+   "returned": 12,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i71",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i72",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i73",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i77",
+   "category": "customer_care_impersonation",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i78",
+   "category": "impersonation_other",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i80",
+   "category": "digital_arrest",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i81",
+   "category": "kyc_otp_bank",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i83",
+   "category": "digital_arrest",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i97",
+   "category": "investment_trading",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i106",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i107",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i108",
+   "category": "investment_trading",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i110",
+   "category": "investment_trading",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i111",
+   "category": "investment_trading",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i113",
+   "category": "job_task",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i114",
+   "category": "job_task",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i115",
+   "category": "job_task",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i116",
+   "category": "kyc_otp_bank",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i127",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i128",
+   "category": "digital_arrest",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i129",
+   "category": "digital_arrest",
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i130",
+   "category": "digital_arrest",
+   "returned": 17,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i131",
+   "category": "investment_trading",
+   "returned": 20,
+   "call_centres": 1,
+   "nearest_m": 574,
+   "names": [
+    "Customer Service Desk"
+   ]
+  },
+  {
+   "id": "i134",
+   "category": "digital_arrest",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i135",
+   "category": "digital_arrest",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i136",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i137",
+   "category": "digital_arrest",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i172",
+   "category": "courier_parcel",
+   "returned": 9,
+   "call_centres": 1,
+   "nearest_m": 338,
+   "names": [
+    "BSES Customer Care Centre ssve"
+   ]
+  },
+  {
+   "id": "i173",
+   "category": "digital_arrest",
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i174",
+   "category": "job_task",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i175",
+   "category": "job_task",
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i176",
+   "category": "job_task",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i177",
+   "category": "job_task",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i178",
+   "category": "sextortion",
+   "returned": 10,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i179",
+   "category": "sextortion",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i180",
+   "category": "kyc_otp_bank",
+   "returned": 12,
+   "call_centres": 1,
+   "nearest_m": 257,
+   "names": [
+    "Complete Call Center IT Solutions"
+   ]
+  },
+  {
+   "id": "i181",
+   "category": "kyc_otp_bank",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i182",
+   "category": "customer_care_impersonation",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i183",
+   "category": "customer_care_impersonation",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i184",
+   "category": "job_task",
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i185",
+   "category": "courier_parcel",
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i186",
+   "category": "courier_parcel",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i187",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i188",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i189",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i190",
+   "category": "kyc_otp_bank",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i191",
+   "category": "kyc_otp_bank",
+   "returned": 13,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i192",
+   "category": "customer_care_impersonation",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i193",
+   "category": "investment_trading",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i194",
+   "category": "investment_trading",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i195",
+   "category": "investment_trading",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i196",
+   "category": "investment_trading",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i197",
+   "category": "investment_trading",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i198",
+   "category": "investment_trading",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i199",
+   "category": "job_task",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i200",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i201",
+   "category": "sextortion",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i202",
+   "category": "kyc_otp_bank",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i203",
+   "category": "investment_trading",
+   "returned": 10,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i204",
+   "category": "digital_arrest",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i205",
+   "category": "investment_trading",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i206",
+   "category": "digital_arrest",
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i207",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i208",
+   "category": "job_task",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i209",
+   "category": "sextortion",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i210",
+   "category": "investment_trading",
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i211",
+   "category": "courier_parcel",
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i212",
+   "category": "sextortion",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i213",
+   "category": "sextortion",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i214",
+   "category": "customer_care_impersonation",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i215",
+   "category": "customer_care_impersonation",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i216",
+   "category": "investment_trading",
+   "returned": 1,
+   "call_centres": 1,
+   "nearest_m": 6,
+   "names": [
+    "R C BROTHER CUSTOMER SERVICE POINT"
+   ]
+  },
+  {
+   "id": "i217",
+   "category": "investment_trading",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i218",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i219",
+   "category": "courier_parcel",
+   "returned": 1,
+   "call_centres": 1,
+   "nearest_m": 96,
+   "names": [
+    "R C BROTHER CUSTOMER SERVICE POINT"
+   ]
+  },
+  {
+   "id": "i220",
+   "category": "digital_arrest",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i221",
+   "category": "sextortion",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i222",
+   "category": "job_task",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i247",
+   "category": "digital_arrest",
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i248",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i249",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i250",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i251",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i252",
+   "category": "digital_arrest",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i253",
+   "category": "digital_arrest",
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i254",
+   "category": "digital_arrest",
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i255",
+   "category": "investment_trading",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i269",
+   "category": "digital_arrest",
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i270",
+   "category": "digital_arrest",
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i271",
+   "category": "digital_arrest",
+   "returned": 10,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i272",
+   "category": "investment_trading",
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i273",
+   "category": "investment_trading",
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "i274",
+   "category": "investment_trading",
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  }
+ ],
+ "baseline": [
+  {
+   "id": "b1",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b2",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b3",
+   "category": null,
+   "returned": 11,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b4",
+   "category": null,
+   "returned": 1,
+   "call_centres": 1,
+   "nearest_m": 435,
+   "names": [
+    "Customer Service Point"
+   ]
+  },
+  {
+   "id": "b5",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b6",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b7",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b8",
+   "category": null,
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b9",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b10",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b11",
+   "category": null,
+   "returned": 9,
+   "call_centres": 1,
+   "nearest_m": 301,
+   "names": [
+    "Orbitouch Outsourcing Private Limited"
+   ]
+  },
+  {
+   "id": "b12",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b13",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b14",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b15",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b16",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b17",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b18",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b19",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b20",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b21",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b22",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b23",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b24",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b25",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b26",
+   "category": null,
+   "returned": 13,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b27",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b28",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b29",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b30",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b31",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b32",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b33",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b34",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b35",
+   "category": null,
+   "returned": 5,
+   "call_centres": 1,
+   "nearest_m": 505,
+   "names": [
+    "BPO Convergence Pvt Ltd Noida"
+   ]
+  },
+  {
+   "id": "b36",
+   "category": null,
+   "returned": 9,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b37",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b38",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b39",
+   "category": null,
+   "returned": 11,
+   "call_centres": 1,
+   "nearest_m": 592,
+   "names": [
+    "ICCS BPO"
+   ]
+  },
+  {
+   "id": "b40",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b41",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b42",
+   "category": null,
+   "returned": 4,
+   "call_centres": 1,
+   "nearest_m": 152,
+   "names": [
+    "BSES Customer Care Centre ssve"
+   ]
+  },
+  {
+   "id": "b43",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b44",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b45",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b46",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b47",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b48",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b49",
+   "category": null,
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b50",
+   "category": null,
+   "returned": 6,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b51",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b52",
+   "category": null,
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b53",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b54",
+   "category": null,
+   "returned": 8,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b55",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b56",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b57",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b58",
+   "category": null,
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b59",
+   "category": null,
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b60",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b61",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b62",
+   "category": null,
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b63",
+   "category": null,
+   "returned": 4,
+   "call_centres": 1,
+   "nearest_m": 168,
+   "names": [
+    "Customer Service Point Sbi"
+   ]
+  },
+  {
+   "id": "b64",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b65",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b66",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b67",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b68",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b69",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b70",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b71",
+   "category": null,
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b72",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b73",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b74",
+   "category": null,
+   "returned": 6,
+   "call_centres": 2,
+   "nearest_m": 139,
+   "names": [
+    "SBI EKO Customer Service Point",
+    "Bpo | Domestic | Day | Night | Jobs"
+   ]
+  },
+  {
+   "id": "b75",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b76",
+   "category": null,
+   "returned": 2,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b77",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b78",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b79",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b80",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b81",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b82",
+   "category": null,
+   "returned": 7,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b83",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b84",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b85",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b86",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b87",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b88",
+   "category": null,
+   "returned": 20,
+   "call_centres": 2,
+   "nearest_m": 268,
+   "names": [
+    "DialNet | Auto Dialer Software , Call Center Dialer Solution Provider",
+    "Viable Outsource Solution"
+   ]
+  },
+  {
+   "id": "b89",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b90",
+   "category": null,
+   "returned": 5,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b91",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b92",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b93",
+   "category": null,
+   "returned": 20,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b94",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b95",
+   "category": null,
+   "returned": 7,
+   "call_centres": 2,
+   "nearest_m": 319,
+   "names": [
+    "CSC Bank of Baroda Customer Service & CSC Academy Jobwire Management Solutions",
+    "Star Health Customer Care Number"
+   ]
+  },
+  {
+   "id": "b96",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b97",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b98",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b99",
+   "category": null,
+   "returned": 4,
+   "call_centres": 1,
+   "nearest_m": 474,
+   "names": [
+    "English Call Centre"
+   ]
+  },
+  {
+   "id": "b100",
+   "category": null,
+   "returned": 5,
+   "call_centres": 1,
+   "nearest_m": 233,
+   "names": [
+    "Customer Service Point"
+   ]
+  },
+  {
+   "id": "b101",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b102",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b103",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b104",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b105",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b106",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b107",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b108",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b109",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b110",
+   "category": null,
+   "returned": 20,
+   "call_centres": 2,
+   "nearest_m": 248,
+   "names": [
+    "Call Touch BPO",
+    "BPO Call center hiring in Delhi/NCR"
+   ]
+  },
+  {
+   "id": "b111",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b112",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b113",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b114",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b115",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b116",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b117",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b118",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b119",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b120",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b121",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b122",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b123",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b124",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b125",
+   "category": null,
+   "returned": 2,
+   "call_centres": 1,
+   "nearest_m": 503,
+   "names": [
+    "TAVPRASAD OUTSOURCING PVT LTD"
+   ]
+  },
+  {
+   "id": "b126",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b127",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b128",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b129",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b130",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b131",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b132",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b133",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b134",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b135",
+   "category": null,
+   "returned": 3,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b136",
+   "category": null,
+   "returned": 0,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b137",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b138",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b139",
+   "category": null,
+   "returned": 1,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  },
+  {
+   "id": "b140",
+   "category": null,
+   "returned": 4,
+   "call_centres": 0,
+   "nearest_m": null,
+   "names": []
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+[
+ {
+  "title": "Fraud Operations and Victims Cluster in Different Parts of Delhi NCR",
+  "cluster_ids": [
+   "O3",
+   "V14"
+  ],
+  "body": "Gangs and the people they defraud seldom share a neighbourhood. The densest cluster of operations, in West Delhi, holds 15 raids or arrests and 3 victim cases. The densest victim cluster, in Noida Sectors 40 to 77, holds 12 victim cases and 2 raids.\n\nA neighbour count across the 236 street-level dots in the cities gives the same split:\n- An operation's nearest dot is another operation 1.36 times as often as chance would give and a victim's home 0.70 times as often (p = 0.0015).\n- Among the five nearest dots to any dot, 61 in 100 share its role, against 50 by chance (p = 0.0005).\n- Operations sit a median 15.1 km from Connaught Place, victims 14.4 km and random built-up points 15.2 km (p = 0.41 for operations against victims)."
+ },
+ {
+  "title": "West Delhi Call Centre Belt",
+  "cluster_ids": [
+   "O3",
+   "O1"
+  ],
+  "body": "The largest cluster of fraud operations stretches from Tilak Nagar through Janakpuri and Vikaspuri to Uttam Nagar. All 18 incidents in it are raids or arrests within about 6.4 km of the centre. Ten of them are fake call centres.\n\n- Sixteen of the 18 date from 2025 or 2026.\n- Police reported 185 arrests. They linked ₹191 crore to these gangs. Of that, ₹186 crore comes from one case in Nilothi, where a single current account was tied to 244 complaints.\n- A second, smaller call centre cluster sits in Shakarpur, Laxmi Nagar and Preet Vihar in East Delhi, with 6 operations within 1.5 km.\n\nRaids in one area are spread over months. Across all operations on the map, pairs of raids within 2 km and 60 days of each other number 8, close to the 8.4 that shuffled dates give (p = 0.62)."
+ },
+ {
+  "title": "Operation Clusters Along the Blue Line",
+  "cluster_ids": [
+   "O3",
+   "O2",
+   "O1",
+   "O9",
+   "O5",
+   "O10"
+  ],
+  "body": "Six of the 13 operation clusters sit within 1 km of a station on the Blue Line of the Delhi Metro. The line crosses the city from Dwarka through Karol Bagh, Connaught Place and Laxmi Nagar to Noida Sector 62, with a branch to Vaishali. The six clusters are the West Delhi belt, Paharganj and Karol Bagh, Shakarpur and Laxmi Nagar, Noida Sectors 59 to 65, Dwarka and Noida Sectors 2, 6 and 16.\n\n- 33 of 109 street-level operation sites lie within 1 km of a Blue Line station, against 15 of 127 victims' homes and 11 of 140 random built-up points (p = 0.002 against the random points, after allowing for 12 lines tested at once).\n- On each of the other 11 lines, between 0 and 7 of the 109 operation sites lie within 1 km of a station. The counts for random points are similar.\n- 27 of the 69 operation sites from 2025 and 2026 lie near the Blue Line, against 6 of the 40 from 2021 to 2024.\n- Outside the six clusters, 1 of 63 operation sites lies near the line.\n- Compared within groups of points with similar numbers of banks and ATMs nearby, the gap between operation sites and random points falls from 22 to 9 percentage points (p = 0.11)."
+ },
+ {
+  "title": "Noida and Gurugram Call Centres Aimed at People Abroad",
+  "cluster_ids": [
+   "O9",
+   "O12",
+   "O7"
+  ],
+  "body": "Noida's operations sit in two clusters. One covers Sectors 59 to 65 (7 operations, 4 of them fake call centres). The other covers Greater Noida West around Gaur City and Bisrakh (8 operations). Gurugram's cluster sits in Udyog Vihar and DLF Cyber City, with 5 operations within 1.4 km, 4 of them fake call centres.\n\nThe targets differ by area. These counts show how many operations in each area were reported as aimed at people outside India, mostly US citizens:\n- Noida and Greater Noida: 16 of 24 operations\n- Gurugram: 5 of 10\n- Ghaziabad: 4 of 13\n- Delhi: 10 of 63\n- Rural belt of Nuh, Deeg and Bharatpur: 1 of 28\n\nSixteen operation reports name gift cards as the form the money took. Fourteen of those concern call centres aimed at people abroad. Call centre raids aimed abroad led to a median of 11.5 arrests (36 raids), against 7 for call centres aimed at people in India (21 raids, p = 0.11)."
+ },
+ {
+  "title": "Central Delhi Mule Account Hub",
+  "cluster_ids": [
+   "O2"
+  ],
+  "body": "Paharganj, Karol Bagh and Barakhamba Road form a cluster of 7 operations within 2.3 km. Four of them are mule account rackets. A mule account is a bank account that its owner rents or sells to a gang so that stolen money can pass through it.\n\nPolice linked ₹181 crore to the gangs in this cluster. Almost all of it, ₹180 crore, comes from one case in which two men controlled about 20 shell companies registered on Barakhamba Road. Across the region, mule account operations sit at a median of 61 metres from a bank or ATM, against 85 metres for fake call centres.\n\nReports give the price of an account. Holders received ₹1,000 to ₹10,000 per account or a commission of up to 8 per cent. One gang bought accounts at ₹1,000 and resold them at ₹15,000 each."
+ },
+ {
+  "title": "Victim Clusters in Noida Sectors, South Delhi and Indirapuram",
+  "cluster_ids": [
+   "V14",
+   "V2",
+   "V15",
+   "V3"
+  ],
+  "body": "Digital arrest is the most common fraud in the victim records (47 of 134). In a digital arrest scam, callers posing as CBI, customs or police officers keep a person on a video call for hours or days and make them transfer money to 'clear their name'.\n\n- Noida Sectors 40 to 77: 14 victims within 3.7 km, 7 of them digital arrest cases, ₹39.2 crore lost.\n- Hauz Khas, Malviya Nagar and Greater Kailash: 8 victims, 5 of them digital arrest cases, ₹65 crore lost.\n- Vaishali and Indirapuram in Ghaziabad: 10 victims within 1.7 km, 5 of them digital arrest cases, ₹9 crore lost.\n- Shahdara, Yamuna Vihar and Maujpur: 14 victims, mostly investment and bank KYC scams, ₹2.3 crore lost in all.\n\nThe median reported loss per victim case is ₹59.5 lakh in Noida and Greater Noida (19 cases) and ₹14.6 lakh in Delhi (63 cases)."
+ },
+ {
+  "title": "Places Linked to Each Case",
+  "cluster_ids": [],
+  "body": "The source reports often say where a gang's victims were, where the accused came from and where a victim's money went. The counts below come from reading every report again. The link lines on the map draw the same places.\n\n- Of 101 operations whose reports say where the victims were, 18 targeted people in Delhi NCR only. Another 43 targeted people elsewhere in India, 38 targeted people abroad and 2 targeted both.\n- 47 of the 79 operations whose reports say where the accused came from involved someone from outside the map's districts. In 8 of them some of the accused came from China, Nigeria, Nepal or Malaysia.\n- For 45 of the 63 victims whose money was traced to a place, at least one of those places lies outside the map's districts. For 8 of them a traced place lies abroad, in Dubai, China, Cambodia or Russia. The median distance from a victim's home to a traced place is 239 km.\n- 33 operation reports give a count of complaints linked to the gang, with a median of 40 and 34,666 in all."
+ },
+ {
+  "title": "What Google Places Shows Around Fraud Sites",
+  "cluster_ids": [],
+  "body": "Google Places was asked what lies around each of the 236 incidents placed at street level in the cities and around 140 random built-up points in the same districts.\n\nFraud operations sit among more offices, mobile phone shops and hotels than victims' homes do:\n- The tenth-nearest office or coworking space is a median 150 metres from an operation and 243 metres from a victim (p = 0.0004).\n- The nearest mobile phone shop is 100 metres from an operation and 172 metres from a victim (p = 0.002). Phone shops sell SIM cards. Raids in Greater Noida West and Gurugram seized 530, 155 and 103 SIM cards.\n- The nearest hotel is 46 metres from an operation and 100 metres from a victim (p = 0.011). Raids in Paharganj, Geeta Colony, Dwarka and Rajouri Garden found call centres, mule account rackets and digital arrest crews working from hotel rooms.\n\nAgainst random points with a similar number of banks and ATMs nearby, operation sites sit 0.49 times as far from the tenth-nearest office (p = 0.0003), 0.59 times as far from the nearest phone shop (p = 0.0007) and 0.33 times as far from the nearest hotel (p = 0.0003). Victims' homes sit as far from phone shops as random points do (p = 0.50).\n\nDistances to banks and ATMs, metro stations and police stations are about the same for operations and victims (p between 0.32 and 0.56)."
+ },
+ {
+  "title": "Listed Call Centres Around Fraud Sites",
+  "cluster_ids": [],
+  "body": "Google Places was searched for call centres inside a square reaching 500 metres from each operation site, victim's home and random point.\n\n- 14 of 55 fake call centre sites have at least one listed call centre, BPO or customer support business nearby.\n- 14 of 54 other operation sites, such as mule account and SIM card rackets, have one as well.\n- 10 of 127 victims' homes and 13 of 140 random built-up points have one.\n- Against random points with a similar number of banks and ATMs nearby, fake call centre sites have 0.18 more listed call centres on average (p = 0.084). Against victims' homes of similar density they have 0.32 more (p = 0.0003)."
+ },
+ {
+  "title": "Site Equation for Operation Sites and Victims' Homes",
+  "cluster_ids": [],
+  "body": "An equation was fitted to the surroundings of 109 operation sites and 127 victims' homes, using eight measures at once. Three of them carry the weight:\n- Each doubling of the distance to the tenth-nearest office multiplies the odds that a point is an operation site by 0.64 (p = 0.002).\n- Each doubling of the distance to the nearest mobile phone shop multiplies the odds by 0.78 (p = 0.015).\n- Each doubling of the distance to the tenth-nearest bank or ATM multiplies the odds by 1.75 (p = 0.012). With offices and phone shops held level, operation sites sit among fewer banks than victims' homes do.\n\nHotels, metro stations, police stations, restaurant prices and distance from Connaught Place add little once these three are in. Given one operation site and one victim's home picked at random, the equation ranks the operation site higher 64 times in 100. A coin toss would do so 50 times in 100."
+ },
+ {
+  "title": "Size of Victims' Losses",
+  "cluster_ids": [],
+  "body": "Losses are concentrated in a few cases. The 13 largest of the 132 cases with an amount hold 73% of the ₹179.6 crore reported. The median loss is ₹20.7 lakh. Digital arrest cases have a median loss of ₹56 lakh and investment scams ₹55.6 lakh, against ₹1 lakh for KYC, OTP and bank impersonation.\n\nAn equation fitted to 116 victim cases accounts for 42% of the spread in losses, measured on a log scale:\n- A digital arrest case multiplies the expected loss by 6.8 and an investment scam by 5.9, against other types of fraud (p below 0.001 for both).\n- Each doubling of the days a fraud lasted multiplies the loss by 1.6 (p = 0.002). The median case lasted 6.5 days among the 56 that give a duration.\n- A victim aged 60 or over, or retired, multiplies it by 2.1 (p = 0.15).\n- Each point of restaurant price level multiplies it by 1.3 (p = 0.56).\n\nVictims who lost ₹1 crore or more live where restaurants average 1.90 on Google's four-point price scale, against 1.67 for smaller losses (p = 0.008). The price gap fades in the equation once the type of fraud and its length are counted. Older victims lost a median ₹58 lakh (38 cases) and younger victims ₹15.9 lakh (20 cases). Digital arrest made up 74% of the older victims' cases and 20% of the younger victims' cases. The median age of digital arrest victims is 72."
+ },
+ {
+  "title": "Digital Arrest Cases Before and After October 2024",
+  "cluster_ids": [],
+  "body": "On 27 October 2024 the Prime Minister warned listeners of Mann Ki Baat, his monthly radio address, about digital arrest scams. Before that date, 9 of 50 victim records on this map were digital arrest cases (18%). From that date on, 38 of 84 were (45%, p = 0.002). The counts come from news reports and move with press coverage as well as with the number of cases."
+ },
+ {
+  "title": "Rural Belt of Nuh, Deeg and Bharatpur",
+  "cluster_ids": [
+   "R1",
+   "R2"
+  ],
+  "body": "Outside the cities, operations gather in two belts. In Nuh, 11 operations lie within about 21 km of each other, including the April 2023 raid on 14 villages in Punhana and Ferozepur Jhirka that led to 66 arrests. Around Bharatpur and Deeg, 7 operations lie within about 8 km.\n\nSextortion is the most common type in the rural belt (9 of 28 operations), followed by fake online shopping and mule account cases. One of the 28 operations targeted people abroad. In July 2024 the Ministry of Home Affairs named Nuh, Deeg, Alwar, Mathura and Khairthal-Tijara among the main places where cyber crime in India originates.\n\nThe belt also leads on cash taken out at ATMs. Set against 2011 Census populations, I4C's list of ATM withdrawal hotspots gives these rates per lakh people:\n- Alwar: 779\n- Punahana, counted against all of Nuh district: 776\n- Bharatpur: 752, or 1,164 with the 10,496 withdrawals in Kaman added\n- Gurugram: 572\n- Mathura: 448\n- Faridabad: 259\n- Delhi: 203\n\nAlwar's 28,629 withdrawals compare with 3 operations from Alwar on this map. Delhi's 34,156 compare with 63."
+ },
+ {
+  "title": "Official Figures Per Lakh People",
+  "cluster_ids": [],
+  "body": "Official counts set against 2011 Census populations give these rates for Gurugram and Delhi:\n- Mule accounts on the Home Ministry's list to June 2025: 892 per lakh people in Gurugram and 129 in Delhi.\n- Cyber complaints in 2024: 2,645 per lakh in Gurugram and 834 in Delhi.\n- Money lost in 2024: ₹2,562 per resident in Gurugram and ₹417 in Delhi. Other Delhi Police estimates put Delhi's 2024 loss at up to ₹1,145 crore, or ₹682 per resident.\n\nThe 2011 Census is the latest count. Between 2001 and 2011 Gurgaon district grew 74% and Delhi 21%."
+ },
+ {
+  "title": "How Much of the Picture These Dots Show",
+  "cluster_ids": [],
+  "body": "The map holds 274 incidents taken from news reports and police statements. Official counts for 2024:\n- Delhi: about 140,000 cyber complaints, 1,707 registered cases of digital payment fraud and online cheating (1.2% of the complaints) and 404 cyber crime cases in NCRB's Crime in India (0.3%).\n- Gurugram: 40,051 cyber complaints and 1,358 FIRs (3.4%).\n\nThe median victim loss on this map is ₹20.7 lakh. The average loss per complaint in 2024 was about ₹50,000 in Delhi and ₹96,866 in Gurugram. News reports pick out the largest cases.\n\nCoverage also differs between Delhi Police districts. Set against their 2023 cyber FIRs, Central, East and West districts have 1.6 to 1.9 times their share of news incidents. South West, New Delhi, Shahdara and South East have about half their share or less (rank correlation between news incidents and FIRs 0.42, p = 0.12). Each dot sits at the centre of the locality the report names and marks a neighbourhood."
+ }
+]

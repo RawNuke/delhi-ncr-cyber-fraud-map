@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<!-- Author: RawNuke. Copyright (c) 2026 RawNuke. All rights reserved. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delhi NCR Cyber Fraud Map</title>
+<meta name="claude:search" content="An interactive map of cyber fraud incidents in Delhi NCR that were reported in the news or in police and government press releases. Pink dots mark where fraud operations were based or raided and blue dots mark where victims lived. Readers can filter by type of fraud, year and role, see clusters of nearby incidents and open the source report for every dot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--ground:#0a2540;--map-bg:#071d33;--surface:#0f2f50;--surface-2:#143a60;--line:rgba(143,211,255,.22);--text:#fff;--muted:#b8cbe0;--sky:#8fd3ff;--pink:#ff5c8a;--land:#123a5f;--land-delhi:#1d5282;color-scheme:dark}
+:root[data-theme="dark"]{--ground:#061a2e;--map-bg:#041322;--surface:#0b2540;--surface-2:#10304f;--land:#0f3152;--land-delhi:#184672}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#061a2e;--map-bg:#041322;--surface:#0b2540;--surface-2:#10304f;--land:#0f3152;--land-delhi:#184672}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--ground);color:var(--text)}
+body{font:400 16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--sky)}
+a:hover{color:#fff}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+h1{font-weight:300;font-size:clamp(2.3rem,7vw,5rem);line-height:1.02;margin:0 0 .3em}
+h2{font-weight:400;font-size:clamp(1.45rem,3.2vw,2rem);margin:0 0 .5em}
+h3{font-weight:600;font-size:1.05rem;margin:0 0 .4em}
+header{padding:28px 0 18px}
+.sub{color:var(--muted);font-size:1.1rem;margin:0}
+.lead{font-size:1.25rem;margin:.8em 0 0;max-width:60ch}
+.figs{display:flex;flex-wrap:wrap;gap:10px 36px;margin:18px 0 0;padding:0;list-style:none}
+.figs li{min-width:110px}
+.figs b{display:block;font-weight:300;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1}
+.figs span{color:var(--muted);font-size:.9rem}
+.mapgrid{display:grid;grid-template-columns:1fr 330px;gap:16px;align-items:start}
+.mapbox{position:relative;height:max(72vh,460px);border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+#map{position:absolute;inset:0;background:var(--map-bg)}
+.panel{background:var(--surface);border-radius:10px;padding:16px;max-height:max(72vh,460px);overflow:auto}
+.panel h3{margin-top:14px}
+.panel h3:first-child{margin-top:0}
+.showing{color:var(--muted);font-size:.92rem;margin:0 0 8px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;padding:7px 6px;background:none;border:0;cursor:pointer;font-size:.9rem}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--sky);color:#0a2540}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:none;border-radius:999px;padding:4px 10px;font-size:.85rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--surface-2);border-color:var(--sky)}
+.chip[aria-pressed="false"]{opacity:.55}
+.chip i{font-style:normal;color:var(--muted);margin-left:4px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0;cursor:pointer;font-size:.95rem}
+.sw input{appearance:none;width:38px;height:22px;border-radius:11px;background:var(--surface-2);border:1px solid var(--line);position:relative;cursor:pointer;flex:none;margin:0}
+.sw input::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--muted);transition:left .15s}
+.sw input:checked{background:var(--sky)}
+.sw input:checked::after{left:18px;background:#0a2540}
+select{width:100%;padding:6px 8px;border-radius:6px;border:1px solid var(--line);background:var(--surface-2)}
+.linkbtn{background:none;border:0;color:var(--sky);text-decoration:underline;cursor:pointer;padding:0;font-size:.88rem}
+.key{list-style:none;margin:0;padding:0;font-size:.88rem;color:var(--muted)}
+.key li{display:flex;gap:10px;align-items:flex-start;margin:6px 0}
+.key svg{flex:none;margin-top:2px}
+.card{position:absolute;z-index:1000;left:12px;top:12px;width:360px;max-height:calc(100% - 24px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 16px 14px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.card[hidden]{display:none}
+.wheelhint{position:absolute;z-index:900;left:50%;bottom:10px;transform:translateX(-50%);background:var(--ground);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.8rem;pointer-events:none;white-space:nowrap}
+@media (hover:none){.wheelhint{display:none}}
+.card .x{position:absolute;right:8px;top:6px;background:none;border:0;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--muted)}
+.card h3{padding-right:24px;font-size:1.1rem}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:10px 0;font-size:.92rem}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0}
+.note{color:var(--muted);font-size:.86rem}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.8rem;font-weight:600}
+.tag.operation{background:var(--pink);color:#0a2540}
+.tag.victim{background:var(--sky);color:#0a2540}
+.ilist{list-style:none;padding:0;margin:8px 0 0}
+.ilist li{border-top:1px solid var(--line)}
+.ilist button{display:flex;gap:8px;width:100%;text-align:left;background:none;border:0;padding:7px 0;cursor:pointer;font-size:.9rem}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;margin-top:6px}
+.dot.operation{background:var(--pink)}
+.dot.victim{background:var(--sky)}
+.leaflet-container{font-family:inherit;background:var(--map-bg)}
+.osm{filter:saturate(.6)}
+[data-theme="dark"] .osm{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .osm{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.5)}}
+.dlabel{color:rgba(255,255,255,.62);font-size:11px;white-space:nowrap;text-align:center;pointer-events:none;text-shadow:0 0 3px var(--map-bg)}
+.dlabel.delhi{color:rgba(255,255,255,.8);font-size:10px}
+.dlabel{display:none}
+.z-ncr .dlabel.ncr,.z-delhi .dlabel.delhi{display:block}
+.streets .dlabel{text-shadow:0 0 3px #fff;color:#0a2540}
+.clabel{background:var(--ground);color:#fff;border:1px solid var(--sky);border-radius:999px;font-size:11px;font-weight:600;text-align:center;line-height:18px;cursor:pointer}
+.leaflet-control-attribution{font-size:10px}
+section{padding:44px 0 0}
+.intro{color:var(--muted);max-width:70ch;margin:0 0 18px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ccard{background:var(--surface);border-radius:10px;padding:14px 16px;cursor:pointer;border:1px solid transparent}
+.ccard:hover,.ccard:focus-visible,.ccard.on{border-color:var(--sky);outline:none}
+.ccard .big{font-weight:300;font-size:2rem;line-height:1}
+.ccard p{margin:6px 0;font-size:.9rem}
+.ccard .lbl{color:var(--muted)}
+.split{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--surface-2);margin:8px 0}
+.split span:first-child{background:var(--pink)}
+.split span:last-child{background:var(--sky)}
+.finding{max-width:75ch;margin:0 0 26px}
+.finding p{margin:.5em 0}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px}
+.bars{display:grid;grid-template-columns:minmax(90px,max-content) 1fr 2.6em;gap:6px 10px;align-items:center;font-size:.9rem}
+.bars .bar{display:flex;height:14px;background:var(--surface);border-radius:3px;overflow:hidden}
+.bars .bar span:first-child{background:var(--pink)}
+.bars .bar span:last-child{background:var(--sky)}
+.bars .n{text-align:right;color:var(--muted)}
+.bars.wide{grid-template-columns:minmax(90px,max-content) 1fr max-content}
+.figline{color:var(--muted);margin:10px 0 0;font-size:.95rem}
+.swatches{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.86rem;color:var(--muted);margin:0 0 10px}
+.swatches i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ppgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.ppcard{background:var(--surface);border-radius:10px;padding:14px 16px}
+.ppcard .note{margin:10px 0 6px}
+.pval{font-size:.84rem;color:var(--muted);margin:6px 0 0;padding:0;list-style:none}
+.slist{list-style:none;padding:0;margin:8px 0 0}
+.slist li{border-top:1px solid var(--line);padding:8px 0}
+.slist p{margin:4px 0}
+.opc{color:var(--pink);font-weight:600}
+.vic{color:var(--sky);font-weight:600}
+.legend{display:flex;gap:16px;font-size:.86rem;color:var(--muted);margin:0 0 10px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.legend .op::before{background:var(--pink)}
+.legend .vi::before{background:var(--sky)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted)}
+.search{width:100%;max-width:420px;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);margin:0 0 12px}
+.tablebox{overflow-x:auto}
+.method p{max-width:75ch}
+footer{padding:40px 0 50px;color:var(--muted);font-size:.85rem}
+h4{font-weight:600;font-size:.95rem;margin:0 0 .45em}
+.sub3{margin-top:34px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.btn{border:1px solid var(--sky);background:none;color:var(--sky);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+.btn:hover,.btn:focus-visible{background:var(--sky);color:#0a2540;outline:none}
+.src{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+#placeMore .figline,#newsBody .figline{max-width:75ch}
+.narrow{max-width:680px}
+.chain{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr)}
+.chain .arw{display:flex;justify-content:center;align-items:flex-start;padding-top:17px;color:var(--sky)}
+.step{background:var(--surface);border-radius:10px;padding:14px 14px 12px;min-width:0}
+.step>h3{display:flex;align-items:center;gap:8px;margin:0}
+.sn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--sky);color:var(--sky);font-size:.78rem;font-weight:600}
+.step h4{font-size:.8rem;color:var(--muted);margin:14px 0 6px;line-height:1.35}
+.step p,.step li{font-size:.86rem;line-height:1.45}
+.step p{margin:10px 0 0}
+.step .it>p:first-child{margin-top:14px}
+.step ul{margin:0;padding-left:16px}
+.step li+li{margin-top:4px}
+.bars.sm{grid-template-columns:minmax(0,1fr) minmax(32px,.7fr) max-content;gap:4px 8px;font-size:.84rem;line-height:1.3}
+.bars.sm .bar{height:10px;background:var(--surface-2)}
+.bars.sm+.note{margin:8px 0 0}
+.eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:30px 40px}
+.eqgrid .intro{margin-bottom:10px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px 40px}
+.flist{list-style:none;padding:0;margin:0}
+.flist li{padding:5px 0;border-top:1px solid var(--line);font-size:.95rem}
+.flist b{font-weight:600}
+.cov{display:flex;align-items:center;gap:8px}
+.cbar{position:relative;flex:none;width:120px;height:10px;background:var(--surface-2);border-radius:3px}
+.cbar span{position:absolute;left:0;top:0;bottom:0;background:var(--sky);border-radius:3px}
+.cbar i{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:#fff}
+.lsw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.clbl{color:var(--muted);font-size:.92rem;margin:12px 0 2px}
+.llist{list-style:none;padding:0;margin:0 0 10px;font-size:.9rem}
+.llist li{display:flex;gap:8px;align-items:flex-start;padding:4px 0;border-top:1px solid var(--line)}
+.llist svg{flex:none;margin-top:8px}
+.elabel span{position:absolute;left:0;top:0;white-space:nowrap;font-size:11px;line-height:14px;font-weight:600;color:rgba(255,255,255,.92);text-shadow:0 0 3px var(--map-bg),0 0 2px var(--map-bg),0 0 1px var(--map-bg)}
+.streets .elabel span{color:#0a2540;text-shadow:0 0 3px #fff,0 0 2px #fff,0 0 1px #fff}
+.streets .lk-traced{stroke:#4b5563}
+.leaflet-links-pane path:focus,.leaflet-metro-pane path:focus{outline:none}
+@media (max-width:1179px){
+ .chain{grid-template-columns:minmax(0,1fr)}
+ .chain .arw{padding:3px 0}
+ .chain .arw svg{transform:rotate(90deg)}
+ .step .items{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px}
+}
+@media (max-width:900px){
+ .mapgrid{grid-template-columns:1fr}
+ .mapbox{height:max(62vh,340px)}
+ .panel{max-height:none}
+ .card{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:58%}
+}
+@media (max-width:600px){
+ .wrap{padding:0 14px}
+ header{padding-top:26px}
+ .figs{gap:10px 24px}
+ .stack thead{display:none}
+ .stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+ .stack td{display:flex;gap:10px;border:0;padding:2px 0}
+ .stack td::before{content:attr(data-l);color:var(--muted);min-width:80px;flex:none}
+ .bars{grid-template-columns:minmax(80px,40%) 1fr 2.2em}
+ .bars.wide{grid-template-columns:minmax(80px,34%) 1fr max-content}
+ .bars.sm{grid-template-columns:minmax(0,1fr) minmax(32px,.7fr) max-content}
+ .stack.wl td::before{flex:0 0 42%;min-width:0}
+ .cbar{width:84px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Delhi NCR Cyber Fraud Map</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="lead" id="lead" hidden></p>
+  <ul class="figs" id="figs"></ul>
+  <p class="figline" id="figline" hidden></p>
+</header>
+
+<main class="wrap">
+  <div class="mapgrid">
+    <div class="mapbox">
+      <div id="map" role="region" aria-label="Map of reported cyber fraud incidents"></div>
+      <div class="card" id="card" hidden aria-live="polite"></div>
+      <div class="wheelhint" id="wheelhint">Click the map to zoom with the scroll wheel</div>
+    </div>
+    <aside class="panel" aria-label="Map controls">
+      <p class="showing" id="showing"></p>
+      <h3>Show</h3>
+      <div class="seg" id="roles">
+        <button type="button" data-r="all" aria-pressed="true">Both</button>
+        <button type="button" data-r="operation" aria-pressed="false">Operations</button>
+        <button type="button" data-r="victim" aria-pressed="false">Victims</button>
+      </div>
+      <h3>Type of fraud</h3>
+      <div class="chips" id="cats"></div>
+      <h3>Year</h3>
+      <div class="chips" id="years"></div>
+      <p><button type="button" class="linkbtn" id="reset">Reset all filters</button></p>
+      <h3>Map layers</h3>
+      <label class="sw">Show clusters <input type="checkbox" id="swClusters" checked></label>
+      <select id="setSel" aria-label="Which clusters to show">
+        <option value="all">Clusters among all incidents</option>
+        <option value="operation">Clusters among fraud operations only</option>
+        <option value="victim">Clusters among victims only</option>
+        <option value="rural">Rural belt clusters (operations outside the cities)</option>
+      </select>
+      <label class="sw" id="hotRow">Official hotspot districts <input type="checkbox" id="swHot" checked></label>
+      <label class="sw" id="baseRow" hidden>Baseline points <input type="checkbox" id="swBase"></label>
+      <label class="sw" id="heatRow">Heat shading <input type="checkbox" id="swHeat"></label>
+      <label class="sw" id="linksRow">Links between places <input type="checkbox" id="swLinks"></label>
+      <label class="sw" id="metroRow">Metro stations <input type="checkbox" id="swMetro"></label>
+      <label class="sw">Street map <input type="checkbox" id="swStreets"></label>
+      <h3>Key</h3>
+      <ul class="key">
+        <li><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="#ff5c8a" stroke="#0a2540"/></svg>Where a fraud operation was based or where its members were arrested</li>
+        <li><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="#8fd3ff" stroke="#0a2540"/></svg>Where a victim lived</li>
+        <li><svg width="14" height="14"><circle cx="7" cy="7" r="5" fill="none" stroke="#8fd3ff" stroke-width="2"/></svg>A hollow ring marks an approximate position. The report named only a town or district.</li>
+        <li><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-dasharray="2 2"/></svg>A shaded circle with a number marks a cluster of nearby incidents. Clusters are numbered from the largest.</li>
+        <li><svg width="14" height="14"><rect x="1" y="1" width="12" height="12" fill="rgba(255,92,138,.3)" stroke="#ff5c8a" stroke-dasharray="3 2"/></svg>A pink shaded district is one the Ministry of Home Affairs named as a place where cyber crime originates.</li>
+        <li id="keyBase" hidden><svg width="14" height="14"><circle cx="7" cy="7" r="3" fill="#8a9bb0"/></svg>A grey dot is a random built-up point used for comparison.</li>
+        <li class="kLinks" hidden><svg width="14" height="14" aria-hidden="true"><line x1="0" y1="7" x2="14" y2="7" stroke="#ff5c8a" stroke-width="2"/></svg>Line to where the accused came from</li>
+        <li class="kLinks" hidden><svg width="14" height="14" aria-hidden="true"><line x1="0" y1="7" x2="14" y2="7" stroke="#8fd3ff" stroke-width="2"/></svg>Line to where SIM cards came from</li>
+        <li class="kLinks" hidden><svg width="14" height="14" aria-hidden="true"><line x1="0" y1="7" x2="14" y2="7" stroke="#ffc857" stroke-width="2"/></svg>Line to where bank accounts came from</li>
+        <li class="kLinks" hidden><svg width="14" height="14" aria-hidden="true"><line x1="0" y1="7" x2="14" y2="7" stroke="#eef4fa" stroke-width="2" stroke-dasharray="3 2"/></svg>Dashed line to a place where the case was traced</li>
+        <li class="kLinks" hidden><svg width="14" height="14" aria-hidden="true"><text x="0" y="11" font-size="10" font-weight="600" fill="currentColor">Aa</text></svg>Text at the edge of the drawn districts names a linked place further away and gives its distance. A number in brackets counts its links.</li>
+        <li id="keyMetro" hidden><svg width="14" height="14" aria-hidden="true"><circle cx="4.5" cy="7" r="3.5" fill="#1e63c8" stroke="#fff"/><circle cx="11" cy="7" r="2.5" fill="#e8669c" stroke="#fff" stroke-width=".6" opacity=".8"/></svg>Metro station in the colour of its line. Blue Line stations are drawn larger.</li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="clustersSec">
+    <h2>Clusters of Nearby Incidents</h2>
+    <p class="intro" id="clusterIntro"></p>
+    <div class="cgrid" id="ccards"></div>
+  </section>
+
+  <section id="chainSec" hidden>
+    <h2>The Fraud Chain</h2>
+    <p class="intro">A typical case on this map passes through five steps. A caller makes contact and a SIM card carries the call. A bank account receives the money and someone withdraws the money in cash. The victim bears the loss. Reports often name a place for one or more of these steps. Each card below sets those places beside official figures for the same step.</p>
+    <div class="chain" id="chainSteps"></div>
+    <div id="whoWhomBox" hidden><h3 class="sub3">Who Targets Whom</h3><div class="charts" id="whoWhom"></div></div>
+    <div id="eqBox" hidden><h3 class="sub3">Two Equations</h3><div class="eqgrid" id="equations"></div></div>
+    <div id="lpBox" hidden><h3 class="sub3">Linked Places</h3><div id="linkedPlaces"></div></div>
+  </section>
+
+  <section id="findingsSec" hidden>
+    <h2>Findings</h2>
+    <div id="findings"></div>
+  </section>
+
+  <section>
+    <h2>Incidents by District, Year and Type</h2>
+    <p class="intro">These charts follow the filters above the map. Districts are those the dot falls inside on the map.</p>
+    <div class="legend"><span class="op">Fraud operations</span><span class="vi">Victims</span></div>
+    <div class="charts">
+      <div><h3>By district</h3><div class="bars" id="chDistrict"></div></div>
+      <div><h3>By year</h3><div class="bars" id="chYear"></div>
+        <h3 style="margin-top:24px">By type of fraud</h3><div class="bars" id="chCat"></div></div>
+    </div>
+  </section>
+
+  <section id="areasSec" hidden>
+    <h2>Where Operations Sit and Where Victims Live</h2>
+    <p class="intro">The region is split into five city areas and the rural belt of Nuh, Bharatpur and Deeg, Mathura, Alwar and Palwal. These charts cover all incidents and do not change with the map filters.</p>
+    <div class="charts">
+      <div><h3>Fraud operations by area and type</h3><div class="swatches" id="arCatKey"></div><div class="bars wide" id="arOps"></div></div>
+      <div><h3>Share of operations aimed at people abroad</h3><div class="bars wide" id="arForeign"></div>
+        <h3 style="margin-top:24px">Median reported loss per victim case</h3><p class="note">In lakh rupees (one lakh is 100,000). Half the cases lost more than this and half lost less.</p><div class="bars wide" id="arLoss"></div></div>
+    </div>
+    <h3 style="margin-top:28px">Incidents by area and year</h3>
+    <p class="note">In each cell the pink number counts fraud operations and the blue number counts victims.</p>
+    <div class="tablebox"><table class="stack" id="arYear"></table></div>
+  </section>
+
+  <section id="placeSec" hidden>
+    <h2>What Surrounds Fraud Sites</h2>
+    <div id="placeIntro"></div>
+    <div class="ppgrid" id="placeGrid"></div>
+    <div id="placeMore"></div>
+  </section>
+
+  <section id="newsSec" hidden>
+    <h2>News Reports and Official Counts</h2>
+    <p class="intro">The dots come from news reports. The press covers a small and uneven share of all cases. The figures below set the dots beside police and government counts.</p>
+    <div id="newsBody"></div>
+  </section>
+
+  <section id="officialSec" hidden>
+    <h2>Official Statistics</h2>
+    <p class="intro">Figures published by government bodies, for comparison with the news-reported incidents on the map.</p>
+    <div class="tablebox"><table class="stack"><thead><tr><th>Measure</th><th>Area</th><th>Year</th><th>Value</th><th>Note</th><th>Source</th></tr></thead><tbody id="official"></tbody></table></div>
+  </section>
+
+  <section class="method">
+    <h2>Method and Sources</h2>
+    <div id="method"></div>
+    <h3 style="margin-top:24px">Every incident on the map</h3>
+    <input type="search" class="search" id="q" placeholder="Search by place, type, source or date" aria-label="Search incidents">
+    <p class="note" id="qcount"></p>
+    <div class="tablebox"><table class="stack"><thead><tr><th>Date</th><th>Locality</th><th>Type of fraud</th><th>Role</th><th>Source</th></tr></thead><tbody id="itable"></tbody></table></div>
+  </section>
+</main>
+<footer class="wrap" id="foot"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"></script>
+<script src="data/map-data.js"></script>
+<script>
+{
+const D = window.FRAUD_DATA || {};
+const $ = id => document.getElementById(id);
+const arr = v => Array.isArray(v) ? v : [];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u || '')) ? String(u) : '';
+const link = (u, t) => { const s = safeUrl(u); return s ? `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(t || hostOf(s))}</a>` : esc(t || ''); };
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'Link'; } };
+const num = n => (typeof n === 'number' && isFinite(n)) ? n : null;
+const grp = n => Math.round(n).toLocaleString('en-IN');
+const pl = (n, one, many) => grp(n || 0) + ' ' + ((n || 0) === 1 ? one : many);
+const dec = n => parseFloat(n.toFixed(2)).toLocaleString('en-IN', {maximumFractionDigits: 2});
+const short = n => n >= 1e7 ? '₹' + dec(n / 1e7) + ' crore' : n >= 1e5 ? '₹' + dec(n / 1e5) + ' lakh' : '₹' + grp(n);
+const money = n => num(n) === null ? '' : (n >= 1e5 ? '₹' + grp(n) + ' (' + short(n).slice(1) + ')' : '₹' + grp(n));
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fdate = d => { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(d || ''); if (!m) return 'Date not given'; const mo = m[2] ? MONTHS[+m[2] - 1] : ''; return [m[3] ? +m[3] : '', mo, m[1]].filter(Boolean).join(' '); };
+const ROLE = {operation: 'Fraud operation', victim: 'Victim'};
+const PREC = {
+  reported: 'Placed at the coordinates given in the report.',
+  locality: 'Placed at the locality or sector named in the report.',
+  area: 'Placed at a wider area named in the report, so the dot may be a kilometre or two off.',
+  town: 'Placed only at the town named in the report, so the position is approximate.',
+  district: 'Placed at the centre of the district named in the report, so the position is approximate and may be many kilometres off.'
+};
+const coarse = i => i.precision === 'town' || i.precision === 'district';
+const labels = D.category_labels || {};
+
+const INC = arr(D.incidents).filter(i => i && num(i.lat) !== null && num(i.lon) !== null).map(i => Object.assign({}, i, {
+  role: i.role === 'operation' ? 'operation' : 'victim',
+  year: String(i.year || (i.date || '').slice(0, 4) || ''),
+  category: i.category || 'other',
+  category_label: i.category_label || labels[i.category] || 'Other'
+}));
+const byId = Object.fromEntries(INC.map(i => [i.id, i]));
+const CL = D.clusters || {};
+const S = D.stats || {};
+
+/* Title band */
+const total = num(S.total) !== null ? S.total : INC.length;
+const nOp = num(S.operation) !== null ? S.operation : INC.filter(i => i.role === 'operation').length;
+const nVi = num(S.victim) !== null ? S.victim : INC.filter(i => i.role === 'victim').length;
+const sumAmt = (list, role) => list.filter(i => i.role === role && num(i.amount_inr)).reduce((a, i) => a + i.amount_inr, 0);
+const cntAmt = (list, role) => list.filter(i => i.role === role && num(i.amount_inr)).length;
+const vLoss = num(S.victim_loss_inr) !== null ? S.victim_loss_inr : sumAmt(INC, 'victim');
+const vLossN = num(S.victim_loss_n) !== null ? S.victim_loss_n : cntAmt(INC, 'victim');
+const oLink = num(S.operation_linked_inr) !== null ? S.operation_linked_inr : sumAmt(INC, 'operation');
+const oLinkN = num(S.operation_linked_n) !== null ? S.operation_linked_n : cntAmt(INC, 'operation');
+const arrests = num(S.arrests_total) !== null ? S.arrests_total : INC.reduce((a, i) => a + (num(i.arrests) || 0), 0);
+const my = d => fdate(d).replace(/^\d+ /, '');
+$('subtitle').textContent = pl(total, 'cyber fraud incident', 'cyber fraud incidents') + ' reported in the news or by police' + (S.date_min && S.date_max ? ' between ' + my(S.date_min) + ' and ' + my(S.date_max) : '') + '.';
+const F0 = arr(D.findings)[0];
+if (F0 && F0.title) { $('lead').textContent = F0.title; $('lead').hidden = false; }
+$('figs').innerHTML = [
+  [grp(total), 'Incidents'], [grp(nOp), 'Fraud operations'], [grp(nVi), 'Victim cases'],
+  [dec((vLoss || 0) / 1e7), 'Crore rupees lost by named victims, across ' + pl(vLossN, 'case', 'cases')], [grp(arrests), 'Arrests reported']
+].map(f => `<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('');
+if (oLink) { $('figline').textContent = 'Police linked a further ₹' + dec(oLink / 1e7) + ' crore to the gangs they raided (' + pl(oLinkN, 'case', 'cases') + ').'; $('figline').hidden = false; }
+
+/* Map and base layers drawn from district outlines */
+const map = L.map('map', {scrollWheelZoom: false, zoomControl: false, minZoom: 7, maxZoom: 17, zoomSnap: 0.5, attributionControl: true});
+L.control.zoom({position: 'topright'}).addTo(map);
+const wheel = on => { if (on) map.scrollWheelZoom.enable(); else map.scrollWheelZoom.disable(); $('wheelhint').hidden = on; };
+map.getContainer().addEventListener('click', () => wheel(true), true);
+map.getContainer().parentNode.addEventListener('mouseleave', () => wheel(false));
+window.addEventListener('blur', () => wheel(false));
+[['land', 250], ['hot', 255], ['dlabels', 260], ['base', 440], ['clusters', 420], ['dots', 450], ['clabels', 460]].forEach(p => map.createPane(p[0]).style.zIndex = p[1]);
+map.getPane('dlabels').style.pointerEvents = 'none';
+const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const landStyle = f => {
+  const st = $('swStreets').checked, dl = f.properties && f.properties.delhi;
+  return {pane: 'land', color: dl ? '#8fd3ff' : 'rgba(143,211,255,.45)', weight: dl ? 1 : 1.2, opacity: dl ? 0.7 : 1,
+    fillColor: cssVar(dl ? '--land-delhi' : '--land') || (dl ? '#1d5282' : '#123a5f'), fillOpacity: st ? (dl ? 0.08 : 0) : 1, interactive: false};
+};
+const land = L.geoJSON(D.districts || {type: 'FeatureCollection', features: []}, {pane: 'land', interactive: false, style: landStyle}).addTo(map);
+const labelLayer = L.layerGroup().addTo(map);
+land.eachLayer(l => {
+  const p = l.feature.properties || {};
+  let c; try { c = l.getCenter(); } catch (e) { c = l.getBounds().getCenter(); }
+  L.marker(c, {pane: 'dlabels', interactive: false, keyboard: false,
+    icon: L.divIcon({className: 'dlabel ' + (p.delhi ? 'delhi' : 'ncr'), html: esc(String(p.name || '').replace(/^(North|South|East|West|Central|North West|North East|South West|South East) Delhi$/, '$1')), iconSize: [110, 14], iconAnchor: [55, 7]})}).addTo(labelLayer);
+});
+const zoomCls = () => { const z = map.getZoom(), c = map.getContainer().classList; c.toggle('z-ncr', z >= 8); c.toggle('z-delhi', z >= 10.5); };
+map.on('zoomend', zoomCls);
+const landBounds = land.getBounds();
+const URBAN = ['Delhi', 'Noida and Greater Noida', 'Ghaziabad', 'Gurugram', 'Faridabad'];
+const homePts = INC.filter(i => URBAN.includes(i.area)).length > 1 ? INC.filter(i => URBAN.includes(i.area)) : INC;
+const ptsB = homePts.length > 1 ? L.latLngBounds(homePts.map(i => [i.lat, i.lon])) : null;
+const home = () => {
+  if (ptsB && ptsB.isValid()) map.fitBounds(ptsB.pad(0.05), {maxZoom: 12});
+  else if (landBounds.isValid()) map.fitBounds(landBounds);
+  else map.setView([28.61, 77.21], 10);
+};
+home();
+if (landBounds.isValid()) map.setMaxBounds(landBounds.pad(0.5));
+zoomCls();
+
+/* Optional street map tiles */
+const isDark = () => { const t = document.documentElement.getAttribute('data-theme'); return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
+/* OpenStreetMap's standard tiles. CARTO's free tiles began asking for an API key in 2026. The dark theme darkens the same tiles with a filter. */
+const tileUrl = () => 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const tiles = L.tileLayer(tileUrl(), {maxZoom: 19, className: 'osm',
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'});
+const refreshTheme = () => { tiles.setUrl(tileUrl()); land.setStyle(landStyle); map.getContainer().classList.toggle('streets', $('swStreets').checked && !isDark()); };
+matchMedia('(prefers-color-scheme: dark)').addEventListener && matchMedia('(prefers-color-scheme: dark)').addEventListener('change', refreshTheme);
+new MutationObserver(refreshTheme).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+$('swStreets').addEventListener('change', e => {
+  if (e.target.checked) tiles.addTo(map); else map.removeLayer(tiles);
+  map.getContainer().classList.toggle('streets', e.target.checked && !isDark());
+  land.setStyle(landStyle);
+});
+
+/* Filter state */
+const state = {role: 'all', cats: new Set(INC.map(i => i.category)), years: new Set(INC.map(i => i.year)), set: 'all', sel: null, selCluster: null};
+const catKeys = [...state.cats].sort((a, b) => INC.filter(i => i.category === b).length - INC.filter(i => i.category === a).length);
+const yearKeys = [...state.years].sort();
+const catName = k => labels[k] || (INC.find(i => i.category === k) || {}).category_label || k;
+const pass = (i, skip) => (state.role === 'all' || i.role === state.role) && (skip === 'cat' || state.cats.has(i.category)) && (skip === 'year' || state.years.has(i.year));
+
+/* Dots */
+const dotLayer = L.layerGroup().addTo(map);
+const markers = {};
+const dotStyle = (i, on) => {
+  const col = i.role === 'operation' ? '#ff5c8a' : '#8fd3ff', ring = coarse(i);
+  return {pane: 'dots', radius: on ? 10 : (ring ? 6 : 5.5), color: on ? '#ffffff' : (ring ? col : '#0a2540'), weight: on ? 3 : (ring ? 2 : 1),
+    fill: true, fillColor: col, fillOpacity: ring ? 0.05 : 0.92, opacity: 1};
+};
+INC.forEach(i => {
+  markers[i.id] = L.circleMarker([i.lat, i.lon], dotStyle(i, false))
+    .bindTooltip(esc(i.headline || i.locality), {direction: 'top', offset: [0, -6]})
+    .on('click', () => selectIncident(i.id, false));
+});
+
+/* Heat */
+const hasHeat = typeof L.heatLayer === 'function';
+const heat = hasHeat ? L.heatLayer([], {radius: 22, blur: 18, maxZoom: 13, minOpacity: 0.25, gradient: {0.2: '#0a2540', 0.5: '#8fd3ff', 0.8: '#ffffff', 1: '#ff5c8a'}}) : null;
+if (!hasHeat) $('heatRow').hidden = true;
+$('swHeat').addEventListener('change', e => { if (!heat) return; if (e.target.checked) heat.addTo(map); else map.removeLayer(heat); });
+
+/* Clusters */
+const clusterLayer = L.layerGroup().addTo(map);
+const clusters = () => arr(CL[state.set]).slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
+const findCluster = id => { for (const k of ['all', 'operation', 'victim', 'rural']) { const c = arr(CL[k]).find(c => c.id === id); if (c) return [k, c]; } return [null, null]; };
+const circles = {};
+function drawClusters() {
+  clusterLayer.clearLayers();
+  if (!$('swClusters').checked) return;
+  clusters().forEach(c => {
+    if (num(c.lat) === null || num(c.lon) === null) return;
+    const on = state.selCluster === c.id;
+    const circ = L.circle([c.lat, c.lon], {pane: 'clusters', radius: Math.max(num(c.radius_km) || 0.4, 0.3) * 1000,
+      color: '#ffffff', weight: on ? 2.5 : 1.2, dashArray: '4 4', fillColor: '#ffffff', fillOpacity: on ? 0.16 : 0.08})
+      .on('click', () => selectCluster(c.id, false)).addTo(clusterLayer);
+    circles[c.id] = circ;
+    const top = L.latLng(c.lat + (num(c.radius_km) || 0.4) / 111, c.lon);
+    L.marker(top, {pane: 'clabels', keyboard: false, title: 'Cluster ' + c.rank,
+      icon: L.divIcon({className: 'clabel', html: esc(c.rank), iconSize: [22, 20], iconAnchor: [11, 10]})})
+      .on('click', () => selectCluster(c.id, false)).addTo(clusterLayer);
+  });
+}
+$('swClusters').addEventListener('change', drawClusters);
+$('setSel').addEventListener('change', e => {
+  state.set = e.target.value; state.selCluster = null;
+  if (!$('swClusters').checked) $('swClusters').checked = true;
+  drawClusters(); renderClusterCards();
+  const b = L.latLngBounds([]);
+  clusters().forEach(c => { if (num(c.lat) !== null && num(c.lon) !== null) b.extend(L.latLng(c.lat, c.lon).toBounds(Math.max(num(c.radius_km) || 0.4, 0.3) * 2000)); });
+  if (b.isValid()) map.fitBounds(b, {padding: [20, 20]});
+});
+
+/* Detail card */
+const card = $('card');
+const closeCard = () => { card.hidden = true; if (state.sel && markers[state.sel]) markers[state.sel].setStyle(dotStyle(byId[state.sel], false)); state.sel = null; };
+const ilist = ids => `<ul class="ilist">${ids.map(id => byId[id]).filter(Boolean).map(i =>
+  `<li><button type="button" data-inc="${esc(i.id)}"><span class="dot ${i.role}"></span><span>${esc(i.headline || i.locality)}<br><span class="note">${esc(fdate(i.date))}, ${esc(i.locality)}</span></span></button></li>`).join('')}</ul>`;
+card.addEventListener('click', e => {
+  const b = e.target.closest('[data-inc]'); if (b) return selectIncident(b.dataset.inc, true);
+  const s = e.target.closest('[data-showlinks]'); if (s) { setLinks(true); s.parentNode.remove(); return; }
+  if (e.target.closest('.x')) closeCard();
+});
+function selectIncident(id, move) {
+  const i = byId[id]; if (!i) return;
+  if (state.sel && markers[state.sel]) markers[state.sel].setStyle(dotStyle(byId[state.sel], false));
+  state.sel = id;
+  if (map.hasLayer(markers[id])) { markers[id].setStyle(dotStyle(i, true)).bringToFront(); }
+  const others = arr(i.other_urls).map(u => safeUrl(u)).filter(Boolean);
+  const rows = [
+    ['Date', fdate(i.date)], ['Type', i.category_label], ['Locality', [i.locality, i.city, i.state].filter((x, n, all) => x && !all.slice(0, n).some(y => y && y.toLowerCase().includes(String(x).toLowerCase()))).join(', ')],
+    ['District', i.district_map || i.district_reported], ['Area', i.area], [i.role === 'victim' ? 'Amount lost' : 'Amount police linked to the gang', money(i.amount_inr)], ['Arrests', num(i.arrests) !== null ? grp(i.arrests) : ''],
+    ['Victims', num(i.victims_count) !== null ? grp(i.victims_count) : ''], ['Targets', i.targets], ['Cluster', i.cluster ? 'Cluster ' + ((findCluster(i.cluster)[1] || {}).rank || i.cluster) + ' (all incidents)' : '']
+  ].filter(r => r[1] !== '' && r[1] != null);
+  card.innerHTML = `<button type="button" class="x" aria-label="Close">&times;</button>
+    <span class="tag ${i.role}">${esc(ROLE[i.role])}</span>
+    <h3 style="margin-top:8px">${esc(i.headline || 'Untitled report')}</h3>
+    <dl class="meta">${rows.map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>
+    ${i.summary ? `<p>${esc(i.summary)}</p>` : ''}
+    ${linkedList(id)}
+    <p>Reported by ${safeUrl(i.source_url) ? link(i.source_url, i.source_name || hostOf(i.source_url)) : esc(i.source_name || 'an unnamed source')}</p>
+    ${others.length ? `<p>Also reported by ${others.map(u => link(u)).join(', ')}</p>` : ''}
+    <p class="note">${esc(PREC[i.precision] || 'Position method not recorded.')}</p>`;
+  card.hidden = false; card.scrollTop = 0;
+  if (move) {
+    const z = Math.max(map.getZoom(), 12), off = innerWidth <= 900 ? card.offsetHeight / 2 : 0;
+    map.setView(map.unproject(map.project([i.lat, i.lon], z).add([0, off]), z), z);
+  }
+}
+function selectCluster(id, scroll) {
+  const [set, c] = findCluster(id); if (!c) return;
+  if (set !== state.set) { state.set = set; $('setSel').value = set; renderClusterCards(); }
+  if (!$('swClusters').checked) $('swClusters').checked = true;
+  state.selCluster = id; drawClusters();
+  document.querySelectorAll('.ccard').forEach(el => el.classList.toggle('on', el.dataset.c === id));
+  map.fitBounds(L.latLng(c.lat, c.lon).toBounds(Math.max(num(c.radius_km) || 0.4, 0.3) * 2200));
+  if (state.sel && markers[state.sel]) markers[state.sel].setStyle(dotStyle(byId[state.sel], false));
+  state.sel = null;
+  card.innerHTML = `<button type="button" class="x" aria-label="Close">&times;</button>
+    <h3>Cluster ${esc(c.rank)}</h3><p>${esc(pl(c.count, 'incident', 'incidents'))} (${esc(pl(num(c.operation), 'fraud operation', 'fraud operations'))} and ${esc(pl(num(c.victim), 'victim', 'victims'))})</p>
+    <p class="note">${esc(clusterLine(c))}</p>${ilist(arr(c.members))}`;
+  card.hidden = false; card.scrollTop = 0;
+  if (scroll) document.querySelector('.mapbox').scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+const clusterLine = c => [arr(c.top_localities).slice(0, 3).join(', '), 'The furthest dot is about ' + (num(c.radius_km) || 0) + ' km from the centre'].filter(Boolean).join('. ') + '.';
+
+/* Official hotspot districts */
+const HOTMAP = {'Deeg': 'Bharatpur', 'Khairthal-Tijara': 'Alwar'};
+const SPLIT = {Bharatpur: 'Deeg', Alwar: 'Khairthal-Tijara'};
+const hotBy = {};
+arr(D.designations).filter(x => x && x.district).forEach(x => { const k = HOTMAP[x.district] || x.district; (hotBy[k] = hotBy[k] || []).push(x); });
+function showHot(name) {
+  if (state.sel && markers[state.sel]) markers[state.sel].setStyle(dotStyle(byId[state.sel], false));
+  state.sel = null;
+  const list = (hotBy[name] || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  card.innerHTML = `<button type="button" class="x" aria-label="Close">&times;</button>
+    <h3>${esc(name)}</h3>
+    <p class="note">The Ministry of Home Affairs has named this district as a place where cyber crime originates.${SPLIT[name] ? ' The outline on the map also covers ' + esc(SPLIT[name]) + ', which became a separate district in 2023.' : ''}</p>
+    <ul class="slist">${list.map(x => `<li><b>${esc(x.headline)}</b><br><span class="note">${esc(x.district)}, ${esc(fdate(x.date))}</span>
+      ${x.summary ? `<p>${esc(x.summary)}</p>` : ''}<p>Reported by ${link(x.source_url, x.source_name || 'source')}</p></li>`).join('')}</ul>`;
+  card.hidden = false; card.scrollTop = 0;
+}
+const hot = L.geoJSON(D.districts || {type: 'FeatureCollection', features: []}, {
+  pane: 'hot', filter: f => !!hotBy[(f.properties || {}).name],
+  style: {color: '#ff5c8a', weight: 1.5, opacity: 0.85, dashArray: '5 4', fillColor: '#ff5c8a', fillOpacity: 0.2},
+  onEachFeature: (f, l) => {
+    const n = f.properties.name;
+    l.bindTooltip(esc(n) + '. Named in official statements as a place where cyber crime originates. Select for the statements.', {sticky: true});
+    l.on('click', () => showHot(n));
+  }
+});
+if (Object.keys(hotBy).length) hot.addTo(map); else { $('hotRow').hidden = true; $('swHot').checked = false; }
+$('swHot').addEventListener('change', e => { if (e.target.checked) hot.addTo(map); else map.removeLayer(hot); });
+
+/* Number helpers for the newer sections. rnd rounds the written decimal half up. It turns 0.565 into 0.57. */
+const DP = D.deep || {};
+const rnd = (v, d) => { const r = Number(Math.round(Number(v + 'e' + d)) + 'e-' + d); return (isFinite(r) ? r : Math.round(v * Math.pow(10, d)) / Math.pow(10, d)) + 0; };
+const fix = (v, d) => num(v) === null ? '' : rnd(v, d).toLocaleString('en-IN', {minimumFractionDigits: d, maximumFractionDigits: d});
+const upto = (v, d) => num(v) === null ? '' : rnd(v, d).toLocaleString('en-IN', {maximumFractionDigits: d});
+const capFirst = s => { s = String(s == null ? '' : s); return s.charAt(0).toUpperCase() + s.slice(1); };
+const kmTxt = k => num(k) === null ? '' : (k < 10 ? upto(k, 1) : grp(k)) + ' km';
+const safeCol = c => /^#[0-9a-f]{3,8}$/i.test(String(c || '')) ? c : '#8a9bb0';
+
+/* Links between places. Each line joins a case's dot to a place its report names. */
+const LK_KINDS = ['accused from', 'SIM cards from', 'bank accounts from', 'traced to'];
+const LK_COL = {'accused from': '#ff5c8a', 'SIM cards from': '#8fd3ff', 'bank accounts from': '#ffc857', 'traced to': '#eef4fa'};
+const lkCol = k => LK_COL[k] || '#c9d6e3';
+const lkSample = k => `<svg width="14" height="8" aria-hidden="true" focusable="false"><line x1="0" y1="4" x2="14" y2="4" stroke="${lkCol(k)}" stroke-width="2"${k === 'traced to' ? ' stroke-dasharray="3 2"' : ''}/></svg>`;
+/* A label names the town. "Surajkund, Gorakhpur" is labelled Gorakhpur. A street or colony name alone can read as a different place. */
+const LOCALITY = /\b(road|marg|mohalla|colony|nagar|vihar|sector|block|market|bazaar|bazar|lane|gali|street|chowk|enclave|park|camp|extension|phase)\b|kund$/i;
+const shortPlace = p => { const parts = String(p || '').replace(/\s*\([^)]*\)/g, '').split(',').map(x => x.trim()).filter(Boolean);
+  const pick = parts.length > 1 && LOCALITY.test(parts[0]) ? parts[1] : parts[0];
+  return capFirst(pick || String(p || '').trim()); };
+const LINKS = [], LINKS_BY = {}, edgeLabels = [];
+const linkLayer = L.layerGroup(), edgeLayer = L.layerGroup(), metroLayer = L.layerGroup();
+[['links', 432], ['metro', 436], ['elabels', 446]].forEach(p => map.createPane(p[0]).style.zIndex = p[1]);
+map.getPane('elabels').style.pointerEvents = 'none';
+try {
+  arr(DP.links).forEach(l => {
+    if (!l || !byId[l.incident] || !Array.isArray(l.from) || !Array.isArray(l.to)) return;
+    if ([l.from[0], l.from[1], l.to[0], l.to[1]].some(v => num(v) === null)) return;
+    LINKS.push(l); (LINKS_BY[l.incident] = LINKS_BY[l.incident] || []).push(l);
+  });
+  Object.values(LINKS_BY).forEach(v => v.sort((a, b) => LK_KINDS.indexOf(a.kind) - LK_KINDS.indexOf(b.kind) || (num(a.km) || 0) - (num(b.km) || 0)));
+  /* Lines to places outside the districts stop where they leave the districts' bounding box. The cut is made in
+     the map's own projection. The short piece that remains points the same way as the full line would. */
+  const PRJ = L.Projection.SphericalMercator, clipB = landBounds.isValid() ? landBounds.pad(0.03) : null;
+  const cSW = clipB ? PRJ.project(clipB.getSouthWest()) : null, cNE = clipB ? PRJ.project(clipB.getNorthEast()) : null;
+  const clipTo = (a, b) => {
+    const A = PRJ.project(a), B = PRJ.project(b), dx = B.x - A.x, dy = B.y - A.y;
+    let t = 1, side = '';
+    if (cSW) [[B.x > cNE.x, cNE.x - A.x, dx, 'E'], [B.x < cSW.x, cSW.x - A.x, dx, 'W'], [B.y > cNE.y, cNE.y - A.y, dy, 'N'], [B.y < cSW.y, cSW.y - A.y, dy, 'S']]
+      .forEach(c => { if (c[0] && c[2]) { const u = c[1] / c[2]; if (u >= 0 && u < t) { t = u; side = c[3]; } } });
+    return {at: side ? PRJ.unproject(L.point(A.x + t * dx, A.y + t * dy)) : b,
+      side: side || (Math.abs(dx) >= Math.abs(dy) ? (dx >= 0 ? 'E' : 'W') : (dy >= 0 ? 'N' : 'S'))};
+  };
+  const headOf = id => String((byId[id] || {}).headline || (byId[id] || {}).locality || 'Untitled report').trim().replace(/[.\s]+$/, '');
+  const DRAW = ['accused from', 'traced to', 'bank accounts from', 'SIM cards from'];
+  const hits = [];
+  LINKS.slice().sort((a, b) => DRAW.indexOf(a.kind) - DRAW.indexOf(b.kind)).forEach(l => {
+    const to = L.latLng(l.to[0], l.to[1]), from = L.latLng(l.from[0], l.from[1]);
+    const ll = [to, l.inside_map ? from : clipTo(to, from).at], traced = l.kind === 'traced to';
+    const vis = L.polyline(ll, {pane: 'links', color: lkCol(l.kind), weight: 1.2, opacity: 0.55, dashArray: traced ? '4 3' : null, interactive: false, className: traced ? 'lk-traced' : 'lk'}).addTo(linkLayer);
+    const km = kmTxt(l.km);
+    /* A wide transparent copy of each line catches the pointer. The visible line is only 1.2 pixels wide. */
+    hits.push(L.polyline(ll, {pane: 'links', color: '#000000', weight: 10, opacity: 0, interactive: true})
+      .bindTooltip(esc(capFirst(l.kind) + ' ' + l.place + (km ? ', ' + km + ' away' : '') + '. From the report "' + headOf(l.incident) + '".'), {sticky: true})
+      .on('mouseover', () => vis.setStyle({weight: 3, opacity: 0.95}))
+      .on('mouseout', () => vis.setStyle({weight: 1.2, opacity: 0.55}))
+      .on('click', () => selectIncident(l.incident, true)));
+  });
+  hits.forEach(h => h.addTo(linkLayer));
+  /* One label per distinct far place sits where a line from its cases leaves the districts. Links are grouped
+     by the position of the place. Two groups with the same name less than 30 km apart count as one place.
+     Reports often spell one town in two ways. */
+  const far = {}, places = [];
+  LINKS.filter(l => !l.inside_map).forEach(l => { const k = (+l.from[0]).toFixed(2) + ',' + (+l.from[1]).toFixed(2); (far[k] = far[k] || []).push(l); });
+  const nameOf = g => { const names = {}; g.forEach(l => { const n = shortPlace(l.place); names[n] = (names[n] || 0) + 1; });
+    return Object.entries(names).sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0][0]; };
+  Object.values(far).sort((a, b) => b.length - a.length).forEach(g => {
+    const name = nameOf(g), at = L.latLng(g[0].from[0], g[0].from[1]);
+    const same = places.find(p => p.name === name && p.at.distanceTo(at) < 30000);
+    if (same) same.links.push(...g); else places.push({name, at, links: g.slice()});
+  });
+  places.forEach(p => {
+    const g = p.links, name = p.name;
+    const ks = g.map(l => num(l.km)).filter(v => v !== null).sort((a, b) => a - b);
+    const km = ks.length ? (ks[(ks.length - 1) >> 1] + ks[ks.length >> 1]) / 2 : null;
+    const mid = L.latLng(g.reduce((s, l) => s + l.to[0], 0) / g.length, g.reduce((s, l) => s + l.to[1], 0) / g.length);
+    const c = clipTo(mid, p.at);
+    const text = name + (km !== null ? ' ' + kmTxt(km) : '') + (g.length > 1 ? ' (' + g.length + ')' : '');
+    const marker = L.marker(c.at, {pane: 'elabels', interactive: false, keyboard: false,
+      icon: L.divIcon({className: 'elabel', html: '<span>' + esc(text) + '</span>', iconSize: [0, 0], iconAnchor: [0, 0]})}).addTo(edgeLayer);
+    edgeLabels.push({marker, side: c.side, n: g.length, km: km || 0, at: c.at});
+  });
+} catch (err) { console.warn('The link lines could not be drawn.', err); }
+
+/* Edge labels must not overlap. The places with the most links are placed first. A label may move up to two
+   rows along the edge to find room. A label that still collides stays hidden until the map is zoomed in. */
+function placeEdgeLabels() {
+  if (!map.hasLayer(edgeLayer)) return;
+  const its = edgeLabels.map(g => { const el = g.marker.getElement(); return el && el.firstChild ? {g, el, sp: el.firstChild} : null; }).filter(Boolean);
+  its.forEach(x => { x.el.style.display = ''; });
+  its.forEach(x => { x.w = x.sp.offsetWidth; x.h = x.sp.offsetHeight || 14; x.p = map.latLngToLayerPoint(x.g.at); });
+  its.sort((a, b) => b.g.n - a.g.n || a.g.km - b.g.km);
+  const done = [], GAP = 5;
+  const free = r => !done.some(q => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
+  its.forEach(x => {
+    const w = x.w, h = x.h, s = x.g.side, row = h + 1;
+    const base = s === 'E' ? [GAP, -h / 2] : s === 'W' ? [-GAP - w, -h / 2] : s === 'N' ? [-w / 2, -GAP - h] : [-w / 2, GAP];
+    const offs = (s === 'E' || s === 'W') ? [0, -1, 1, -2, 2].map(k => k * row) : [0, 1, 2].map(k => (s === 'N' ? -k : k) * row);
+    const ok = offs.some(o => {
+      const x0 = x.p.x + base[0], y0 = x.p.y + base[1] + o, r = [x0 - 2, y0, x0 + w + 2, y0 + h];
+      if (!free(r)) return false;
+      done.push(r); x.sp.style.left = base[0] + 'px'; x.sp.style.top = (base[1] + o) + 'px'; return true;
+    });
+    if (!ok) x.el.style.display = 'none';
+  });
+}
+function linkedList(id) {
+  const ls = LINKS_BY[id] || [];
+  if (!ls.length) return '';
+  return `<p class="clbl">Linked places</p><ul class="llist">${ls.map(l => { const km = kmTxt(l.km);
+    return `<li>${lkSample(l.kind)}<span>${esc(capFirst(l.kind) + ' ' + l.place + (km ? ', ' + km + ' away' : ''))}</span></li>`; }).join('')}</ul>
+    ${$('swLinks').checked ? '' : '<p><button type="button" class="linkbtn" data-showlinks>Show the link lines on the map</button></p>'}`;
+}
+
+/* Metro stations, drawn in the colour of their line. Blue Line stations go on top and are drawn larger. */
+try {
+  const ML = (D.metro && D.metro.lines) || {}, isBlue = n => /^blue line/i.test(n);
+  Object.keys(ML).sort((a, b) => isBlue(a) - isBlue(b)).forEach(nm => {
+    const ln = ML[nm] || {}, blue = isBlue(nm), col = safeCol(ln.colour);
+    arr(ln.stations).forEach(s => {
+      if (!s || num(s.lat) === null || num(s.lon) === null) return;
+      L.circleMarker([s.lat, s.lon], {pane: 'metro', radius: blue ? 3.5 : 2.5, color: '#ffffff', weight: blue ? 1 : 0.6, opacity: blue ? 0.9 : 0.5, fillColor: col, fillOpacity: blue ? 1 : 0.7})
+        .bindTooltip(esc(String(s.name || 'Station') + ', ' + nm), {direction: 'top', offset: [0, -4]}).addTo(metroLayer);
+    });
+  });
+} catch (err) { console.warn('The metro stations could not be drawn.', err); }
+
+function setLinks(on) {
+  $('swLinks').checked = !!on;
+  document.querySelectorAll('.kLinks').forEach(el => { el.hidden = !on; });
+  if (on) { linkLayer.addTo(map); edgeLayer.addTo(map); placeEdgeLabels(); } else { map.removeLayer(linkLayer); map.removeLayer(edgeLayer); }
+}
+function setMetro(on) {
+  $('swMetro').checked = !!on; $('keyMetro').hidden = !on;
+  if (on) metroLayer.addTo(map); else map.removeLayer(metroLayer);
+}
+$('swLinks').addEventListener('change', e => setLinks(e.target.checked));
+$('swMetro').addEventListener('change', e => setMetro(e.target.checked));
+map.on('zoomend', placeEdgeLabels);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeEdgeLabels);
+if (!LINKS.length) $('linksRow').hidden = true;
+if (!metroLayer.getLayers().length) $('metroRow').hidden = true;
+
+/* Shared bar rows: each row has a name, coloured segments as [percent, colour, title] and a value */
+const hbars = rows => rows.map(r => `<span>${esc(r.name)}</span><span class="bar">${r.segs.map(g => `<span style="width:${Math.max(0, Math.min(100, +g[0] || 0))}%;background:${g[1]}" title="${esc(g[2] || '')}"></span>`).join('')}</span><span class="n">${esc(r.n)}</span>`).join('');
+
+/* Areas */
+const AR = S.areas;
+if (AR && arr(AR.areas).length) {
+  $('areasSec').hidden = false;
+  const areas = arr(AR.areas), oc = AR.ops_categories || {}, of = AR.ops_foreign || {}, vl = AR.victim_losses || {}, years = arr(AR.years);
+  const catTot = {};
+  areas.forEach(a => Object.entries(oc[a] || {}).forEach(e => catTot[e[0]] = (catTot[e[0]] || 0) + e[1]));
+  const topCats = Object.entries(catTot).filter(e => e[0] !== 'other').sort((a, b) => b[1] - a[1]).slice(0, 4).map(e => e[0]);
+  const COLS = ['#ff5c8a', '#8fd3ff', '#ffffff', '#4f8fc0'], REST = '#6b7f95';
+  $('arCatKey').innerHTML = topCats.map((k, n) => `<span><i style="background:${COLS[n]}"></i>${esc(catName(k))}</span>`).join('') + `<span><i style="background:${REST}"></i>All other types</span>`;
+  const opsTot = a => Object.values(oc[a] || {}).reduce((x, y) => x + (num(y) || 0), 0);
+  const maxOps = Math.max(1, ...areas.map(opsTot));
+  $('arOps').innerHTML = hbars(areas.map(a => {
+    const t = opsTot(a), rest = t - topCats.reduce((x, k) => x + ((oc[a] || {})[k] || 0), 0);
+    return {name: a, n: t, segs: topCats.map((k, n) => [((oc[a] || {})[k] || 0) / maxOps * 100, COLS[n], catName(k) + ', ' + ((oc[a] || {})[k] || 0)]).concat([[rest / maxOps * 100, REST, 'All other types, ' + rest]])};
+  }));
+  $('arForeign').innerHTML = hbars(areas.filter(a => of[a] && num(of[a].operations)).map(a => {
+    const o = of[a].operations, f = num(of[a].foreign_targets) || 0;
+    return {name: a, n: f + ' of ' + o + ' (' + Math.round(f / o * 100) + '%)', segs: [[f / o * 100, '#ff5c8a']]};
+  }));
+  const maxMed = Math.max(1, ...areas.map(a => num((vl[a] || {}).median_inr) || 0));
+  $('arLoss').innerHTML = hbars(areas.filter(a => vl[a] && num(vl[a].median_inr) !== null).map(a => ({
+    name: a, n: '₹' + dec(vl[a].median_inr / 1e5) + ' lakh (' + pl(num(vl[a].n), 'case', 'cases') + ')', segs: [[vl[a].median_inr / maxMed * 100, '#8fd3ff']]})));
+  const by = AR.by_area_year || {};
+  $('arYear').innerHTML = `<thead><tr><th>Area</th>${years.map(y => `<th>${esc(y)}</th>`).join('')}</tr></thead><tbody>${areas.map(a => `<tr><td data-l="Area">${esc(a)}</td>${years.map(y => {
+    const c = (by[a] || {})[y] || {};
+    return `<td data-l="${esc(y)}"><span class="opc" title="Fraud operations">${esc(num(c.operation) || 0)}</span> <span class="vic" title="Victims">${esc(num(c.victim) || 0)}</span></td>`; }).join('')}</tr>`).join('')}</tbody>`;
+}
+
+/* Place profile */
+const PP = D.place_profile;
+const baseLayer = L.layerGroup();
+if (PP && arr(PP.summary).length) {
+  $('placeSec').hidden = false; $('baseRow').hidden = false; $('keyBase').hidden = false;
+  arr(PP.baseline_points).forEach(b => { if (b && num(b.lat) !== null && num(b.lon) !== null) L.circleMarker([b.lat, b.lon], {pane: 'base', radius: 2.5, stroke: false, fillColor: '#8a9bb0', fillOpacity: 0.8, interactive: false}).addTo(baseLayer); });
+  const cnt = PP.counts || {};
+  const G = [['operation', 'Operations', '#ff5c8a'], ['victim', 'Victims', '#8fd3ff'], ['baseline', 'Random points', '#8a9bb0']];
+  const NAMES = {operation: 'fraud operations', victim: 'victims', baseline: 'random points'};
+  const dist = m => num(m) === null ? 'not available' : m < 1000 ? Math.round(m) + ' m' : dec(m / 1000) + ' km';
+  const pv = p => num(p) === null ? '' : 'p ' + (p < 0.001 ? '< 0.001' : '= ' + (p < 0.01 ? p.toPrecision(1) : p.toFixed(2))) + (p < 0.05 ? ', unlikely to be chance' : ', could be chance');
+  const pairs = (row, pre) => `<ul class="pval">${[['operation', 'baseline'], ['victim', 'baseline'], ['operation', 'victim']].map(q => {
+    const t = pv(row[pre + q[0] + '_vs_' + q[1]]); return t ? `<li>${esc(NAMES[q[0]].replace(/^./, c => c.toUpperCase()) + ' against ' + NAMES[q[1]] + ', ' + t)}</li>` : ''; }).join('')}</ul>`;
+  const trio = (row, key, fmt, max) => `<div class="bars wide">${hbars(G.map(g => { const v = num((row[g[0]] || {})[key]); return {name: g[1], n: fmt(v), segs: [[v === null ? 0 : v / max * 100, g[2]]]}; }))}</div>`;
+  const maxOf = (row, key) => Math.max(1, ...G.map(g => num((row[g[0]] || {})[key]) || 0));
+  $('placeIntro').innerHTML = `<p class="intro">For every incident placed at street level in the cities, Google Places was asked for the nearest banks and ATMs, metro stations, offices, mobile phone shops, police stations and hotels. It was also asked for the price level of restaurants nearby. The same searches were made for random built-up points in the same districts. These points act as a baseline.</p>
+    <p class="intro">Each chart compares ${esc(grp(num(cnt.operation) || 0))} fraud operation sites, ${esc(grp(num(cnt.victim) || 0))} victim homes and ${esc(grp(num(cnt.baseline) || 0))} random points. Every chart shows the median, the middle value. A p-value says how often a gap this large would turn up by chance if the groups did not really differ. Below 0.05 is read here as unlikely to be chance.</p>
+    <div class="swatches">${G.map(g => `<span><i style="background:${g[2]}"></i>${esc(g[0] === 'baseline' ? 'Random built-up points' : g[0] === 'operation' ? 'Fraud operations' : 'Victims')}</span>`).join('')}</div>`;
+  $('placeGrid').innerHTML = arr(PP.summary).filter(r => r && r.feature).map(r => {
+    const label = r.label || ((PP.features || {})[r.feature] || {}).label || r.feature;
+    if (r.feature === 'prices') {
+      const lvl = v => v === null ? 'not available' : dec(v) + ' of 4', sh = v => v === null ? 'not available' : Math.round(v * 100) + '%';
+      return `<div class="ppcard"><h3>${esc(label)}</h3>
+        <p class="note">Average restaurant price level nearby, on Google's scale from 1 (cheap) to 4 (very expensive)</p>${trio(r, 'mean_mean_price', lvl, 4)}${pairs(r, 'p_price_')}
+        <p class="note">Share of nearby restaurants rated expensive</p>${trio(r, 'mean_share_expensive', sh, 1)}</div>`;
+    }
+    return `<div class="ppcard"><h3>${esc(label)}</h3>
+      <p class="note">Distance to the nearest one</p>${trio(r, 'median_nearest_m', dist, maxOf(r, 'median_nearest_m'))}${pairs(r, 'p_nearest_m_')}
+      ${['operation', 'victim', 'baseline'].every(g => r[g] && r[g].median_d10_m === r.radius_m) ? '' : `<p class="note">Distance to the tenth-nearest one. A shorter distance means more of them close by.</p>${trio(r, 'median_d10_m', dist, maxOf(r, 'median_d10_m'))}${pairs(r, 'p_d10_m_')}`}</div>`;
+  }).join('');
+}
+$('swBase').addEventListener('change', e => { if (e.target.checked) baseLayer.addTo(map); else map.removeLayer(baseLayer); });
+
+/* Cluster cards */
+const SETNAME = {all: 'all incidents', operation: 'fraud operations only', victim: 'victims only', rural: 'fraud operations in the rural belt'};
+function renderClusterCards() {
+  const cs = clusters(), p = CL[state.set + '_params'] || {};
+  $('clusterIntro').textContent = cs.length
+    ? cs.length + (cs.length === 1 ? ' cluster' : ' clusters') + ' found among ' + SETNAME[state.set] + '. Each card is one cluster, largest first. Select a card to zoom the map to it.'
+    : 'This set, ' + SETNAME[state.set] + ', has zero clusters at the current settings' + (num(p.min_points) ? '. A cluster needs at least ' + p.min_points + ' incidents within ' + p.eps_km + ' km of one another' : '') + '.';
+  const top = (o, n) => Object.entries(o || {}).sort((a, b) => b[1] - a[1]).slice(0, n);
+  $('ccards').innerHTML = cs.map(c => {
+    const t = (num(c.operation) || 0) + (num(c.victim) || 0) || 1;
+    return `<article class="ccard" tabindex="0" role="button" data-c="${esc(c.id)}" aria-label="Cluster ${esc(c.rank)}, show on map">
+      <h3>Cluster ${esc(c.rank)}</h3>
+      <div class="big">${esc(c.count)}</div><p class="lbl">${c.count === 1 ? 'incident' : 'incidents'} within about ${esc(c.radius_km)} km of the centre</p>
+      <div class="split"><span style="width:${(num(c.operation) || 0) / t * 100}%"></span><span style="width:${(num(c.victim) || 0) / t * 100}%"></span></div>
+      <p>${esc(pl(num(c.operation), 'fraud operation', 'fraud operations'))}, ${esc(pl(num(c.victim), 'victim', 'victims'))}</p>
+      ${arr(c.top_localities).length ? `<p><span class="lbl">Places</span> ${esc(arr(c.top_localities).join(', '))}</p>` : ''}
+      <p><span class="lbl">Types</span> ${esc(top(c.categories, 3).map(e => catName(e[0]) + ' (' + e[1] + ')').join(', '))}</p>
+      <p><span class="lbl">Years</span> ${esc(Object.entries(c.years || {}).map(e => (e[0] || 'Undated') + ' (' + e[1] + ')').join(', '))}</p>
+      ${(() => { const ms = arr(c.members).map(id => byId[id]).filter(Boolean), v = sumAmt(ms, 'victim'), o = sumAmt(ms, 'operation');
+        return ms.length ? (v ? `<p><span class="lbl">Lost by victims</span> ${esc(short(v))}</p>` : '') + (o ? `<p><span class="lbl">Linked by police to gangs</span> ${esc(short(o))}</p>` : '')
+          : (num(c.amount_inr_total) ? `<p><span class="lbl">Amounts reported</span> ${esc(short(c.amount_inr_total))}</p>` : ''); })()}
+      ${num(c.arrests_total) ? `<p><span class="lbl">Arrests</span> ${esc(grp(c.arrests_total))}</p>` : ''}
+    </article>`;
+  }).join('');
+}
+$('ccards').addEventListener('click', e => { const el = e.target.closest('.ccard'); if (el) selectCluster(el.dataset.c, true); });
+$('ccards').addEventListener('keydown', e => { const el = e.target.closest('.ccard'); if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectCluster(el.dataset.c, true); } });
+
+/* Controls */
+function renderChips() {
+  $('cats').innerHTML = catKeys.map(k => `<button type="button" class="chip" data-k="${esc(k)}" aria-pressed="${state.cats.has(k)}">${esc(catName(k))}<i>${INC.filter(i => i.category === k && pass(i, 'cat')).length}</i></button>`).join('');
+  $('years').innerHTML = yearKeys.map(k => `<button type="button" class="chip" data-k="${esc(k)}" aria-pressed="${state.years.has(k)}">${esc(k || 'Undated')}<i>${INC.filter(i => i.year === k && pass(i, 'year')).length}</i></button>`).join('');
+}
+const toggle = (set, k) => { set.has(k) ? set.delete(k) : set.add(k); update(); };
+$('cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) toggle(state.cats, b.dataset.k); });
+$('years').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) toggle(state.years, b.dataset.k); });
+$('roles').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.role = b.dataset.r;
+  $('roles').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  update();
+});
+$('reset').addEventListener('click', () => {
+  state.role = 'all'; state.cats = new Set(catKeys); state.years = new Set(yearKeys);
+  $('roles').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.r === 'all'));
+  update(); home();
+});
+
+/* Charts */
+function bars(el, rows) {
+  const max = Math.max(1, ...rows.map(r => r.op + r.vi));
+  $(el).innerHTML = rows.length ? rows.map(r => `<span>${esc(r.name)}</span>
+    <span class="bar" title="${esc(pl(r.op, 'fraud operation', 'fraud operations') + ', ' + pl(r.vi, 'victim', 'victims'))}"><span style="width:${r.op / max * 100}%"></span><span style="width:${r.vi / max * 100}%"></span></span>
+    <span class="n">${r.op + r.vi}</span>`).join('') : '<span class="note">Zero incidents match the filters.</span>';
+}
+function tally(list, key, name) {
+  const m = {};
+  list.forEach(i => { const k = key(i); const e = m[k] = m[k] || {name: name(k), op: 0, vi: 0}; i.role === 'operation' ? e.op++ : e.vi++; });
+  return Object.entries(m);
+}
+
+/* Update everything that follows the filters */
+function update() {
+  const vis = INC.filter(i => pass(i));
+  dotLayer.clearLayers();
+  vis.forEach(i => dotLayer.addLayer(markers[i.id]));
+  if (heat) heat.setLatLngs(vis.map(i => [i.lat, i.lon, coarse(i) ? 0.4 : 1]));
+  const op = vis.filter(i => i.role === 'operation').length;
+  $('showing').textContent = 'Showing ' + vis.length + ' of ' + pl(INC.length, 'incident', 'incidents') + ' (' + pl(op, 'fraud operation', 'fraud operations') + ' and ' + pl(vis.length - op, 'victim', 'victims') + ').';
+  renderChips();
+  bars('chDistrict', tally(vis, i => i.district_map || 'Outside mapped districts', k => k).map(e => e[1]).sort((a, b) => (b.op + b.vi) - (a.op + a.vi)));
+  bars('chYear', tally(vis, i => i.year, k => k || 'Undated').sort((a, b) => a[0].localeCompare(b[0])).map(e => e[1]));
+  bars('chCat', tally(vis, i => i.category, catName).map(e => e[1]).sort((a, b) => (b.op + b.vi) - (a.op + a.vi)));
+}
+
+/* Findings: blank lines split paragraphs and lines starting with "- " become bullet points */
+const body = t => String(t || '').replace(/\r/g, '').split(/\n\s*\n/).map(par => {
+  let out = '', text = [], items = [];
+  const flushT = () => { if (text.length) out += `<p>${text.map(esc).join('<br>')}</p>`; text = []; };
+  const flushL = () => { if (items.length) out += `<ul>${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; items = []; };
+  par.split('\n').map(l => l.trim()).filter(Boolean).forEach(l => { if (/^- /.test(l)) { flushT(); items.push(l.slice(2).trim()); } else { flushL(); text.push(l); } });
+  flushT(); flushL(); return out;
+}).join('');
+/* Findings */
+const FIND = arr(D.findings).filter(f => f && (f.title || f.body));
+if (FIND.length) {
+  $('findingsSec').hidden = false;
+  $('findings').innerHTML = FIND.map(f => `<article class="finding">
+    <h3>${esc(f.title)}</h3>
+    ${body(f.body)}
+    ${arr(f.cluster_ids).length ? `<p class="note">Zoom the map to ${arr(f.cluster_ids).map(id => { const c = findCluster(id)[1]; return c ? `<button type="button" class="linkbtn" data-cl="${esc(id)}">cluster ${esc(c.rank)} (${esc(SETNAME[findCluster(id)[0]])})</button>` : ''; }).filter(Boolean).join(', ')}</p>` : ''}
+  </article>`).join('');
+  $('findings').addEventListener('click', e => { const b = e.target.closest('[data-cl]'); if (b) selectCluster(b.dataset.cl, true); });
+}
+
+/* Official statistics */
+const OFF = arr(D.official);
+if (OFF.length) {
+  $('officialSec').hidden = false;
+  $('official').innerHTML = OFF.map(o => `<tr><td data-l="Measure">${esc(o.metric)}</td><td data-l="Area">${esc(o.area)}</td><td data-l="Year">${esc(o.year)}</td>
+    <td data-l="Value">${esc(num(o.value) !== null ? (/rupee|inr|₹/i.test(o.unit || '') ? money(o.value) : grp(o.value) + (o.unit ? ' ' + o.unit : '')) : (o.value || ''))}</td>
+    <td data-l="Note">${esc(o.note)}</td><td data-l="Source">${link(o.source_url, o.source_name)}</td></tr>`).join('');
+}
+
+/* Helpers for the chain, place and news sections */
+const PINK = '#ff5c8a', SKY = '#8fd3ff', AMBER = '#ffc857', PALE = '#e8eef5', GREYB = '#8a9bb0';
+const pctx = (v, d) => num(v) === null ? '' : upto(v * 100, d || 0) + '%';
+const times = v => num(v) === null ? '' : '×' + fix(v, 2);
+const pf = p => num(p) === null ? '' : p < 0.001 ? 'below 0.001' : upto(p, p < 0.01 ? 3 : 2);
+const peq = p => num(p) === null ? '' : p < 0.001 ? 'p below 0.001' : 'p = ' + pf(p);
+const rate = v => num(v) === null ? '' : v >= 100 ? grp(v) : upto(v, 1);
+const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const word = n => WORDS[n] || grp(n);
+const topN = (o, n) => Object.entries(o || {}).filter(e => num(e[1]) !== null).sort((a, b) => b[1] - a[1]).slice(0, n);
+const ATMN = {Punahana: 'Punahana (Nuh)', Gurgaon: 'Gurugram'};
+/* A bar list from [label, value] pairs, scaled to the largest value */
+const cb = (rows, col, fmt, cls = 'sm') => {
+  const r = arr(rows).filter(e => e && num(e[1]) !== null), f = fmt || grp;
+  if (!r.length) return '';
+  const mx = Math.max(...r.map(e => e[1]), 1e-9);
+  return `<div class="bars ${cls}">${hbars(r.map(e => ({name: e[0], n: f(e[1]), segs: [[e[1] / mx * 100, col, e[0] + ', ' + f(e[1])]]})))}</div>`;
+};
+const srcs = us => {
+  const u = [...new Set(arr(us).map(safeUrl).filter(Boolean))], seen = {};
+  if (!u.length) return '';
+  const a = u.map(x => { const h = hostOf(x); seen[h] = (seen[h] || 0) + 1; return link(x, seen[h] > 1 ? h + ' (' + seen[h] + ')' : h); });
+  return `<p class="src">Figures from ${a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0]}.</p>`;
+};
+const cellv = (l, h) => `<td data-l="${esc(l)}"><div>${h}</div></td>`;
+const goMap = () => document.querySelector('.mapbox').scrollIntoView({behavior: 'smooth', block: 'start'});
+
+/* The fraud chain */
+try {
+  const CH = DP.chain;
+  if (CH && typeof CH === 'object') {
+    const LR = DP.link_regions || {}, NV = DP.news_vs_official || {}, LS = DP.losses || {}, LE = DP.loss_equation || {};
+    const item = (t, h) => h ? `<div class="it">${t ? `<h4>${esc(t)}</h4>` : ''}${h}</div>` : '';
+    const ul = xs => xs.length ? `<ul>${xs.map(x => `<li>${esc(capFirst(x))}</li>`).join('')}</ul>` : '';
+    /* Among the pay lines that match, those that name a rupee amount come first */
+    const PAY = arr(CH.pay_to_staff).filter(s => typeof s === 'string' && s.trim()), hasRs = s => /\bRs\b|₹/.test(s);
+    const pick = (re, n, skip) => { const m = PAY.filter(s => re.test(s) && !skip.includes(s)); return m.filter(hasRs).concat(m.filter(s => !hasRs(s))).slice(0, n); };
+    const st = CH.settings || {};
+    const stRows = Object.entries(st).filter(e => e[0] !== 'unknown' && num(e[1])).sort((a, b) => (a[0] === 'other') - (b[0] === 'other') || b[1] - a[1]).map(e => [capFirst(e[0]), e[1]]);
+    const pay1 = pick(/month|salary/i, 3, []);
+    const s1 = item('Where raids found the callers', cb(stRows, PINK) + (num(st.unknown) !== null ? `<p class="note">${esc(grp(st.unknown))} reports name only the area.</p>` : ''))
+      + item('Where the accused came from', cb(topN(LR['accused from'], 6), PINK))
+      + item('Pay named in reports', ul(pay1));
+    const ph = arr(PP && PP.summary).find(r => r && r.feature === 'phones') || {};
+    const phO = num((ph.operation || {}).median_nearest_m), phV = num((ph.victim || {}).median_nearest_m);
+    const s2 = item('Where SIM cards came from', cb(topN(LR['SIM cards from'], 6), SKY))
+      + item('', '<p>Raids in Greater Noida West and Gurugram seized 530, 155 and 103 SIM cards.</p>'
+        + (phO !== null && phV !== null ? `<p>The nearest mobile phone shop is a median ${esc(grp(phO))} metres from an operation site and ${esc(grp(phV))} metres from a victim's home.</p>` : ''));
+    const mu = NV.mule_accounts || {};
+    const muRows = ['Gurugram', 'Delhi'].filter(k => mu[k] && num(mu[k].per_lakh) !== null).map(k => [k, mu[k].per_lakh]);
+    const s3 = item('Where the bank accounts came from', cb(topN(LR['bank accounts from'], 6), AMBER))
+      + item("Mule accounts on the Home Ministry's list to June 2025, per lakh people", muRows.length ? cb(muRows, AMBER, rate) + srcs([mu.source]) : '')
+      + item('Payments for accounts named in reports', ul(pick(/account/i, 3, pay1)));
+    const mdRows = Object.entries(CH.money_destination_groups || {}).filter(e => num(e[1])).sort((a, b) => (a[0] === 'Other') - (b[0] === 'Other') || b[1] - a[1]);
+    const atm = Object.entries(NV.atm_withdrawals || {}).filter(e => e[1] && num(e[1].per_lakh) !== null).sort((a, b) => b[1].per_lakh - a[1].per_lakh);
+    const s4 = item('Where the money went' + (num(CH.operations_with_money_destination) !== null ? ', in ' + grp(CH.operations_with_money_destination) + ' operation reports' : ''), cb(mdRows, PALE))
+      + item('ATM withdrawals flagged by I4C, per lakh people', atm.length ? cb(atm.map(e => [ATMN[e[0]] || e[0], e[1].per_lakh]), PALE, rate) + srcs(atm.map(e => e[1].source)) : '');
+    const ag = LE.ages || {}, da = LE.digital_arrest_ages || {};
+    const s5 = item('', num(ag.median) !== null ? `<p>The median age of the ${esc(grp(ag.n))} victims whose age was reported is ${esc(upto(ag.median, 1))}.${num(ag.share_60_plus) !== null ? ' Of them, ' + esc(pctx(ag.share_60_plus)) + ' were 60 or older.' : ''}${num(da.median) !== null ? ' The median age of digital arrest victims is ' + esc(upto(da.median, 1)) + '.' : ''}</p>` : '')
+      + item('First contact', cb(topN(CH.victim_channels, 5).map(e => [capFirst(e[0]), e[1]]), SKY))
+      + item('Callers posed as', cb(topN(CH.victim_impersonated_groups, 6), SKY))
+      + item('', num(LS.median_inr) !== null ? `<p>The median loss is ₹${esc(fix(LS.median_inr / 1e5, 1))} lakh.${num(LS.top10pct_cases) !== null && num(LS.top10pct_share) !== null && num(LS.total_inr) !== null
+        ? ` The largest ${esc(grp(LS.top10pct_cases))} cases hold ${esc(pctx(LS.top10pct_share))} of the ₹${esc(fix(LS.total_inr / 1e7, 1))} crore reported.` : ''}</p>` : '');
+    const ARW = '<div class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
+    $('chainSteps').innerHTML = [['Callers', s1], ['SIM Cards', s2], ['Bank Accounts', s3], ['Withdrawing the Money', s4], ['Victims', s5]]
+      .map((s, n) => `<article class="step"><h3><span class="sn">${n + 1}</span>${esc(s[0])}</h3><div class="items">${s[1]}</div></article>`).join(ARW);
+    $('chainSec').hidden = false;
+
+    /* Who targets whom */
+    const RT = CH.victim_reach_total || {}, TS = CH.victim_trace_split || {};
+    const rtRows = [['ncr', 'Delhi NCR only'], ['india', 'Elsewhere in India'], ['abroad', 'Abroad'], ['india_and_abroad', 'India and abroad'], ['unknown', 'Not stated']]
+      .filter(k => num(RT[k[0]]) !== null).map(k => [k[1], RT[k[0]]]);
+    const tsRows = [['map_districts', "Inside the map's districts"], ['india_outside_ncr', 'Elsewhere in India'], ['abroad', 'Abroad']]
+      .filter(k => num(TS[k[0]]) !== null).map(k => [k[1], TS[k[0]]]);
+    if (num(TS.victims_coded) !== null && num(TS.victims_traced) !== null) tsRows.push(['Not traced in the report', TS.victims_coded - TS.victims_traced]);
+    if (rtRows.length || tsRows.length) {
+      $('whoWhom').innerHTML = (rtRows.length ? `<div><h4>Operations by where their victims were</h4>${cb(rtRows, PINK, null, 'wide')}</div>` : '')
+        + (tsRows.length ? `<div><h4>Victims by where their case was traced</h4>${cb(tsRows, SKY, null, 'wide')}<p class="note">A case traced to several places counts once in each group.${num(TS.median_km) !== null ? ` The median distance from a victim's home to a traced place is ${esc(grp(TS.median_km))} km.` : ''}</p></div>` : '');
+      $('whoWhomBox').hidden = false;
+    }
+
+    /* Two equations */
+    const SE = DP.site_equation || {};
+    const seR = arr(SE.coefficients).filter(c => c && (num(c.odds_ratio_per_unit) !== null || num(c.odds_ratio_per_sd) !== null));
+    const leR = arr(LE.coefficients).filter(c => c && num(c.multiplier) !== null && !/not reported/i.test(String(c.label || '')));
+    let eq = '';
+    if (seR.length) eq += `<div><h4>Site Equation</h4><p class="intro">This equation scores how much a point's surroundings look like a fraud operation site rather than a victim's home. It was fitted to ${esc(grp(SE.n_operation))} operation sites and ${esc(grp(SE.n_victim))} victims' homes.</p>
+      <div class="tablebox"><table class="stack wl"><thead><tr><th>Measure</th><th>Change in the odds of an operation site</th><th>p</th></tr></thead><tbody>${seR.map(c => {
+        const u = num(c.odds_ratio_per_unit) !== null, unit = u ? String(c.unit || '') : 'per standard deviation';
+        return `<tr>${cellv('Measure', esc(c.label || c.feature))}${cellv('Change in the odds of an operation site', esc(times(u ? c.odds_ratio_per_unit : c.odds_ratio_per_sd)) + (unit ? `<br><span class="note">${esc(unit)}</span>` : ''))}${cellv('p', esc(pf(c.p)))}</tr>`; }).join('')}</tbody></table></div>
+      <p class="note">A figure below 1 on a distance means operation sites sit closer to that kind of place than victims' homes do, with the other measures held level.${num(SE.cv_auc_mean) !== null ? ` Given one operation site and one victim's home picked at random, the equation ranks the operation site higher ${esc(Math.round(SE.cv_auc_mean * 100))} times in 100. A coin toss would do so 50 times in 100.` : ''}</p></div>`;
+    if (leR.length) {
+      const el = LE.elderly || {}, ne = LE.not_elderly || {};
+      eq += `<div><h4>Loss Equation</h4><p class="intro">This equation estimates the size of a victim's loss from the type of fraud, the victim's age group, how long the fraud lasted and the restaurant price level of the neighbourhood. It was fitted to ${esc(grp(LE.n_model))} victim cases and accounts for ${esc(pctx(LE.r2))} of the spread in losses, measured on a log scale.</p>
+      <div class="tablebox"><table class="stack wl"><thead><tr><th>Factor</th><th>Multiplies the loss by</th><th>p</th></tr></thead><tbody>${leR.map(c =>
+        `<tr>${cellv('Factor', esc(c.label))}${cellv('Multiplies the loss by', esc(times(c.multiplier)))}${cellv('p', esc(pf(c.p)))}</tr>`).join('')}</tbody></table></div>
+      <p class="note">The equation also allows for cases where the age or the duration is missing.${num(el.median_inr) !== null && num(ne.median_inr) !== null
+        ? ` Victims aged 60 or more lost a median ₹${esc(upto(el.median_inr / 1e5, 1))} lakh (${esc(pl(el.n, 'case', 'cases'))}) and younger victims ₹${esc(upto(ne.median_inr / 1e5, 1))} lakh (${esc(pl(ne.n, 'case', 'cases'))}).` : ''}${num(el.share_digital_arrest) !== null && num(ne.share_digital_arrest) !== null
+        ? ` Digital arrest made up ${esc(pctx(el.share_digital_arrest))} of the older victims' cases and ${esc(pctx(ne.share_digital_arrest))} of the younger victims' cases.` : ''}</p></div>`;
+    }
+    if (eq) { $('equations').innerHTML = eq; $('eqBox').hidden = false; }
+
+    /* Linked places */
+    if (LINKS.length) {
+      const nIn = LINKS.filter(l => l.inside_map).length, nAb = LINKS.filter(l => l.abroad).length, hasMetro = metroLayer.getLayers().length > 0;
+      $('linkedPlaces').innerHTML = `<p class="intro">The link lines on the map join each case to the places its report names. There are ${esc(grp(LINKS.length))} links in all. Of these, ${esc(grp(nIn))} end inside the map's districts and ${esc(grp(nAb))} end abroad.</p>
+        <div class="tablebox"><table class="stack wl"><thead><tr><th>Kind of link</th><th>Links</th><th>Top regions</th></tr></thead><tbody>${LK_KINDS.map(k =>
+          `<tr>${cellv('Kind of link', lkSample(k) + ' ' + esc(capFirst(k)))}${cellv('Links', esc(grp(LINKS.filter(l => l.kind === k).length)))}${cellv('Top regions', esc(topN(LR[k], 5).map(e => e[0] + ' ' + grp(e[1])).join(', ')))}</tr>`).join('')}</tbody></table></div>
+        <div class="btns"><button type="button" class="btn" id="goLinks">Show the links on the map</button>${hasMetro ? '<button type="button" class="btn" id="goMetro">Show metro stations on the map</button>' : ''}</div>`;
+      $('lpBox').hidden = false;
+      $('goLinks').addEventListener('click', () => { setLinks(true); goMap(); });
+      if (hasMetro) $('goMetro').addEventListener('click', () => { setMetro(true); goMap(); });
+    }
+  }
+} catch (err) { console.warn('The fraud chain section could not be drawn.', err); }
+
+/* Additions to the section on what surrounds fraud sites */
+try {
+  const DM = DP.density_matched, CA = DP.camouflage, MLN = DP.metro_lines;
+  let h = '';
+  if (DM && arr(DM.rows).length) {
+    const PAIRS = [['operation_vs_baseline', 'Operation sites against random points'], ['victim_vs_baseline', "Victims' homes against random points"], ['operation_vs_victim', "Operation sites against victims' homes"]];
+    const cell = q => {
+      if (!q) return '';
+      const t = num(q.ratio) !== null ? times(q.ratio) + ' as far' : num(q.diff) !== null ? (q.diff >= 0 ? '+' : '') + fix(q.diff, 2) + ' price points' : '';
+      return esc(t) + (num(q.p) !== null ? `<br><span class="note">${esc(peq(q.p))}</span>` : '');
+    };
+    h += `<h3 class="sub3">Compared With Random Points of Similar Density</h3>
+      <p class="intro">Points were sorted into ${esc(word(num(DM.strata) || 5))} groups by the distance to their tenth-nearest bank or ATM. Each comparison below is made within those groups. A busy commercial street is compared with other busy commercial streets.</p>
+      <div class="tablebox"><table class="stack wl"><thead><tr><th>Measure</th>${PAIRS.map(p => `<th>${esc(p[1])}</th>`).join('')}</tr></thead><tbody>${DM.rows.filter(Boolean).map(r =>
+        `<tr>${cellv('Measure', esc(r.label || r.feature))}${PAIRS.map(p => cellv(p[1], cell((r.pairs || {})[p[0]]))).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  if (CA && typeof CA === 'object') {
+    const CG = [['fake_call_centres', 'Fake call centre sites', PINK], ['other_operations', 'Other operation sites', '#ff9db8'], ['victims', "Victims' homes", SKY], ['baseline', 'Random points', GREYB]];
+    const rows = CG.filter(g => CA[g[0]] && num(CA[g[0]].share_with_one_or_more) !== null)
+      .map(g => ({name: g[1], n: pctx(CA[g[0]].share_with_one_or_more) + ' of ' + grp(CA[g[0]].n), segs: [[CA[g[0]].share_with_one_or_more * 100, g[2], g[1]]]}));
+    const mb = CA.matched_fake_vs_baseline || {}, mv = CA.matched_fake_vs_victims || {};
+    if (rows.length) h += `<h3 class="sub3">Listed Call Centres Nearby</h3>
+      <p class="intro">Google Places was searched for call centres inside a square reaching 500 metres from each point. The bars show the share of points with at least one listed call centre, BPO or customer support business.</p>
+      <div class="bars wide narrow">${hbars(rows)}</div>
+      ${num(mb.extra_call_centres) !== null && num(mv.extra_call_centres) !== null ? `<p class="figline">Compared within groups of similar bank density, fake call centre sites have ${esc(upto(mb.extra_call_centres, 2))} more listed call centres than random points (${esc(peq(mb.p))}) and ${esc(upto(mv.extra_call_centres, 2))} more than victims' homes (${esc(peq(mv.p))}).</p>` : ''}`;
+  }
+  if (MLN && arr(MLN.rows).length) {
+    const rows = MLN.rows.filter(Boolean);
+    const sh = g => g && num(g.share) !== null ? esc(pctx(g.share)) + (num(g.near) !== null && num(g.n) !== null ? `<br><span class="note">${esc(grp(g.near) + ' of ' + grp(g.n))}</span>` : '') : '';
+    h += `<h3 class="sub3">Metro Lines</h3>
+      <p class="intro">The table gives the share of points within ${esc(upto(num(MLN.radius_km) !== null ? MLN.radius_km : 1, 1))} km of a station on each line. The p-values allow for ${esc(grp(rows.length))} lines being tested at once.</p>
+      <div class="tablebox"><table class="stack wl"><thead><tr><th>Line</th><th>Operation sites</th><th>Victims' homes</th><th>Random points</th><th>p, operation sites against random points</th></tr></thead><tbody>${rows.map(r =>
+        `<tr>${cellv('Line', `<i class="lsw" style="background:${safeCol(r.colour)}"></i>` + esc(r.line))}${cellv('Operation sites', sh(r.operation))}${cellv("Victims' homes", sh(r.victim))}${cellv('Random points', sh(r.baseline))}${cellv('p, operation sites against random points', esc(pf(r.p_operation_vs_baseline_holm)))}</tr>`).join('')}</tbody></table></div>
+      ${rows.filter(r => num(r.matched_p) !== null).map(r => {
+        const w = r.without_clusters_along_line, nc = arr(w && w.clusters_left_out).length;
+        return `<p class="figline">Within groups of similar bank density, the gap between operation sites and random points near the ${esc(r.line)} is ${esc(upto(r.matched_operation_minus_baseline * 100, 1))} percentage points (${esc(peq(r.matched_p))}).${w && num(w.near) !== null && num(w.n) !== null
+          ? ` Outside the ${nc === 1 ? 'one operation cluster' : esc(word(nc)) + ' operation clusters'} along the line, ${esc(grp(w.near))} of ${esc(grp(w.n))} operation sites ${w.near === 1 ? 'lies' : 'lie'} near the line.` : ''}</p>`; }).join('')}`;
+  }
+  if (h) { $('placeMore').innerHTML = h; $('placeSec').hidden = false; }
+} catch (err) { console.warn('The added place comparisons could not be drawn.', err); }
+
+/* News reports and official counts */
+try {
+  const NV = DP.news_vs_official;
+  if (NV && typeof NV === 'object') {
+    let h = '';
+    const F = NV.funnel || {}, dl = F.delhi_2024, gg = F.gurugram_2024;
+    const fli = (n, t) => num(n) !== null ? `<li><b>${esc(grp(n))}</b> ${esc(t)}</li>` : '';
+    const shr = v => num(v) !== null ? ' (' + pctx(v, 1) + ')' : '';
+    const fun = (dl ? `<div><h4>Delhi</h4><ul class="flist">${fli(dl.complaints, 'cyber complaints filed')}${fli(dl.registered_cases, 'registered cases of digital payment fraud and online cheating' + shr(dl.registered_share))}${fli(dl.ncrb_cases, "cyber crime cases in NCRB's Crime in India" + shr(dl.ncrb_share))}</ul>${srcs(dl.sources)}</div>` : '')
+      + (gg ? `<div><h4>Gurugram</h4><ul class="flist">${fli(gg.complaints, 'cyber complaints received')}${fli(gg.firs, 'cyber FIRs registered' + shr(gg.fir_share))}</ul>${srcs(gg.sources)}</div>` : '');
+    const y0 = String(S.date_min || '').slice(0, 4) || '2021', y1 = String(S.date_max || '').slice(0, 4) || '2026';
+    if (fun) h += `<h3>Complaints and Cases in 2024</h3><div class="fgrid">${fun}</div><p class="figline">This map holds ${esc(grp(total))} incidents from ${esc(y0)} to ${esc(y1)}.</p>`;
+    const DD = arr(NV.delhi_districts).filter(d => d && num(d.visibility) !== null).sort((a, b) => b.visibility - a.visibility);
+    if (DD.length) {
+      const vmax = Math.max(2, ...DD.map(d => d.visibility));
+      h += `<h3 class="sub3">News Coverage by Delhi Police District</h3>
+        <div class="tablebox"><table class="stack wl"><thead><tr><th>District</th><th>News incidents</th><th>Cyber FIRs in 2023</th><th>Coverage ratio</th></tr></thead><tbody>${DD.map(d =>
+          `<tr>${cellv('District', esc(d.district))}${cellv('News incidents', esc(grp(d.news)))}${cellv('Cyber FIRs in 2023', esc(grp(d.firs_2023)))}${cellv('Coverage ratio',
+            `<span class="cov"><span class="cbar" title="The white mark is a ratio of 1"><span style="width:${(d.visibility / vmax * 100).toFixed(1)}%"></span><i style="left:${(100 / vmax).toFixed(1)}%"></i></span>${esc(fix(d.visibility, 2))}</span>`)}</tr>`).join('')}</tbody></table></div>
+        <p class="note">A ratio above 1 means the district's share of news incidents is larger than its share of FIRs.${num(NV.spearman_news_vs_firs) !== null ? ` The rank correlation between the two counts is ${esc(fix(NV.spearman_news_vs_firs, 2))} (${esc(peq(NV.p))}, ${esc(grp(DD.length))} districts).` : ''}</p>`;
+    }
+    const AT = Object.entries(NV.atm_withdrawals || {}).filter(e => e[1] && num(e[1].per_lakh) !== null).sort((a, b) => b[1].per_lakh - a[1].per_lakh);
+    const MU = NV.mule_accounts || {}, PC = NV.per_capita_2024 || {}, CPL = PC.complaints_per_lakh || {}, LPR = PC.loss_per_resident_inr || {};
+    let pk = '';
+    if (AT.length) pk += `<h4>ATM Withdrawals Flagged by I4C</h4>
+      <div class="tablebox"><table class="stack wl"><thead><tr><th>Place</th><th>Withdrawals</th><th>Per lakh people</th><th>Withdrawals per news-reported operation</th></tr></thead><tbody>${AT.map(e => { const a = e[1];
+        return `<tr>${cellv('Place', esc(ATMN[e[0]] || e[0]))}${cellv('Withdrawals', esc(grp(a.withdrawals)))}${cellv('Per lakh people', esc(rate(a.per_lakh)))}${cellv('Withdrawals per news-reported operation',
+          esc(num(a.withdrawals_per_news_operation) !== null ? grp(a.withdrawals_per_news_operation) : '') + (a.news_operations_note ? `<br><span class="note">${esc(capFirst(a.news_operations_note))}</span>` : ''))}</tr>`; }).join('')}</tbody></table></div>${srcs(AT.map(e => e[1].source))}`;
+    if (MU.Gurugram && MU.Delhi && num(MU.Gurugram.per_lakh) !== null && num(MU.Delhi.per_lakh) !== null)
+      pk += `<p class="figline">Mule accounts on the Home Ministry's list to June 2025 come to ${esc(rate(MU.Gurugram.per_lakh))} per lakh people in Gurugram and ${esc(rate(MU.Delhi.per_lakh))} in Delhi.</p>${srcs([MU.source])}`;
+    const pc = (num(CPL.Delhi) !== null && num(CPL.Gurugram) !== null ? `In 2024 Delhi had ${rate(CPL.Delhi)} cyber complaints per lakh people and Gurugram ${rate(CPL.Gurugram)}.` : '')
+      + (num(LPR.Delhi) !== null && num(LPR.Gurugram) !== null ? ` The reported loss per resident was ₹${grp(LPR.Delhi)} in Delhi and ₹${grp(LPR.Gurugram)} in Gurugram.` : '');
+    if (pc.trim()) pk += `<p class="figline">${esc(pc.trim())}</p>`;
+    if (pk) h += `<h3 class="sub3">Official Figures Per Lakh People</h3>${pk}<p class="note" style="margin-top:12px">Populations are from the 2011 Census, the latest count. Between 2001 and 2011 Gurgaon district grew 74% and Delhi 21%.${safeUrl(NV.population_source) ? ' Population figures from ' + link(NV.population_source) + '.' : ''}</p>`;
+    if (h) { $('newsBody').innerHTML = h; $('newsSec').hidden = false; }
+  }
+} catch (err) { console.warn('The news and official counts section could not be drawn.', err); }
+
+/* Method */
+const P = k => CL[k + '_params'] || {};
+const pa = P('all'), po = P('operation'), pv = P('victim'), pr = P('rural');
+const fine = INC.filter(i => !coarse(i)).length;
+$('method').innerHTML = `
+  <p>Each dot is one incident described in a news report or in a police or government press release. A pink dot marks where a fraud operation was based or where its members were arrested. A blue dot marks where a victim lived. Each place name in a report was turned into a map position with the Google Geocoding service or, where that was not available, OpenStreetMap's Nominatim search service. When a report named only a town or a district, the dot sits at the centre of that town or district and is drawn as a hollow ring.</p>
+  <p>Clusters were found with a method called DBSCAN. In plain words, a cluster starts wherever at least ${esc(pa.min_points || '?')} incidents fall within ${esc(pa.eps_km || '?')} km of one another. It then grows to take in every incident within ${esc(pa.eps_km || '?')} km of a member that itself has enough neighbours. A cluster can therefore stretch further than ${esc(pa.eps_km || '?')} km. Incidents that do not meet this test stay outside any cluster. The fraud-operations set uses at least ${esc(po.min_points || '?')} incidents within ${esc(po.eps_km || '?')} km and the victims set uses at least ${esc(pv.min_points || '?')} within ${esc(pv.eps_km || '?')} km. ${num(pr.min_points) ? `The rural belt set covers fraud operations outside the cities, in Nuh, Bharatpur and Deeg, Mathura, Alwar and Palwal. Villages there lie far apart. This set therefore uses at least ${esc(pr.min_points)} incidents within ${esc(pr.eps_km)} km.` : ''} Only incidents placed at a locality or finer were used for clusters (${esc(num(pa.points_used) !== null ? pa.points_used : fine)} of ${esc(INC.length)}), because a town or district centre says little about where an incident really happened.</p>
+  <p>News coverage reflects what reporters and police choose to publicise. The dots show only the incidents that were reported. Places with more active police press offices or more press attention will show more dots.</p>`;
+try {
+  if (Object.keys(DP).length) {
+    const par = (h, t) => `<p><b>${esc(h)}</b> ${esc(t)}</p>`;
+    const kr = arr(((DP.knox || {}).operation || {}).rows).filter(r => r && num(r.within_km) !== null && num(r.within_days) !== null);
+    const kk = r => upto(r.within_km, 1) + ' km and ' + grp(r.within_days) + ' days';
+    const mrows = arr((DP.metro_lines || {}).rows).length || Object.keys((D.metro || {}).lines || {}).length || 12;
+    const mkm = upto(num((DP.metro_lines || {}).radius_km) !== null ? DP.metro_lines.radius_km : 1, 1);
+    $('method').insertAdjacentHTML('beforeend', [
+      par('Reading the reports.', "Every incident's source article was read again and coded by a fixed codebook (data/coding/CODEBOOK.md). The coding recorded the places a report names for where the accused came from, where SIM cards and bank accounts came from and where a victim's money was traced, as well as the setting of each raid, who the callers pretended to be, how they made contact, the victim's age and how long the fraud lasted."),
+      par('Linked places.', "Named places were found with OpenStreetMap's Nominatim search, with Google Geocoding as a fallback. A place named only as a state or a country is drawn at its centre."),
+      par('Equations.', 'The site equation is a logistic regression with a small penalty, checked by ten-fold cross-validation repeated ten times. The loss equation is a least-squares regression on the base-10 logarithm of the loss.'),
+      par('Call centre search.', "Google Places Text Search was asked for 'call center' inside a square reaching 500 metres from each point. Listings whose name or type marks a call centre, BPO or customer support business were counted."),
+      par('Metro lines.', `Station positions for ${grp(mrows)} lines come from Wikidata. A point counts as near a line within ${mkm} km of one of its stations. The p-values use Holm's adjustment for ${grp(mrows)} tests.`),
+      kr.length >= 3 ? par('Raids close in place and time.', `A Knox test counted pairs of operations within ${kk(kr[0])}, ${kk(kr[1])} and ${kk(kr[2])} of each other, against 2,000 shuffles of the dates. The counts matched chance at the two smaller distances (ratios ${upto(kr[0].ratio, 2)} and ${upto(kr[1].ratio, 2)}) and came out ${upto(kr[2].ratio, 2)} times chance at ${upto(kr[2].within_km, 1)} km (${peq(kr[2].p)}).`) : '',
+      par('Populations.', 'Per-person rates use the 2011 Census (Primary Census Abstract).')
+    ].join(''));
+  }
+} catch (err) { console.warn('The added method notes could not be written.', err); }
+$('foot').textContent = 'Data compiled ' + (D.generated || '') + '. Base map outlines drawn from district boundaries. Author RawNuke.';
+
+/* Incident table */
+const sortedInc = INC.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+const hay = i => [i.date, fdate(i.date), i.headline, i.locality, i.city, i.area, i.district_map, i.district_reported, i.category_label, ROLE[i.role], i.source_name, i.summary].join(' ').toLowerCase();
+function renderTable() {
+  const q = $('q').value.trim().toLowerCase();
+  const rows = q ? sortedInc.filter(i => hay(i).includes(q)) : sortedInc;
+  $('qcount').textContent = rows.length + ' of ' + pl(INC.length, 'incident', 'incidents') + '. Select a locality to see it on the map.';
+  $('itable').innerHTML = rows.map(i => `<tr>
+    <td data-l="Date">${esc(fdate(i.date))}</td>
+    <td data-l="Locality"><button type="button" class="linkbtn" data-inc="${esc(i.id)}">${esc(i.locality || i.city || 'Not given')}</button></td>
+    <td data-l="Type">${esc(i.category_label)}</td>
+    <td data-l="Role">${esc(ROLE[i.role])}</td>
+    <td data-l="Source">${link(i.source_url, i.source_name || 'Report')}</td></tr>`).join('');
+}
+$('q').addEventListener('input', renderTable);
+$('itable').addEventListener('click', e => {
+  const b = e.target.closest('[data-inc]'); if (!b) return;
+  const i = byId[b.dataset.inc];
+  if (!pass(i)) { $('reset').click(); }
+  document.querySelector('.mapbox').scrollIntoView({behavior: 'smooth', block: 'start'});
+  selectIncident(i.id, true);
+});
+
+renderClusterCards();
+drawClusters();
+update();
+renderTable();
+if (!INC.length) $('showing').textContent = 'The incident data could not be loaded.';
+}
+</script>
+</body>
+</html>
